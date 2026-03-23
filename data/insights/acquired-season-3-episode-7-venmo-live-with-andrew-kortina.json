@@ -1,0 +1,87 @@
+{
+  "guest_name": "Andrew Cortina",
+  "expertise_area": "Entrepreneurship, fintech, peer-to-peer payments, company building",
+  "episode_title": "Season 3, Episode 7 of Acquired - The Venmo acquisition",
+  "key_insights": [
+    {
+      "insight": "Venmo originated from a personal pain point when a founder didn't have cash and had to write a check, revealing the broken state of peer-to-peer payments.",
+      "quote": "And then there was this day when Ikram was visiting me in New York and he just didn't have any money on him. He wrote me a check to pay me back, and we were like, this is stupid. We used all these other apps to do everything else. None of our friends exchanged money with PayPal. It feels like we should be doing that, but if we're not, something is clearly broken, so why don't we just go solve this problem that we are experiencing right now?",
+      "importance": "high"
+    },
+    {
+      "insight": "Venmo's mission evolved from enabling musicians to accept payments via SMS to enabling anyone to accept payments for anything, anytime.",
+      "quote": "Your original mission was Venmo enables musicians to accept payments for songs, merchandise, and subscriptions via SMS. And then what you guys did is you crossed out a bunch of words in your mission in the slide deck, and you put, instead, Venmo enables anyone to accept payments for anything, anytime.",
+      "importance": "high"
+    },
+    {
+      "insight": "The Lucas ad campaign (a simple photo of an employee drinking coffee with 'Lucas uses Venmo') exceeded expectations and drove significant organic growth through authenticity.",
+      "quote": "And we were like, yeah, that'd be cool. And he's like, just keep it really simple. Like, look at Lucas. He's like drinking coffee. Lucas uses Venmo. And we were like, that's cool. Lucas is a software engineer. Yeah. He was like a DevOps engineer. And he was literally drinking coffee in the kitchen.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Venmo prioritized rapid user growth over short-term profitability, accepting losses on credit card transactions to build network effects.",
+      "quote": "We were always like, why would you want to grow slower? But we would definitely try to, like, we did lots of stuff to reduce the spending. And so we would always want, like, more user growth, but lower COGS.",
+      "importance": "high"
+    },
+    {
+      "insight": "Bill Harris of Braintree was virtually the only person in the venture ecosystem who saw Venmo's potential, providing crucial support when others doubted the company.",
+      "quote": "Bill is basically, Bill Henning, and he's now the COO of PayPal, is basically the only person in the entire startup and venture ecosystem that sees the potential for what Venmo is today.",
+      "importance": "high"
+    },
+    {
+      "insight": "Venmo's sustainable business model comes from charging merchants (like Visa/PayPal), not consumers, requiring a two-sided network effect.",
+      "quote": "It's Visa's business model. It's Visa's business model, which is also PayPal's business model. Now, PayPal started the same way Fedmo did, with a consumer wallet, essentially. But you can't make money by charging consumers. You have to make money by charging merchants.",
+      "importance": "high"
+    },
+    {
+      "insight": "Venmo hired early employees through casual street encounters while wearing company t-shirts, demonstrating non-traditional recruiting effectiveness.",
+      "quote": "So from this random encounter on the street, we hired like 10 kids from Columbia just because we were wearing Venmo t-shirts.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Venmo founding story",
+    "Peer-to-peer payment evolution",
+    "Lucas ad campaign",
+    "Braintree acquisition",
+    "PayPal acquisition",
+    "Venmo business model",
+    "Growth strategies in fintech"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Build products from personal pain points you experience regularly",
+      "how_to": "Identify frustrations in your daily life that others likely share and create a solution for them"
+    },
+    {
+      "advice": "Keep marketing campaigns simple and authentic rather than overproduced",
+      "how_to": "Focus on genuine user experiences and real-life scenarios instead of complex, polished advertising"
+    },
+    {
+      "advice": "Prioritize growth over early profitability when network effects are critical to long-term value",
+      "how_to": "Accept short-term losses to build user base when the long-term business model depends on achieving critical mass"
+    },
+    {
+      "advice": "Seek advisors who believe in your long-term vision during difficult fundraising periods",
+      "how_to": "Find mentors who understand your potential beyond current metrics and can provide both guidance and connections"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Venmo should grow as fast as possible even while losing money on every transaction",
+      "context": "Conventional wisdom suggests slowing growth to reduce losses, but Venmo believed rapid user acquisition was essential to achieve network effects that would eventually enable profitability"
+    },
+    {
+      "claim": "A simple, authentic ad campaign featuring an employee drinking coffee would be more effective than complex professional marketing",
+      "context": "Traditional marketing wisdom favors polished, professional campaigns, but Venmo's 'Lucas uses Venmo' campaign succeeded precisely because of its simplicity and authenticity"
+    },
+    {
+      "claim": "Hiring employees through casual street encounters while wearing company t-shirts is an effective recruiting strategy",
+      "context": "Conventional hiring relies on formal processes like job boards and recruiters, but Venmo found early talent through organic, unplanned interactions in public settings"
+    }
+  ],
+  "episode_id": "acquired-season-3-episode-7-venmo-live-with-andrew-kortina",
+  "episode_url": "https://podscripts.co/podcasts/acquired/acquired-season-3-episode-7-venmo-live-with-andrew-kortina",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T16:32:00.818746"
+}

@@ -1,0 +1,67 @@
+{
+  "guest_name": "Catherine Boyle",
+  "expertise_area": "American dynamism thesis and venture capital investing in physical world sectors",
+  "episode_title": "American Dynamism with Catherine Boyle (Andreessen Horowitz)",
+  "key_insights": [
+    {
+      "insight": "American dynamism thesis defines companies that support the national interest, including aerospace/defense, education, housing, transportation, and infrastructure",
+      "quote": "So the most simple definition is it's companies that support the national interest. So it's everything from companies that sell directly to government, like aerospace and defense, these classic industrial sectors that have been supporting government since the mid 20th century, but then also things that every citizen cares about and takes part of.",
+      "importance": "high"
+    },
+    {
+      "insight": "These companies go deeper on the J-curve, often looking weak at Series A with negative IRR initially before eventual returns",
+      "quote": "As we like to say, these companies go deeper down the J-curve. They often don't look that good at Series A. The J-curve, of course, being an initial investment in venture capital, it's going to look bad. Your IRR is going to go negative as your investing period before the returns come.",
+      "importance": "high"
+    },
+    {
+      "insight": "Silicon Valley has historically worked with government despite modern perceptions to the contrary, with defense investment being foundational to its origins",
+      "quote": "And of course, Silicon Valley was built on defense investment, but this sort of view that software could actually ever work with government or the DOD, I mean, it's just viewed as the procurement of these types of technologies is almost impossible.",
+      "importance": "high"
+    },
+    {
+      "insight": "Founder profiles are shifting beyond engineers to include teachers, defense procurement officers, and others solving problems they've experienced firsthand",
+      "quote": "I've talked to founders recently who are former teachers. I've talked to founders recently who have worked in the Department of Defense as procurement officers. And it's like, they're not the normal people we would say are the founders of 10 years ago.",
+      "importance": "medium"
+    },
+    {
+      "insight": "The merging of Silicon Valley culture and counterculture post-COVID is driving innovation in physical world sectors as people seek to solve real problems",
+      "quote": "I think what happened, and I've written about this is, I think the myth of Silicon Valley hit everyone really hard to where like the culture and the counterculture merged. And now people who would have gone into government, people who would have gone into very different careers say, I have this problem and I want to solve it.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "American dynamism thesis",
+    "Venture capital in defense and aerospace",
+    "Education technology innovation post-COVID",
+    "Housing technology innovation",
+    "Silicon Valley's evolving relationship with government"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Founders should identify real-world problems in physical sectors they've experienced personally and build technology solutions around them",
+      "how_to": "Draw from personal experience in education, housing, defense, or infrastructure to identify pain points where technology can create meaningful improvement"
+    },
+    {
+      "advice": "Investors should adjust expectations for longer timelines and deeper J-curves in hard tech/physical world investments",
+      "how_to": "Accept that Series A valuations may not look impressive initially but focus on long-term potential and extended development periods characteristic of physical world companies"
+    },
+    {
+      "advice": "Policymakers should create pathways for private sector innovation to work with government rather than relying solely on internal development",
+      "how_to": "Develop procurement processes that allow for faster adoption of private sector tech solutions in sectors like defense, education, and infrastructure"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Silicon Valley has always worked with government despite modern perceptions that it avoids government work",
+      "context": "This contradicts the common belief that Silicon Valley avoids government contracts; Catherine points to historical examples like Don Valentine selling to the DoD and organic adoption of Valley tech (Lyft/Uber transforming transportation, cloud providers winning government contracts) as evidence of long-standing engagement"
+    },
+    {
+      "claim": "The real innovation in American dynamism comes from founders outside traditional tech backgrounds",
+      "context": "This challenges the typical founder profile of engineers/computer scientists; Catherine highlights how former teachers, defense procurement officers, and others with direct experience in physical sectors are now building transformative companies in those same sectors"
+    }
+  ],
+  "episode_id": "american-dynamism-with-katherine-boyle",
+  "episode_url": "https://podscripts.co/podcasts/acquired/american-dynamism-with-katherine-boyle",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T17:12:24.142577"
+}

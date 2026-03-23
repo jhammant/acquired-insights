@@ -1,0 +1,66 @@
+{
+  "guest_name": "Acquired",
+  "expertise_area": "",
+  "episode_title": "Amazon.com: The Everything Store",
+  "key_insights": [
+    {
+      "insight": "Jeff Bezos used the regret minimization framework to decide to leave D.E. Shaw and start Amazon, projecting himself to age 80 to minimize regret.",
+      "quote": "when I'm 80 years old and I'm looking back on my life and I look back at this fork in the road here, which path am I going to regret the least? What will cause the least amount of regret when I am 80 and I'm looking back and like, I made that decision.",
+      "importance": "high"
+    },
+    {
+      "insight": "To truly exploit a new paradigm like the internet, entrepreneurs should pursue opportunities that couldn't exist in the previous paradigm, not just replicate old models online.",
+      "quote": "when there's a new paradigm like the internet, you basically want to find things that you could not do any other way.",
+      "importance": "high"
+    },
+    {
+      "insight": "Books were chosen as Amazon's starting category because they are perfect commodities with only two major distributors but vast selection through 4,200 publishers, enabling long tail opportunities impossible in physical retail.",
+      "quote": "with that huge diversity of products, 3 million books in print, you could build a store online that simply could not exist in any other way. You could build a true superstore with exhaustive selection and customer's value selection.",
+      "importance": "high"
+    },
+    {
+      "insight": "The internet grew 2,300x (230,000%) from January 1993 to January 1994, a growth rate so extreme it signaled a once-in-a-lifetime entrepreneurial opportunity requiring immediate action.",
+      "quote": "It grew 2,300x from January 1st, 1993 to January 1st, 1994.",
+      "importance": "high"
+    },
+    {
+      "insight": "Seattle was selected as Amazon's headquarters due to proximity to Oregon book distributors, access to Microsoft's technical talent pool, and Washington's lack of state income tax.",
+      "quote": "Seattle is obviously one of them of a candidate city in part because of its proximity to Roseburg, Oregon.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Regret minimization framework",
+    "Internet paradigm shift opportunities",
+    "Book industry distribution dynamics",
+    "1993-1994 internet growth statistics",
+    "Seattle as a technology hub",
+    "Long tail theory in e-commerce",
+    "Quantitative finance backgrounds of tech founders"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Use the regret minimization framework for major life decisions",
+      "how_to": "Imagine yourself at age 80 looking back on your life and evaluate which option you would regret less when facing a significant decision fork."
+    },
+    {
+      "advice": "Focus on opportunities that exist only in new technological paradigms",
+      "how_to": "When evaluating emerging technologies, ask: 'What can I build with this that was impossible or impractical before?' rather than replicating existing models."
+    },
+    {
+      "advice": "Start with a narrow, strategic focus before expanding horizontally",
+      "how_to": "Begin with a commodity product featuring favorable industry dynamics (limited distributors, long tail selection) to establish platform credibility, then expand into adjacent categories."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Amazon's early business plan was fundamentally flawed and unrealistic, with success coming from execution rather than the initial concept",
+      "context": "This is contrarian because we typically attribute Amazon's success to a brilliant, innovative business plan, but the hosts argue the plan itself was common and flawed, with Bezos' maniacal execution being the true differentiator."
+    }
+  ],
+  "episode_id": "amazoncom",
+  "episode_url": "https://podscripts.co/podcasts/acquired/amazoncom",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T17:11:06.455991",
+  "_name_source": "metadata"
+}

@@ -1,0 +1,70 @@
+{
+  "guest_name": "Acquired - Episode 43",
+  "expertise_area": "Technology acquisitions and IPO analysis",
+  "episode_title": "The 2015 Square IPO",
+  "key_insights": [
+    {
+      "insight": "Square originated from Jim McKelvey's inability to accept credit cards for his $2,000 glass faucets, highlighting a critical pain point for small artisans",
+      "quote": "So he had to sell them by cash or check. And that was really kind of limiting the amount of $2,000 glass faucets that he could sell.",
+      "importance": "high"
+    },
+    {
+      "insight": "Square's true innovation was its fraud prevention system that enabled underserved merchants to accept payments, not just the hardware reader",
+      "quote": "They were able to let so many people like you and me, you know, consumers into this world of accepting payments because they got really, really good at fraud prevention.",
+      "importance": "high"
+    },
+    {
+      "insight": "The Starbucks deal, while financially detrimental, forced Square to rapidly develop enterprise-grade payments and security capabilities",
+      "quote": "what it forced, what this deal forced square to do was become enterprise class in terms of, you know, payments and FinTech and security, um, really quickly.",
+      "importance": "high"
+    },
+    {
+      "insight": "Goldman Sachs had a perverse incentive to price Square's IPO low due to its ratchet provision from the prior investment round",
+      "quote": "When you look at this, the incentive for Goldman as the lead underwriter on this IPO is to actually price it lower because their banker fees that they get as a percentage of the valuation of the company is actually significantly less than the amount of money that they would get from it being priced lower.",
+      "importance": "high"
+    },
+    {
+      "insight": "Square's business model exhibits zero net churn per cohort, as growing merchant spending offsets customer attrition",
+      "quote": "So for square on a per cohort basis so for for folks that aren't familiar a cohort is like a whole bunch of people who are becoming new customers in the same time frame so they would all come in and their their net churn was zero",
+      "importance": "high"
+    },
+    {
+      "insight": "Square's core mission is enabling small business growth through access to capital, customer acquisition, and retention\u2014not merely payment processing",
+      "quote": "you need access to capital to build and grow your business. You need to acquire customers and then you need to retain customers and build loyalty. And like what Square's done, I think is, or at least what Jack would say Square is trying to do is to help small businesses, well, businesses of all types, physical businesses, do all three of those things better.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "mobile payment systems",
+    "fraud prevention in payments",
+    "enterprise software transition",
+    "IPO ratchet provisions",
+    "merchant services innovation",
+    "cloud point-of-sale systems"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Ensure founder agreements and IP documentation are established early to prevent costly legal disputes",
+      "how_to": "Consult legal counsel during idea phase to clarify IP ownership, founder equity, and invention assignments before building product"
+    },
+    {
+      "advice": "Identify and solve a specific, painful problem for an underserved customer segment rather than chasing broad markets",
+      "how_to": "Observe real-world struggles (like Jim's glassblowing business) and build a minimal viable solution addressing that exact friction point"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "The Starbucks deal was strategically essential despite causing immediate financial losses",
+      "context": "While losing money per transaction, it accelerated Square's enterprise readiness in security and payments infrastructure years ahead of organic development"
+    },
+    {
+      "claim": "Square's true business is small business enablement, not payment processing",
+      "context": "Despite public perception as a payments company, Square's value lies in helping merchants access capital, acquire customers, and build loyalty\u2014with payments as just one enabler"
+    }
+  ],
+  "episode_id": "episode-43-the-square-ipo",
+  "episode_url": "https://podscripts.co/podcasts/acquired/episode-43-the-square-ipo",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T20:50:26.731155",
+  "_name_source": "metadata"
+}

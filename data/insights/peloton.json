@@ -1,0 +1,71 @@
+{
+  "guest_name": "Barry McCarthy",
+  "expertise_area": "Subscription business strategic finance",
+  "episode_title": "Peloton: Engineering the Post-COVID Comeback Story",
+  "key_insights": [
+    {
+      "insight": "Barry McCarthy's wartime leadership philosophy is critical for Peloton's turnaround strategy",
+      "quote": "you don't leave your friends in the middle of a knife fight",
+      "importance": "high"
+    },
+    {
+      "insight": "The shift from linear to on-demand content is a fundamental winner across media and fitness",
+      "quote": "everything linear dies, everything on demand wins",
+      "importance": "high"
+    },
+    {
+      "insight": "Peloton's price increase from $1,200 to $2,245 signaled premium value and boosted sales by targeting low-churn customers",
+      "quote": "they raised price up to 2245 that then in people's minds this becomes this like jewel premium expensive aspirational luxury product",
+      "importance": "medium"
+    },
+    {
+      "insight": "Music licensing represents a major cost driver at approximately 3.1 cents per ride per song",
+      "quote": "Peloton pays out 3.1 cents every time that you are on a ride and hear a song",
+      "importance": "high"
+    },
+    {
+      "insight": "Peloton achieves exceptionally low churn (~7% annual) by strategically targeting customers with low price sensitivity",
+      "quote": "0.6% monthly churn was like 0.6% worked out to about 7% annual churn",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Music licensing costs in connected fitness",
+    "Wartime vs peacetime leadership frameworks",
+    "Price signaling as value indicator",
+    "Customer churn minimization through targeting",
+    "On-demand content model application to fitness"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Negotiate blanket music licenses with record labels to control variable costs",
+      "how_to": "Establish revenue-sharing agreements based on total subscription revenue rather than per-stream payments"
+    },
+    {
+      "advice": "Use premium pricing to signal product quality and attract retaining customer segments",
+      "how_to": "Set prices above market average to create perception of exclusivity and reduce price-sensitive churn"
+    },
+    {
+      "advice": "Adopt wartime leadership communication during organizational crises",
+      "how_to": "Explicitly commit to staying through challenges using strong metaphors like 'not leaving friends in a knife fight' to maintain team and investor confidence"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Increasing Peloton's bike price from $1,200 to $2,245 boosted sales by enhancing perceived product value",
+      "context": "Contradicts standard pricing theory where lower prices increase volume; here the higher price signaled premium quality and reduced churn"
+    },
+    {
+      "claim": "Physical mall stores were essential for Peloton's early growth despite the prevailing e-commerce trend",
+      "context": "Opposed to direct-to-consumer online-only strategy; hands-on experience was necessary to convey product value that couldn't be communicated digitally"
+    },
+    {
+      "claim": "Barry McCarthy's age (68) is a significant asset for his CEO role at Peloton rather than a liability",
+      "context": "Challenges Silicon Valley's youth bias; his extensive crisis management experience from Netflix and Spotify provides unique qualifications for leading a turnaround"
+    }
+  ],
+  "episode_id": "peloton",
+  "episode_url": "https://podscripts.co/podcasts/acquired/peloton",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T23:23:38.373769"
+}

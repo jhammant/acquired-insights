@@ -1,0 +1,63 @@
+{
+  "guest_name": "Acquired - Episode 51",
+  "expertise_area": "",
+  "episode_title": "Holiday Special",
+  "key_insights": [
+    {
+      "insight": "The most valuable investments require being both correct and non-consensus, not just correct.",
+      "quote": "you want it to be correct, but being correct is not enough. You have to also be correct and non consensus, not obvious.",
+      "importance": "high"
+    },
+    {
+      "insight": "Social media has removed traditional gatekeepers, allowing anyone to be a creator and share their story.",
+      "quote": "the internet and social media really removed gatekeepers, it removed a lot of the power that was held by people that controlled the very few that could actually publish",
+      "importance": "high"
+    },
+    {
+      "insight": "Being a founder requires constant mental readiness and reprioritization as the #1 skill.",
+      "quote": "the number one skill is constantly being able to be on all the time, be ready for anything, play schedule Tetris and understand that whatever you looked at and thought your day was going to be at the beginning of the day may actually not be the correct prioritization",
+      "importance": "high"
+    },
+    {
+      "insight": "Changing to a seasonal podcast format allows for experimentation through mini-series while maintaining core episodes.",
+      "quote": "we are going to move to a season format... Uh, we thought after 50 now 51 episodes, uh, it would be better to, uh, to block this into a traditional podcast season format. So we're thinking this will be probably, probably around three episodes out of the 10. Uh, so seven, you know, normal standard acquired episodes and, uh, and three for, uh, for a mini series",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "aggregation theory",
+    "social media gatekeeper removal",
+    "founder psychology and focus",
+    "podcast seasonal format",
+    "bitcoin investment predictions"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Watch The Defiant Ones documentary",
+      "how_to": "Just view it (recommended for those interested in rap, entrepreneurship, scrappy founder stories, or pop culture reflections)"
+    },
+    {
+      "advice": "Read Shoe Dog by Phil Knight",
+      "how_to": "Give it as a holiday gift ('put this you know under the tree or menorah')"
+    },
+    {
+      "advice": "Join the Acquired Slack community",
+      "how_to": "Go to acquired.fm to join ('We've got a Slack that you can join at acquired.fm')"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Being correct about an investment is insufficient for success; you must also be non-consensus",
+      "context": "Most investors believe being right is the key, but the hosts argue that consensus correctness doesn't generate outsized returns"
+    },
+    {
+      "claim": "While social media removed traditional media gatekeepers, it created new monetary tolls where users pay with attention and data",
+      "context": "People celebrate social media's democratization but overlook that platforms like Facebook and Google now extract value through attention/data monetization"
+    }
+  ],
+  "episode_id": "episode-51-2017-holiday-special",
+  "episode_url": "https://podscripts.co/podcasts/acquired/episode-51-2017-holiday-special",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T21:31:09.218678",
+  "_name_source": "metadata"
+}

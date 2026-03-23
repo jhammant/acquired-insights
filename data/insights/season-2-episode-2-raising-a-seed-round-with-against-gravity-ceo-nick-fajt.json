@@ -1,0 +1,67 @@
+{
+  "guest_name": "Nick Feit",
+  "expertise_area": "VR social platforms and startup fundraising in emerging markets",
+  "episode_title": "Against Gravity's Seed Round: Building Rec Room in Early VR",
+  "key_insights": [
+    {
+      "insight": "Embracing 'ready, fire, aim' development approach prioritizing iteration speed over perfection",
+      "quote": "One of the phrases that we use a lot at that company is ready, fire, aim, which really describes our development process. I think really a lot of people would view that as not a good thing, but we really embrace it.",
+      "importance": "high"
+    },
+    {
+      "insight": "Determining funding needs through financial projections tied to anticipated VR market inflection points",
+      "quote": "We had built a bunch of financial projections that kind of showed, okay, with these different hiring ramps, here's about how much money we're spending. I think really what we were looking for was we felt like there was going to be this inflection point in the market for VR.",
+      "importance": "high"
+    },
+    {
+      "insight": "Viewing funding as buying time to extend successful formula rather than changing approach",
+      "quote": "We were like, look, this formula is working. So what this round has bought us is time. We can keep doing this formula for a longer period of time.",
+      "importance": "high"
+    },
+    {
+      "insight": "Using product experience as investor filtering mechanism instead of pitch decks",
+      "quote": "We would do is just say hey we don't have a deck don't come by the office we're not giving you a demo just go download the app it's free and like there's always people on there to play with you and like, let us know what you think.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Learning from investors about enabling and ranking user-generated content creation",
+      "quote": "Some of the early ones from Sequoia were really focused around how can you help enable more of the creativity that you see in the community. We were seeing a lot of creativity early on and they were pretty excited about like, all right, well, how do you close the loop on this?",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "VR social platform development",
+    "Seed round fundraising strategy",
+    "User-generated content systems",
+    "Product-market fit in emerging markets",
+    "Convertible note financing"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Use product experience as investor filtering mechanism",
+      "how_to": "Require potential investors to download and use your product before meetings rather than sending pitch decks"
+    },
+    {
+      "advice": "Interpret investor communications realistically",
+      "how_to": "Treat anything less than enthusiastic interest as a pass to avoid false hope in fundraising process"
+    },
+    {
+      "advice": "Protect successful core processes after funding",
+      "how_to": "Identify what was working pre-funding and maintain those practices rather than changing approach with new resources"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Setting specific fundraising terms and amounts rather than deferring to VCs",
+      "context": "Contrary to common advice where founders ask VCs how much to raise and on what terms, Against Gravity determined their own raise amount ($4M) and terms upfront"
+    },
+    {
+      "claim": "Explicitly telling investors VR market would take years to develop",
+      "context": "Contrarian because most startups exaggerate near-term potential to secure funding, but Against Gravity told investors they were in the 'preseason of VR' with regular season 'not even starting for like another two years'"
+    }
+  ],
+  "episode_id": "season-2-episode-2-raising-a-seed-round-with-against-gravity-ceo-nick-fajt",
+  "episode_url": "https://podscripts.co/podcasts/acquired/season-2-episode-2-raising-a-seed-round-with-against-gravity-ceo-nick-fajt",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T23:49:24.070639"
+}

@@ -1,0 +1,86 @@
+{
+  "guest_name": "MichaelMobison",
+  "expertise_area": "Expectations Investing and Competitive Strategy Analysis",
+  "episode_title": "Expectations Investing, Measuring Moats, and Decision-Making with Michael Mobison",
+  "key_insights": [
+    {
+      "insight": "Expectations Investing requires reverse engineering stock prices to determine what future performance must be true for current valuation to make sense.",
+      "quote": "what do I have to believe for this to make sense? And you can apply that broadly.",
+      "importance": "high"
+    },
+    {
+      "insight": "Cash flow, not accounting earnings, is the ultimate driver of business value.",
+      "quote": "It's not about earnings that matters. It's really about cash flow. The ultimate driver value of a business is cash, not accounting earnings.",
+      "importance": "high"
+    },
+    {
+      "insight": "Strategy and valuation must be combined - you cannot properly value a business without understanding its competitive situation.",
+      "quote": "you have to combine these two things to understand a business and to do evaluation properly. So in other words, the litmus test of a strategy is that it creates value and you really can't understand or value a business until you understand the competitive situation, the competitor set, the growth of the market, and so on and so forth.",
+      "importance": "high"
+    },
+    {
+      "insight": "Intangible investments now exceed tangible investments by 2X for US public companies, representing a fundamental shift in where value is created.",
+      "quote": "Back in 2001... capital expenditures and intangible investments... was about the same amount... Fast forward to 2021... intangible investments now are $2 trillion and CapEx is $1 trillion. So going from the same starting point, intangible investments are 2X the tangible investments.",
+      "importance": "high"
+    },
+    {
+      "insight": "Early stage investments should be thought of as buying options rather than traditional cash flow businesses due to asymmetric payoff profiles.",
+      "quote": "whether the thing's worth 50 million or 100 million, if it's going to be worth 10 billion in 10 years or three years, it doesn't really matter that much what you pay for it today.",
+      "importance": "medium"
+    },
+    {
+      "insight": "What differentiates great investors from average investors is temperament and decision-making under stress, not technical skills like spreadsheet modeling.",
+      "quote": "what differentiates good to great investors has little to do with their sort of technical skills, like their ability to build spreadsheets or whatever, and much more about their temperament and in particular, their ability to make decisions under some sort of stress or tension.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Expectations Investing",
+    "Measuring Moats (Competitive Advantage Analysis)",
+    "Intangible vs. Tangible Investment Trends",
+    "Early Stage Venture as Options Thinking",
+    "Behavioral Decision-Making in Investing",
+    "Base Rates Analysis",
+    "Market Reflexivity"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Reverse engineer stock prices to assess if market expectations are too optimistic or pessimistic",
+      "how_to": "Take the current stock price, determine what future financial performance would justify that price, then compare to your own expectations to decide buy/sell/hold"
+    },
+    {
+      "advice": "Prioritize free cash flow analysis over net income when evaluating businesses",
+      "how_to": "Calculate free cash flow (operating cash flow minus capital expenditures) and analyze trends rather than focusing on earnings to understand true economic value"
+    },
+    {
+      "advice": "Use base rates by examining historical outcomes of similar situations before making investment decisions",
+      "how_to": "When evaluating an investment, research what happened in comparable situations in the past rather than relying solely on your own projections to avoid overconfidence"
+    },
+    {
+      "advice": "Conduct premortems by imagining investment failure and writing down reasons before committing capital",
+      "how_to": "Before making an investment, pretend it's failed and independently write a 200-word analysis of why it failed to challenge assumptions and reduce bias"
+    },
+    {
+      "advice": "Focus on understanding how a company makes money as the basic unit of analysis before examining financial statements",
+      "how_to": "Drill down to the specific revenue model, unit economics, and value creation mechanism before analyzing financial statements to avoid being misled by accounting"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Early stage investments should be valued as options rather than using traditional DCF models with detailed financial projections",
+      "context": "Most investors attempt to value early stage companies with detailed five-year projections, but Michael argues this is inappropriate because early stage investments have asymmetric payoff profiles more like financial options where extreme outcomes dominate"
+    },
+    {
+      "claim": "Stock prices reflect a probability distribution of potential outcomes rather than a single expected value",
+      "context": "Traditional valuation approaches seek to determine a single intrinsic value, but Michael contends that prices actually represent the market's probability-weighted average of many possible futures, making probabilistic thinking essential"
+    },
+    {
+      "claim": "Intangible investments (R&D, branding, customer acquisition) now represent twice the investment of tangible assets for US public companies",
+      "context": "Traditional accounting and analysis focus heavily on tangible assets on the balance sheet, but Michael points out this misses the true scale of investment in value-creating intangibles that don't appear as assets"
+    }
+  ],
+  "episode_id": "michael-mauboussin-master-class-moats-skill-luck-decision-making-and-a-whole-lot-more",
+  "episode_url": "https://podscripts.co/podcasts/acquired/michael-mauboussin-master-class-moats-skill-luck-decision-making-and-a-whole-lot-more",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T22:58:39.226518"
+}

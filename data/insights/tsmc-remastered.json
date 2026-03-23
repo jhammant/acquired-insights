@@ -1,0 +1,64 @@
+{
+  "guest_name": "Morris Chang",
+  "expertise_area": "Semiconductor manufacturing and foundry business",
+  "episode_title": "TSMC",
+  "key_insights": [
+    {
+      "insight": "Morris Chang's early career pivoted from a failed PhD to a semiconductor job at Sylvania for just $1 more per month than a Ford offer.",
+      "quote": "They offer him a salary of $480 a month, $1 more. And legend has it that Morris asked Ford to beat Sylvania's offer. They didn't, and so he took the Sylvania job offer.",
+      "importance": "high"
+    },
+    {
+      "insight": "At Texas Instruments, Morris Chang implemented learning curve pricing with BCG, starting low and automatically reducing prices quarterly to drive volume and improve yields.",
+      "quote": "The result was so-called learning curve pricing. So start low and then continually automatically reduce the price every quarter, even when the market did not demand it.",
+      "importance": "high"
+    },
+    {
+      "insight": "TSMC's pure play foundry model was born from Taiwan's sole strength in wafer manufacturing, lacking R&D, design, sales, and IP.",
+      "quote": "We had no strength in research and development, or very little anyway. We had no strength in circuit design, IC product design. We had little strength in sales and marketing. And this is of course referring to Taiwan as a nation. And we had almost no strength in intellectual property. The only possible strength in Taiwan that we had, and even that was just a potential one, not an obvious one, was semiconductor manufacturing, wafer manufacturing.",
+      "importance": "high"
+    },
+    {
+      "insight": "TSMC achieves unusually high 40% operating margins as a contract manufacturer, defying typical low-margin expectations in the industry.",
+      "quote": "TSMC has 40% operating margins as a contract manufacturer.",
+      "importance": "medium"
+    },
+    {
+      "insight": "TSMC's geopolitical significance lies in being the sole producer of leading-edge chips while located on Taiwan, which China claims as its territory.",
+      "quote": "Unbelievably, this company that the entire world relies on is on an island that some countries feel is a sovereign nation, and the People's Republic of China feels is actually theirs.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "semiconductor foundry model",
+    "learning curve pricing",
+    "TSMC manufacturing process",
+    "Taiwan semiconductor industry history",
+    "Morris Chang career trajectory",
+    "geopolitical risk of TSMC"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Identify your region's unique strength and build a business model around it, avoiding direct competition in areas of weakness.",
+      "how_to": "Assess local resources, capabilities, and market gaps; focus exclusively on leveraging the core competency where you have a potential advantage."
+    },
+    {
+      "advice": "Adopt learning curve pricing: start with low prices to stimulate volume, improve yields through experience, and continue automatic price reductions regardless of immediate demand.",
+      "how_to": "Set initial prices low to attract volume, track yield improvements, and implement a formula for periodic price cuts (e.g., quarterly) to drive further volume and cost reductions."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Pipe smoking prolongs life and benefits mental longevity, contrary to the widespread belief that smoking is harmful.",
+      "context": "Morris Chang states he still smokes a pipe, believes it is beneficial for his mental life, and claims it has prolonged his life despite common health warnings."
+    },
+    {
+      "claim": "A contract manufacturer like TSMC can achieve 40% operating margins, which is counterintuitive given the typical low margins in manufacturing and foundry services.",
+      "context": "Most contract manufacturers operate with low margins due to commoditization, yet TSMC's technological leadership, scale, and pricing strategy enable exceptionally high profitability."
+    }
+  ],
+  "episode_id": "tsmc-remastered",
+  "episode_url": "https://podscripts.co/podcasts/acquired/tsmc-remastered",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T03:13:22.601346"
+}

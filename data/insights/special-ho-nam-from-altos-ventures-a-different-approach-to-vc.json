@@ -1,0 +1,70 @@
+{
+  "guest_name": "Ho Nam",
+  "expertise_area": "Venture capital investing in early-stage technology companies with a focus on value investing principles",
+  "episode_title": "Ho Nam from Altos Ventures on Applying Berkshire Hathaway Principles to Early-Stage Tech Investing",
+  "key_insights": [
+    {
+      "insight": "The hedgehog vs. fox framework is crucial for identifying founders with true life's mission rather than just serial entrepreneurship",
+      "quote": "And the hedgehog concept was kind of new to us still. We published this blog post in 2006 about the fox and the hedgehog in Silicon Valley.",
+      "importance": "high"
+    },
+    {
+      "insight": "Becoming a Registered Investment Advisor enabled larger follow-on investments through Special Purpose Vehicles",
+      "quote": "And so because we had done that for Wuwa Brothers, that's what allowed us to do all those other Roblox SPVs.",
+      "importance": "high"
+    },
+    {
+      "insight": "Capital efficiency and scrappiness are non-negotiable traits in the entrepreneurs they back",
+      "quote": "It's just like the Altos. We like these really bootstrapped, kind of scrappy, capital efficient kind of entrepreneurs. We don't like burning a lot of money.",
+      "importance": "high"
+    },
+    {
+      "insight": "Separating fund management decisions from pure investment decisions is critical to avoid costly mistakes",
+      "quote": "So anyway, we had these bids, right? And we said, well, geez, at that price, we're not going to sell. Actually, we said at that price, we should be buyers.",
+      "importance": "high"
+    },
+    {
+      "insight": "The $10-20 million revenue range ('first base') is when they get serious about evaluating a company's scalability potential",
+      "quote": "Around the time a company gets to about a $10 to $20 million scale, that's what we call first base.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Roblox investment strategy",
+    "Wooa Brothers (Korean food tech) investment",
+    "Hedgehog vs. fox framework (Jim Collins)",
+    "SPVs (Special Purpose Vehicles) for secondary investments",
+    "RIA (Registered Investment Advisor) registration",
+    "DPI (Distributed to Paid-In capital)",
+    "Capital efficiency in startups",
+    "Founder mission and motivation"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "When facing LP pressure for early liquidity, create your own tender process via SPV",
+      "how_to": "Run an SPV that lets LPs liquidate positions without forcing a sale of your core position, ideally on a no-fee, no-carry basis for rollovers to align interests"
+    },
+    {
+      "advice": "Look for early signs of founder motivation beyond financial gain",
+      "how_to": "Seek evidence of founders giving back or fulfilling promises before achieving major financial success (like selling shares pre-billionaire status to honor commitments)"
+    },
+    {
+      "advice": "Explicitly distinguish between decisions made for fund management purposes vs. investment merits",
+      "how_to": "Articulate clearly why each decision is being made - whether it serves the fund's needs (like DPI pressure) or represents a pure investment opportunity based on fundamentals"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Steady, predictable returns (like Bernie Madoff without fraud) are not the ideal outcome for exceptional venture returns",
+      "context": "Most LPs want steady returns, but this mindset leads to missing out on the exceptional outcomes that drive venture returns; Ho argues they want 'Bernie Madoff without the fraud' which contradicts seeking outsized outcomes"
+    },
+    {
+      "claim": "Selling early for liquidity can be a multi-billion dollar mistake in venture investing",
+      "context": "Conventional wisdom advocates taking profits early, but their experience with Roblox showed that early selling was a tremendous opportunity cost - what they thought was a $200 million mistake turned out to be over a billion dollar mistake"
+    }
+  ],
+  "episode_id": "special-ho-nam-from-altos-ventures-a-different-approach-to-vc",
+  "episode_url": "https://podscripts.co/podcasts/acquired/special-ho-nam-from-altos-ventures-a-different-approach-to-vc",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T01:43:02.182923"
+}

@@ -1,0 +1,79 @@
+{
+  "guest_name": "Acquired - Episode 12",
+  "expertise_area": "Technology acquisitions and M&A strategy",
+  "episode_title": "Facebook's Attempted Acquisition of Snapchat for $3 Billion",
+  "key_insights": [
+    {
+      "insight": "Snapchat originated from a disappearing photo idea shared between fraternity brothers, initially dismissed as a 'million dollar idea' but later validated by organic high school adoption.",
+      "quote": "he's like i sent this uh i sent this picture to this girl uh last night... i i got this idea for an app that you can make pictures disappear",
+      "importance": "high"
+    },
+    {
+      "insight": "Snapchat's early growth was fueled by high schoolers using it to communicate when Facebook was blocked on school-issued iPads, creating an accidental market fit.",
+      "quote": "They, they also made it so you couldn't install Facebook, which is actually, it's incredibly ironic that the fact that those iPads didn't have Facebook is why they needed a different way to communicate. So they installed Snapchat.",
+      "importance": "high"
+    },
+    {
+      "insight": "Facebook's failed 'Poke' clone inadvertently boosted Snapchat's legitimacy and user growth by driving attention to the original app.",
+      "quote": "I believe you know Evan then is quoted as saying like this was this is basically like Merry Christmas to Snapchat when Facebook did this because it brought so much attention to the platform",
+      "importance": "high"
+    },
+    {
+      "insight": "Snapchat's culture actively rejects industry best practices, valuing originality over copying competitors, which has been central to its innovation.",
+      "quote": "one of the things that talks about, you know, it's notoriously been hard to work for Evan. And there's been a lot of employee turnover at Snapchat. But one of the things it says in there is that, like, any discussion of, like, well, we have problem X or we need to do thing Y. And so we should just look at what, you know, other people have done on that. Like, what did Google do? What did Facebook do? Like, that will get you fired like right away",
+      "importance": "high"
+    },
+    {
+      "insight": "Snapchat's long-term opportunity lies in capturing brand advertising dollars from television by offering immersive, contextual ad experiences rather than direct response targeting.",
+      "quote": "I think Snapchat's opportunity is enormous because brand advertising currently is and has always been much larger than transaction-based advertising... And now it's a race to what platform can effectively steal from television advertising.",
+      "importance": "high"
+    },
+    {
+      "insight": "Acquiring Snapchat would likely have failed for Facebook due to cultural mismatch, as Evan Spiegel's leadership style and product vision are fundamentally opposed to Facebook's approach.",
+      "quote": "if Facebook had bid Snapchat up to, I don't know, $15 billion or $19 billion WhatsApp territory. And then come back in and then this guy, Evan, would come into the company and basically be like, you know, F you, everybody. Like, I do things completely differently here.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Snapchat origin story",
+    "Organic growth through constrained markets",
+    "Competitive response backfire (Facebook Poke)",
+    "Founder-led product vision and company culture",
+    "Brand advertising vs. direct response models",
+    "Attention economy mechanics",
+    "Acquisition cultural integration risks"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Solve a specific problem for a narrow audience first before scaling",
+      "how_to": "Identify constrained use cases (like texting when Facebook is blocked) and perfect the solution for that niche before expanding"
+    },
+    {
+      "advice": "Founders should establish equity splits early in the company lifecycle",
+      "how_to": "Have frank conversations about ownership and contributions before significant work begins to prevent future conflicts"
+    },
+    {
+      "advice": "Question whether established industry playbooks apply to your unique context when innovating",
+      "how_to": "Actively evaluate if copying competitors' tactics fits your mission; be willing to invent novel approaches when conventions don't align"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Facebook's failed attempt to clone Snapchat (Poke) actually helped Snapchat grow by legitimizing it and driving user attention",
+      "context": "Conventional wisdom suggests competitive cloning destroys startups, but here the clone brought massive legitimacy and awareness to Snapchat"
+    },
+    {
+      "claim": "Declining Facebook's $3 billion acquisition offer was the correct decision for Snapchat despite appearing irrational at the time",
+      "context": "Most observers thought turning down $3B for a pre-revenue app was foolish, but Snapchat's subsequent growth to ~$16B+ valuation validated the rejection"
+    },
+    {
+      "claim": "Snapchat could not have thrived as part of Facebook due to fundamental cultural incompatibility, making the failed acquisition beneficial for both companies",
+      "context": "Standard acquisition logic assumes synergies create value, but here the hosts argue Snapchat's unique anti-Facebook ethos would have been destroyed within the parent company"
+    }
+  ],
+  "episode_id": "episode-12-snapchat",
+  "episode_url": "https://podscripts.co/podcasts/acquired/episode-12-snapchat",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T19:10:16.923056",
+  "_name_source": "metadata"
+}

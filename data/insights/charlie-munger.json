@@ -1,0 +1,95 @@
+{
+  "guest_name": "Charlie Munger",
+  "expertise_area": "Investing and Business Strategy",
+  "episode_title": "Charlie Munger on Investing, Partnerships, and Business Wisdom",
+  "key_insights": [
+    {
+      "insight": "True investing means wanting to be 'the house, not the punter' with odds in your favor",
+      "quote": "Warren wanted the odds in his favor, not somebody else. It's just so simple if you're Warren. You want the house, you want to be the house, not the punter.",
+      "importance": "high"
+    },
+    {
+      "insight": "Short-term trading should be taxed to eliminate speculation that resembles gambling",
+      "quote": "If I were running the world, I would have a tax on short-term gains with no offset for losses on anything. And I would just drive this whole crowd of people out of business.",
+      "importance": "high"
+    },
+    {
+      "insight": "Renaissance Technologies profited by recognizing market trends and using leverage",
+      "quote": "They sifted all this data from the past... Up, up, for two closing prices, and down, down were more common than down, up, or up, down... And they just programmed the computers to automatically buy on one thing on the first up day and then sell before the end of the second day.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Costco's success requires relentless execution over decades, not just a good business model",
+      "quote": "It takes a lot of good execution to do it. You really have to set out to do it and then do it with criticism every day, every week, every year for 40 years.",
+      "importance": "high"
+    },
+    {
+      "insight": "Enduring partnerships thrive when partners have complementary skills and naturally divide responsibilities",
+      "quote": "It helps if you like one another and enjoy working together... A lot of partnerships that work well for a long time happen because one's good at one thing and one's good at another. They just naturally divide it.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Venture capital is poorly structured, enriching managers while delivering poor returns to investors",
+      "quote": "I think it's very poorly done... The world is full of ex-G, Goldman Sachs partners that formed a private fund, and they manage a billion dollars or something like that, and they charge two points off the top plus the spending. And that enables them to make very handsome livings themselves. But the endowments are not getting a good return.",
+      "importance": "high"
+    },
+    {
+      "insight": "Bitcoin has value as an independent store of value not tied to any nation state",
+      "quote": "Is it good to have an independent store of value that is not pegged to the nation state? Well, of course, it's good for the world as a whole to have a way of having some currency.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Exceptional success requires intelligence, hard work, and luck - all three are necessary",
+      "quote": "Almost everything has three things. They're very intelligent, they've worked very hard, and they were very lucky. It takes all three to get them on this list of the super successful.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Costco's low SKU count business model",
+    "Investing vs gambling distinction",
+    "Short-term trading algorithms",
+    "Partnership dynamics in business",
+    "Venture capital fee structures",
+    "Bitcoin as independent store of value",
+    "Renaissance Technologies' trading strategy",
+    "Berkshire Hathaway partnership model",
+    "Electric vehicle industry (BYD)",
+    "Brand value and pricing power (Hermes, See's Candies)"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "When you know you have an edge, bet heavily on your best opportunities",
+      "how_to": "Work at it through extensive reading, thinking, and visiting to develop conviction in your advantage"
+    },
+    {
+      "advice": "Build enduring partnerships by finding complementary skill sets",
+      "how_to": "Identify what each partner excels at and naturally divide responsibilities based on those strengths"
+    },
+    {
+      "advice": "Avoid short-term trading speculation that resembles gambling",
+      "how_to": "Focus on long-term investing where you have a structural advantage as 'the house' rather than the punter"
+    },
+    {
+      "advice": "Seek businesses with low capital requirements and high inventory turnover",
+      "how_to": "Study companies like Costco that operate with minimal capital investment while maintaining high efficiency"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Venture capital is 'very poorly done' in society",
+      "context": "Contrary to the popular belief that VC drives innovation, Charlie argues the fee structure enriches managers while delivering poor returns to investors like endowments"
+    },
+    {
+      "claim": "Bitcoin is good as an independent store of value not pegged to nation states",
+      "context": "Surprising given his age and traditional value investing background, as most older investors are skeptical of cryptocurrency's utility"
+    },
+    {
+      "claim": "Short-term gains should be taxed with no offset for losses to drive speculators out of business",
+      "context": "Contrary to free market views that oppose additional taxes on trading, Charlie sees this as necessary to reduce harmful speculation that resembles gambling"
+    }
+  ],
+  "episode_id": "charlie-munger",
+  "episode_url": "https://podscripts.co/podcasts/acquired/charlie-munger",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T04:25:04.392677"
+}

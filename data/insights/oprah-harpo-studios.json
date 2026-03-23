@@ -1,0 +1,69 @@
+{
+  "guest_name": "Oprah Winfrey",
+  "expertise_area": "media entrepreneurship and television hosting",
+  "episode_title": "Season 6, Episode 8: Oprah Winfrey and Harpo Studios",
+  "key_insights": [
+    {
+      "insight": "Oprah's early realization of Black identity and ambition after seeing Diana Ross on Ed Sullivan.",
+      "quote": "I stopped wanting to be white when I was 10 years old and I saw Diana Ross and the Supremes perform on the Ed Sullivan show. I was watching television on the linoleum floor in my mother's apartment. I'll never forget it. It was the first time I had ever seen a colored person wearing diamonds that I knew were real.",
+      "importance": "high"
+    },
+    {
+      "insight": "Ownership mindset over talent-for-hire as a path to lasting wealth and control.",
+      "quote": "Don't be talent for hire, own yourself. Don't take a salary, take a piece of the action.",
+      "importance": "high"
+    },
+    {
+      "insight": "Consistently leveraging non-traditional credentials to overcome default expectations (white male).",
+      "quote": "the default pick for whatever she was trying to achieve would not have been her. It would have been in all likelihood a white male. And so she always had to do a non-traditional thing to give herself a platform and a credential for a reason why she would be the obvious choice over the default choice.",
+      "importance": "high"
+    },
+    {
+      "insight": "Using trauma as motivation to reinvent oneself and pursue new goals.",
+      "quote": "I went back to school. I'm not a soul new nobody. Otherwise I never would have had this life that I've had.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Pioneering the influencer model decades before social media.",
+      "quote": "she really invented the idea of what we today call an influencer.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "television syndication",
+    "media ownership",
+    "overcoming adversity",
+    "early career credential building",
+    "influencer marketing",
+    "Harpo Studios",
+    "Oprah Winfrey Show"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Negotiate for ownership stakes or profit-sharing rather than fixed salary.",
+      "how_to": "Use your track record to demand equity or a share of revenue in employment contracts."
+    },
+    {
+      "advice": "Pursue unique experiences and credentials that differentiate you from the default candidate in your field.",
+      "how_to": "Enter competitions, create side projects, or seek unconventional platforms that highlight your strengths."
+    },
+    {
+      "advice": "Leverage early successes to negotiate better deals and higher value opportunities.",
+      "how_to": "After proving success in a smaller market, use that evidence to secure larger platforms or national syndication."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Hiring a black, overweight woman for a prime-time talk show was a contrarian bet that succeeded by appealing to an underserved audience.",
+      "context": "Most stations would choose a conventional host; Dennis Swanson's decision to hire Oprah went against consensus and yielded massive ratings."
+    },
+    {
+      "claim": "True power and wealth in media come from owning production, not just being on-screen talent.",
+      "context": "Many aspire to be stars; Oprah learned from Quincy Jones and Jeffrey Jacobs that ownership yields greater control and financial upside."
+    }
+  ],
+  "episode_id": "oprah-harpo-studios",
+  "episode_url": "https://podscripts.co/podcasts/acquired/oprah-harpo-studios",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T23:19:03.896878"
+}

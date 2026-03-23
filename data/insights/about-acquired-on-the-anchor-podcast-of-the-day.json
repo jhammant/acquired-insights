@@ -1,0 +1,76 @@
+{
+  "guest_name": "Ben Gilbert, David Rosenthal",
+  "expertise_area": "Technology acquisitions and IPOs analysis, business history podcasting",
+  "episode_title": "Inside Acquired: How Ben and David Built Their Technology Podcast",
+  "key_insights": [
+    {
+      "insight": "The podcast uses technology acquisitions and IPOs as a vehicle to tell deeper company narratives and explore business themes.",
+      "quote": "We are a podcast about technology acquisitions and IPOs. But that's really kind of the vehicle for which we tell the narrative of the story of these companies and how they were founded and how they morphed into what they are today and really all the way through conjecture about the future.",
+      "importance": "high"
+    },
+    {
+      "insight": "Researching independently then sharing unique findings creates more engaging podcast dynamics than collaborative research.",
+      "quote": "So yeah, now we both know the structure of the show and we do our research independently. And then we try and sort of outdo one another on the show of, oh, but did you find this crazy little detail about the company?",
+      "importance": "high"
+    },
+    {
+      "insight": "Small acquisitions with few employees can have massive industry impact that's overlooked in mainstream coverage.",
+      "quote": "...like like we're gonna do sound jam here in a little bit and you know nobody's heard of that company it was three people and like the impact that that had on apple on the music industry on podcasting just like can't be overstated...",
+      "importance": "medium"
+    },
+    {
+      "insight": "Major tech products often originate from unexpected, personal use cases rather than grand business strategies.",
+      "quote": "And then Evan Spiegel's mom told her about Snapchat and then she started using it with her friends in her class in LA to like be able to get around this restriction and message one another. And that was like the seed of how the viral growth started. And it's like, you can't make this stuff up.",
+      "importance": "high"
+    },
+    {
+      "insight": "Examining business events with 10-15 years of historical perspective provides clearer insights than real-time coverage.",
+      "quote": "We rarely even cover stories that are happening in real time. We like to dig up interesting things that happened 10 to 15 years ago that we now have historical perspective on and really review those.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Podcast communities can create unexpected professional opportunities beyond content consumption.",
+      "quote": "Several people, both at Madrona and some of our portfolio companies, have actually gotten jobs and have made hires through the podcast and through the Slack community, which is just so awesome. I mean, we never thought that this would be happening.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Technology acquisition analysis",
+    "Podcast production workflow",
+    "Snapchat viral growth origins",
+    "Facebook IPO (2012) analysis",
+    "Push Pop Press acquisition by Facebook",
+    "Sound Jam acquisition by Apple",
+    "Business counterfactual thinking",
+    "Podcast community building via Slack",
+    "Historical business perspective"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Research podcast topics independently before discussing with co-hosts to create engaging dissonance.",
+      "how_to": "Each host researches separately using their own methods, then shares unique findings during recording to create natural dialogue and surprise."
+    },
+    {
+      "advice": "Create a dedicated Slack community for your podcast topic to foster listener engagement and unexpected opportunities.",
+      "how_to": "Set up a Slack workspace, promote it in episodes/show notes, actively participate in discussions, and encourage listeners to share related opportunities."
+    },
+    {
+      "advice": "Look beyond headline deals to research small acquisitions with outsized industry influence.",
+      "how_to": "Search for acquisitions involving companies with <10 employees that later influenced major platform features or industry trends."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Researching podcast topics together with your co-host makes episodes less interesting and engaging.",
+      "context": "Most podcast teams collaborate on research, but they found it created identical narratives and reduced conversational dynamism; independent research followed by sharing unique insights creates better listener experience."
+    },
+    {
+      "claim": "Focusing on historical business events (10+ years old) provides better insights than covering breaking news.",
+      "context": "While many business podcasts prioritize recent events, they argue historical perspective allows for clearer analysis of outcomes, themes, and lessons without the noise of immediate reactions."
+    }
+  ],
+  "episode_id": "about-acquired-on-the-anchor-podcast-of-the-day",
+  "episode_url": "https://podscripts.co/podcasts/acquired/about-acquired-on-the-anchor-podcast-of-the-day",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T16:02:38.012923"
+}

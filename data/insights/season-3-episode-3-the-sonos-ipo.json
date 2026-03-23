@@ -1,0 +1,68 @@
+{
+  "guest_name": "Acquired - Season 3, Episode 3",
+  "expertise_area": "",
+  "episode_title": "Sonos IPO",
+  "key_insights": [
+    {
+      "insight": "Sonos spent seven years developing before selling their first speaker",
+      "quote": "Sonos did not sell a speaker until seven years into the company's existence, which is a little shocking based on the company that we know today",
+      "importance": "high"
+    },
+    {
+      "insight": "Exceptional product longevity with 93% of speakers still active after 13 years",
+      "quote": "93% of the speakers that it has sold over the last 13 years are still active today",
+      "importance": "high"
+    },
+    {
+      "insight": "Initial pricing misaligned with target market capabilities",
+      "quote": "the zp100 it costs twelve hundred dollars so like i don't care how much of a you know young budding audiophile you are you're not spending twelve1,200 on this thing",
+      "importance": "high"
+    },
+    {
+      "insight": "The $199 Play 1 was Sonos' true mainstream breakthrough",
+      "quote": "They introduced the play one for $199. So now they are like solidly in the mainstream on the device side. And this play one is like totally company changing.",
+      "importance": "high"
+    },
+    {
+      "insight": "Sonos was slow to adapt to voice assistant market shift",
+      "quote": "We were late to recognize the impact of the Echo and the Echo Dot. I mean, the Echo Dot, Amazon sells these things like when they go on sale for 30 bucks. Like, it's crazy.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Mesh networking (2002 implementation)",
+    "TruePlay room calibration technology",
+    "Spotify music streaming integration",
+    "Voice assistant multi-ecosystem support",
+    "Backward compatibility engineering"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Monitor for accessibility-driven disruptions even when they conflict with premium positioning",
+      "how_to": "Track emerging consumer behaviors that prioritize ease of use over audiophile quality"
+    },
+    {
+      "advice": "Build customer loyalty through long-term product support commitments",
+      "how_to": "Design upgradable hardware and commit to multi-year firmware update schedules"
+    },
+    {
+      "advice": "Use international revenue mix as a product-market fit indicator",
+      "how_to": "Analyze geographic sales distribution beyond domestic markets to assess true scalability"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Supporting multiple voice assistants provides value through customer option value",
+      "context": "Contrary to typical tech strategy of creating ecosystem lock-in to increase switching costs"
+    },
+    {
+      "claim": "Delaying Spotify Connect integration was justified despite potential growth loss",
+      "context": "Goes against conventional wisdom of always prioritizing platform integration when possible"
+    }
+  ],
+  "episode_id": "season-3-episode-3-the-sonos-ipo",
+  "episode_url": "https://podscripts.co/podcasts/acquired/season-3-episode-3-the-sonos-ipo",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T00:32:19.217120",
+  "_name_source": "metadata"
+}

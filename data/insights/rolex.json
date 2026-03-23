@@ -1,0 +1,68 @@
+{
+  "guest_name": "Acquired",
+  "expertise_area": "Business history and company analysis",
+  "episode_title": "Rolex",
+  "key_insights": [
+    {
+      "insight": "Rolex's extreme secrecy despite global brand fame",
+      "quote": "They're one of the most secretive companies that we have ever studied.",
+      "importance": "high"
+    },
+    {
+      "insight": "Rolex wasn't founded in Switzerland or by a Swiss person",
+      "quote": "This is the story of the most successful Swiss watch company, but it wasn't founded in Switzerland or even by a Swiss person.",
+      "importance": "high"
+    },
+    {
+      "insight": "The Rolex name was created through systematic letter combination inspired by Kodak",
+      "quote": "I tried combining the letters of the alphabet in every possible way. This gave some hundred names, but none of them felt quite right. It was one morning when I was sitting on the upper level of a double-decker bus... a good genie whispered in my ear, Rolex.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Chronometer certification was critical for maritime navigation safety",
+      "quote": "Celestial navigation if you're involved in anything in shipping the maritime trade is critical. If you have a crappy timepiece you're involved in anything and shipping the maritime trade is critical. If you have a crappy timepiece, you're going to go to the wrong place because you're using it for navigation.",
+      "importance": "high"
+    },
+    {
+      "insight": "Early success came from focusing on specialty horological products and new lines",
+      "quote": "From the very outset, our success was assured by our fundamental policy to trade only in specialty horological products and especially in new lines.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Swiss \u00e9tablissage manufacturing system",
+    "Chronometer certification for maritime navigation",
+    "Wristwatch adoption driven by military use (Boer War/WWI)",
+    "Rolex brand naming strategy",
+    "Impact of WWI tariffs on Swiss watch industry"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Create a distinctive brand name that's short, easy to pronounce globally, and meaningless",
+      "how_to": "Follow the Kodak/Rolex model: develop a name through systematic combination that works in all languages and has no prior associations"
+    },
+    {
+      "advice": "Differentiate through specialty products rather than competing on commodities",
+      "how_to": "Focus on 'specialty horological products and especially in new lines' as Rolex did with traveling/wristwatches to avoid commodity markets"
+    },
+    {
+      "advice": "Seek third-party validation to establish credibility for new product categories",
+      "how_to": "Submit products to independent testing institutions like Rolex did with Kew Observatory for chronometer certification to legitimize innovations"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Rolex achieves luxury status while selling high volume (over 1M units/year)",
+      "context": "Contrary to typical luxury brands that restrict supply (e.g., Hermes Birkin), Rolex maintains top-tier luxury perception while selling over a million watches annually at ~$13k average price"
+    },
+    {
+      "claim": "Early wristwatch innovation failed due to premature market timing despite correct vision",
+      "context": "Hans Rolex's Boer War-era wristwatch investment was ahead of market demand; the innovation only succeeded after WWI created genuine need for accurate wristwatches, showing that being 'right too early' is indistinguishable from being wrong"
+    }
+  ],
+  "episode_id": "rolex",
+  "episode_url": "https://podscripts.co/podcasts/acquired/rolex",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T23:43:21.603276",
+  "_name_source": "metadata"
+}

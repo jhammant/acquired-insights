@@ -1,0 +1,68 @@
+{
+  "guest_name": "Acquired - Acquired Episode 17",
+  "expertise_area": "technology acquisitions and business history",
+  "episode_title": "Google's acquisition of Waze",
+  "key_insights": [
+    {
+      "insight": "Waze's key innovation was crowdsourcing real-time traffic data from users rather than relying on passive data collection",
+      "quote": "the key insight in Waze was like, hey, people are driving around with this stuff. They should be sending data back about what's really going on in real time.",
+      "importance": "high"
+    },
+    {
+      "insight": "Google acquired Waze primarily as a defensive move to prevent Facebook from obtaining its valuable data and user base",
+      "quote": "Like they did not want Facebook to have this.",
+      "importance": "high"
+    },
+    {
+      "insight": "Waze's real value to Google lies in its active user-reported data (accidents, police, etc.) which complements Google Maps' passive data",
+      "quote": "having real time data and not just passive data being streamed back from the phone like they're doing with Google Maps",
+      "importance": "high"
+    },
+    {
+      "insight": "Waze disrupted the navigation app market by offering free turn-by-turn navigation monetized through data collection rather than user payments",
+      "quote": "turn by turn navigation apps you know cost 50 to 100 dollars you know but ways can just give it away for free because they're going to get their value out of getting the data right",
+      "importance": "medium"
+    },
+    {
+      "insight": "The acquisition represents a shift toward valuing data assets over traditional business models in tech acquisitions",
+      "quote": "Hey, this was a data asset.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Crowdsourced real-time traffic data collection",
+    "User-reported road incidents (police, accidents, speed traps)",
+    "Defensive acquisitions to prevent competitor access to strategic assets",
+    "Location-based data for autonomous vehicle development",
+    "Free software monetized through user data and network effects"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Consider offering your product for free if you can monetize through alternative means like data or network effects",
+      "how_to": "Identify what users currently pay for in your industry and determine if you can provide equivalent value for free while monetizing through data collection, advertising, or premium features"
+    },
+    {
+      "advice": "Design advertising that integrates naturally with the user experience of specific applications rather than using disruptive banner ads",
+      "how_to": "Study how users interact with your target application and create ad formats that feel like a natural extension of the core experience"
+    },
+    {
+      "advice": "Build products with global scalability from inception, leveraging universal platforms and behaviors",
+      "how_to": "Design your product to transcend cultural and language barriers by utilizing globally recognized platforms (like Facebook, Google) and focusing on universal human behaviors"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Google's acquisition of Waze was not driven by superior technology but by strategic defensive considerations",
+      "context": "Google Maps already had comparable passive traffic data capabilities; the acquisition was primarily to prevent Facebook from obtaining Waze's active user-reported data and growing user base"
+    },
+    {
+      "claim": "Waze's $1 billion valuation had little relation to its current monetization efforts at the time of acquisition",
+      "context": "Despite having immature monetization (limited sponsored locations, etc.), Waze was valued for its future data potential and strategic importance rather than present revenue"
+    }
+  ],
+  "episode_id": "acquired-episode-17-waze",
+  "episode_url": "https://podscripts.co/podcasts/acquired/acquired-episode-17-waze",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T03:51:59.719923",
+  "_name_source": "metadata"
+}

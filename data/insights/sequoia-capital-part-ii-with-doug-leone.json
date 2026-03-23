@@ -1,0 +1,88 @@
+{
+  "guest_name": "Doug Leone",
+  "expertise_area": "Venture capital and Sequoia Capital leadership",
+  "episode_title": "Season 6, Episode 2 of Acquired - Part two of the Sequoia capital story",
+  "key_insights": [
+    {
+      "insight": "Doug transformed from insufferable to charming through self-awareness and effort over time",
+      "quote": "I went from insufferable to charming. It's amazing how it happens.",
+      "importance": "high"
+    },
+    {
+      "insight": "Sequoia's core philosophy is letting founders figure things out themselves rather than micromanaging",
+      "quote": "They left us alone and let us figure it out.",
+      "importance": "high"
+    },
+    {
+      "insight": "During the 2000-2002 downturn, Sequoia chose to reinvest gains rather than take losses, returning capital to LPs",
+      "quote": "No one was going to lose money at Sequoia Capital.",
+      "importance": "high"
+    },
+    {
+      "insight": "The complementary partnership between Doug and Michael Moritz was a key strength due to their different styles",
+      "quote": "It was amazing how two different cats with two different backgrounds, with two different styles, who got along a lot and really argued some... That is a strength.",
+      "importance": "high"
+    },
+    {
+      "insight": "Being the first investor ('first dollar') is Sequoia's most important strategic priority",
+      "quote": "The most important thing, as I said, is to be the first $100,000 to help that founder.",
+      "importance": "high"
+    },
+    {
+      "insight": "Sequoia's culture focuses on finding quirky individuals with something to prove who've experienced shock to their systems",
+      "quote": "Our little secret is our culture... finding these quirky individuals who've had shock to their systems, who have something to prove",
+      "importance": "medium"
+    },
+    {
+      "insight": "Sequoia prefers to go out of business quickly rather than slowly, maintaining a bias for action",
+      "quote": "Everybody at Sequoia would know we'd rather go out of business in a week than in five years, for sure.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Venture capital partnership dynamics",
+    "Founder-investor relationships",
+    "Economic downturn navigation in VC",
+    "Global expansion of VC firms (China/India)",
+    "Building firm culture",
+    "Product market fit",
+    "Stages of company funding (seed to growth)",
+    "Immigrant entrepreneur experience"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Entrepreneurs should focus on achieving product market fit first before seeking investor help for scaling",
+      "how_to": "If you got product market fit, we can help you with everything else. When founders are meandering early on focusing on future work, just let them create."
+    },
+    {
+      "advice": "Investors must stay disciplined on core principles regardless of firm growth",
+      "how_to": "Focus on the market, founders come first, listen to what entrepreneurs tell you, don't run your mouth, be a business partner, not an investor."
+    },
+    {
+      "advice": "Build teams by placing quirky individuals with something to prove in environments of teamwork and trust",
+      "how_to": "Put them in an environment of teamwork and trust. Take comp off the table, let them know it's okay to make mistakes, and instill a culture seeking truth rather than personal agendas."
+    },
+    {
+      "advice": "During downturns, reinvest gains to return capital rather than taking the easy way out",
+      "how_to": "When we had gains, we reinvested it... We wanted to have the pride of never losing money."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "It's better to be the #2 firm rather than #1 because #1 gets sniped at from behind",
+      "context": "Sometimes you don't want to be number one because then there's people sniping at you from behind... I'm perfectly happy to be in two... It's better to be two."
+    },
+    {
+      "claim": "Success is a drug that makes investors lazy and less hardworking over time",
+      "context": "Success is a drug. And you can't fall prey to that. We've had investors here that have been successful, made some money and didn't work as hard."
+    },
+    {
+      "claim": "Past success markers like IPO posters can be detrimental to future performance",
+      "context": "It's interesting that you talk about how it's a negative, all the previous success... Look at this room. Barron. No posters in this room."
+    }
+  ],
+  "episode_id": "sequoia-capital-part-ii-with-doug-leone",
+  "episode_url": "https://podscripts.co/podcasts/acquired/sequoia-capital-part-ii-with-doug-leone",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T01:11:54.900638"
+}

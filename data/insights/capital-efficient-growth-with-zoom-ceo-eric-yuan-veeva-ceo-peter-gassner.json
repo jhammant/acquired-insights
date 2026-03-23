@@ -1,0 +1,78 @@
+{
+  "guest_name": "EricYuan, Peter Gassner",
+  "expertise_area": "Capital efficient growth and building scalable technology companies",
+  "episode_title": "Capital Efficient Growth Lessons from Zoom and Viva CEOs at Emergence Capital CEO Summit",
+  "key_insights": [
+    {
+      "insight": "Capital efficiency is primarily a mindset and culture issue rather than just a business model characteristic",
+      "quote": "And so I think one of the things that it illustrated to David and I is capital efficiency is a mindset and culture thing more than a business model thing.",
+      "importance": "high"
+    },
+    {
+      "insight": "True customer understanding requires listening to what customers feel, not just what they say",
+      "quote": "You have to listen to what they feel, not what they say.",
+      "importance": "high"
+    },
+    {
+      "insight": "Internal operational efficiency directly translates to capital efficiency and cash flow generation",
+      "quote": "That efficiency translates to capital efficiency, which translates to gross margin, well, not gross, to operational margins, which translates to cash flow, which is the whole point.",
+      "importance": "high"
+    },
+    {
+      "insight": "Hiring for potential and growth mindset trumps hiring for pure experience in early stages",
+      "quote": "I always wanted to have some people with some range, you know, they could get very hands-on, but also grow into managing. I guess I've always thought to try to get people to do something that they haven't done before, so they would have a little bit more mojo.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Optimizing for long-term customer value is better than locking customers into long-term contracts",
+      "quote": "Yeah, we didn't do that because I was always optimizing for the long-term value, which is the annual value per customer. So if I had to give the customer terms that would lock them in, I thought that's actually shrinking my market because they'll pay less if they're locked in.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Capital efficient growth strategies",
+    "Product-market fit validation through customer emotion",
+    "Hiring for potential vs. experience",
+    "Marketing spend optimization timing",
+    "Long-term customer value optimization",
+    "Vertical-specific SaaS business models (life sciences)",
+    "Founder mindset and company culture",
+    "Enterprise sales strategies without long-term lock-ins"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Validate product ideas by understanding customer emotions and pain points, not just surface-level feedback",
+      "how_to": "Ask customers what they're currently using and whether they feel emotionally attached to it or getting real value from it. Dig deeper when they say 'no' to understand what they're actually using and why they don't love it."
+    },
+    {
+      "advice": "Focus on internal efficiency as a path to capital efficiency",
+      "how_to": "Analyze how competitors achieve results and determine how to deliver equivalent value with fewer resources (e.g., 50 sales reps instead of 100) by improving product effectiveness and internal processes."
+    },
+    {
+      "advice": "Delay building marketing teams until after achieving product-market fit",
+      "how_to": "Focus exclusively on product development and early customer satisfaction in the initial years. Only build marketing functions once you have consistent customer validation and organic traction."
+    },
+    {
+      "advice": "Hire for potential and self-motivation rather than just experience",
+      "how_to": "Look for candidates who want to grow into new challenges, have a self-learning mentality, and demonstrate hunger to take on responsibilities beyond their current skill level."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Avoiding long-term customer contracts despite conventional wisdom",
+      "context": "Locking customers in with long-term contracts actually reduces long-term value because customers will pay less when locked in, and it prevents earning the business annually through continuous value delivery."
+    },
+    {
+      "claim": "Building a completely different second product rather than an add-on to the first product",
+      "context": "Most companies try to leverage existing sales teams by building add-on products, but truly transformative growth requires building products so different they require entirely different buyers, products, and code lines to avoid internal cannibalization and unlock new markets."
+    },
+    {
+      "claim": "Not raising additional capital after achieving cash flow profitability",
+      "context": "Most companies continue raising money after becoming profitable, but Peter Gassner never raised another round after Viva achieved cash flow positivity, demonstrating that profitability can fund growth without dilution when capital efficiency is prioritized."
+    }
+  ],
+  "episode_id": "capital-efficient-growth-with-zoom-ceo-eric-yuan-veeva-ceo-peter-gassner",
+  "episode_url": "https://podscripts.co/podcasts/acquired/capital-efficient-growth-with-zoom-ceo-eric-yuan-veeva-ceo-peter-gassner",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T17:59:32.037305"
+}

@@ -1,0 +1,74 @@
+{
+  "guest_name": "Andy Grove",
+  "expertise_area": "Business strategy and semiconductor industry leadership",
+  "episode_title": "Intel and their incredible bet-the-company move on their newly emerging microprocessor business in 1985",
+  "key_insights": [
+    {
+      "insight": "Strategic inflection points occur when fundamentals face 10X changes in competitive forces, requiring radical reevaluation of business assumptions.",
+      "quote": "sooner or later, something fundamental in your business world will change.",
+      "importance": "high"
+    },
+    {
+      "insight": "Exiting a core business that has become commoditized can be necessary for survival, even when it defines the company's identity.",
+      "quote": "well they just get us out of the memory business",
+      "importance": "high"
+    },
+    {
+      "insight": "Psychological commitment exercises like firing/rehiring oneself can provide clarity for making painful strategic decisions.",
+      "quote": "well, what if you and I fire ourselves, walk out of the door to this office, rehire ourselves, turn around, come back in and do just that.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Sole sourcing strategic products creates sustainable advantage by controlling supply and enabling powerful branding, countering industry norms of second sourcing.",
+      "quote": "You want a 386 processor? You gotta buy it. You want a 32-bit x86 compatible architecture processor? There's only one place in the world to get those, and that is directly from Intel.",
+      "importance": "high"
+    },
+    {
+      "insight": "Ingredient branding can lock in end-user demand that pulls products through supply chains, making competitor replication economically unfeasible.",
+      "quote": "we will pay 50 of your marketing costs if you include in your marketing collateral that you have intel inside",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "microprocessor business",
+    "memory chips commoditization",
+    "x86 architecture",
+    "386 processor",
+    "strategic inflection point",
+    "second sourcing",
+    "ingredient brand marketing",
+    "Porter's Five Forces"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "When core business faces commoditization, consider complete exit to pursue emerging opportunities with sustainable advantage.",
+      "how_to": "Conduct a 'self-firing' exercise where leaders imagine being replaced and decide what the new leader would do about the business."
+    },
+    {
+      "advice": "For breakthrough technologies, reject industry norms of second sourcing to maintain strategic control and enable premium positioning.",
+      "how_to": "Break existing supply agreements and establish sole source provision for critical products, investing in proprietary advantages."
+    },
+    {
+      "advice": "Implement ingredient branding to create end-user demand that pulls your product through supply chains, blocking competitor entry.",
+      "how_to": "Offer co-op advertising funds to manufacturers conditional on featuring your brand prominently in their consumer marketing."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Exiting the memory business (where Intel held 80%+ market share) was necessary despite it being the company's core identity and founding purpose.",
+      "context": "Conventional wisdom would dictate doubling down on core competencies, but Grove recognized memory had become a pure commodity with no sustainable competitive advantage against Japanese producers."
+    },
+    {
+      "claim": "Refusing to second source the 386 processor went against standard industry practice where second sourcing was used for risk mitigation.",
+      "context": "Industry norm was to have multiple suppliers for critical components, but Grove bet that sole sourcing would create stronger long-term advantage through control, marketing, and ecosystem lock-in."
+    },
+    {
+      "claim": "Paying competitors' marketing costs to promote 'Intel Inside' was counterintuitive but created unbeatable market dominance.",
+      "context": "Normally companies minimize spending to help rivals, but this created end-user demand that forced PC makers to prefer Intel chips, making AMD's later entry economically unviable for years."
+    }
+  ],
+  "episode_id": "adapting-episode-3-intel",
+  "episode_url": "https://podscripts.co/podcasts/acquired/adapting-episode-3-intel",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T03:57:58.549374"
+}

@@ -1,0 +1,65 @@
+{
+  "guest_name": "Dave Mock",
+  "expertise_area": "Qualcomm history and business strategy",
+  "episode_title": "Qualcomm: The Complete History and Strategy",
+  "key_insights": [
+    {
+      "insight": "Hedy Lamarr and George Antheil invented spread spectrum technology using player piano rolls for frequency hopping to jam Nazi torpedoes in WWII.",
+      "quote": "They took two player piano scrolls that had the same, basically, song, and they mapped each note to a new frequency, and they put the same player piano in the receiver, the same scroll in the receiver that they did on the transmitter, and they pressed play on the player piano song at the same time.",
+      "importance": "high"
+    },
+    {
+      "insight": "Qualcomm patented CDMA for cellular networks in 1986 years before entering the market, anticipating the digital shift from analog.",
+      "quote": "In 1986, well before Qualcomm gets actually directly involved in the cellular industry at all, they patent the method and technique for code division multiple access applied to terrestrial cellular networks.",
+      "importance": "high"
+    },
+    {
+      "insight": "CDMA enables multiple simultaneous conversations by encoding each signal with a unique code, like people speaking different languages in the same room.",
+      "quote": "What code division basically is, as the analogy goes, is, well, everybody can communicate in whatever room they want. They're all just communicating in their own language. And the person that they're communicating to understands that language.",
+      "importance": "high"
+    },
+    {
+      "insight": "Qualcomm's first commercial product was Omnitracks for trucking logistics (used by Walmart), not cellular phones, proving their technology in a niche market first.",
+      "quote": "They win it. They start working with OmniNet. And they make it work. And one of the very first customers is, of course, Walmart, which implements it on their own proprietary fleet of trucks...",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Spread spectrum technology",
+    "Frequency hopping",
+    "Code Division Multiple Access (CDMA)",
+    "Player piano synchronization",
+    "Terrestrial cellular networks",
+    "Satellite communications",
+    "Omnitracks",
+    "Wireless semiconductor industry"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Patent core foundational technology years before market entry to establish an IP moat.",
+      "how_to": "Identify enabling technologies for future industry shifts and file broad patents early, even if immediate applications seem niche or impractical."
+    },
+    {
+      "advice": "Validate technology through consulting and adjacent markets before pursuing your primary vision.",
+      "how_to": "Take on client projects (e.g., defense or satellite work) to refine your technology, generate revenue, and build expertise while developing your main product."
+    },
+    {
+      "advice": "Solve specific industry problems first to prove commercial viability before tackling broader markets.",
+      "how_to": "Apply your core innovation to narrow use cases with clear ROI (e.g., Omnitracks for trucking logistics) to gain traction, funding, and market validation."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Spread spectrum technology, deemed impractical for WWII torpedo guidance due to technological limitations, became the foundation for modern wireless communications.",
+      "context": "Contrarian because the U.S. military abandoned it as infeasible with 1940s vacuum tube technology, but it later enabled efficient digital cellular networks when computing advanced, turning a wartime dead end into a telecom breakthrough."
+    },
+    {
+      "claim": "Qualcomm succeeded by licensing chip designs rather than building phones or networks, contrary to industry expectations that telecom success required vertical integration.",
+      "context": "Contrarian because most believed winning in telecom required owning phones, towers, and carrier relationships, but Qualcomm's fabless chip model proved more scalable, profitable, and defensible than vertically integrated approaches."
+    }
+  ],
+  "episode_id": "qualcomm",
+  "episode_url": "https://podscripts.co/podcasts/acquired/qualcomm",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T23:34:46.201759"
+}

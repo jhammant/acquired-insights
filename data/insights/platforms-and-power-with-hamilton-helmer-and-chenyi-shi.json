@@ -1,0 +1,78 @@
+{
+  "guest_name": "Hamilton Helmer, Chen Yi",
+  "expertise_area": "Business strategy and application of the Seven Powers framework to platform businesses",
+  "episode_title": "Applying Seven Powers to Platform Businesses",
+  "key_insights": [
+    {
+      "insight": "Platforms are intermediaries for transactions, not limited to digital technologies, with ancient roots like village matchmakers",
+      "quote": "We think of it as an intermediary for transactions, and that's it. I know sometimes we see people sort of think of platforms as being bounded to digital technologies. People equate the term platform as digital platforms. For us, that's actually limiting the scope of the topic because platforms really is more than that. It's a model with very ancient roots.",
+      "importance": "high"
+    },
+    {
+      "insight": "The two step changes in company value are product market fit (creating value) and power (capturing value), which are distinct and require different approaches",
+      "quote": "The first is product market fit, and the second is getting power. And they're quite distinct and involve different things.",
+      "importance": "high"
+    },
+    {
+      "insight": "Three key questions for analyzing platform power: 1) How is economic value created and how does it change with scale? 2) How do different customer groups perceive economic value and how does that change with scale? 3) What prevents competitors from reaching equivalence in value proposition?",
+      "quote": "So number one, how is economic value created on your platform? And how does that value change as your platform becomes larger or has more participants attending it? The second question is, how does each group of your customer perceive their economic value from your platform? And how does that change as your platform gets larger? And the third question is, what is preventing your competitors from getting to equivalence in that value proposition?",
+      "importance": "high"
+    },
+    {
+      "insight": "Platforms with high heterogeneity of preferences (like YouTube) can maintain power longer because the value curve diminishes slowly with scale",
+      "quote": "So the case of Uber and Lyft, we are, Ben, as you said, the drive is undifferentiated... So we can think about maybe something with high levels of heterogeneity. Think about YouTube. The content you watch has so many dimensions that you care about... in order to get to a scale where I'm good enough that this additional piece of content is not going to appeal to my users anymore, that's a much higher level of requirement of critical mass or of scale of content.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Multi-homing (customers using multiple platforms) arbitrages away differential value, threatening platform power unless switching costs exist",
+      "quote": "So in the case of right sharing business, particularly the things you really want to ask yourself is what is preventing my customers from also accessing the other platform that's competing with me and your customers referring to both your riders and your drivers. So it doesn't matter if my platform is right now larger, if technically both groups of my customers can frictionlessly multi-home on the other platform.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Platform business models",
+    "Seven Powers framework applied to platforms",
+    "Economic value creation in platforms",
+    "Customer perception of value",
+    "Competitive barriers in platform businesses",
+    "Multi-homing and platform power",
+    "Heterogeneity of preferences in platform markets",
+    "Timing of monetization for platforms"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Regularly assess the three key questions to analyze platform power",
+      "how_to": "Evaluate how economic value is created and changes with scale, how different customer segments perceive value and how that perception changes, and what prevents competitors from matching your value proposition"
+    },
+    {
+      "advice": "Analyze heterogeneity of preferences in your platform's user base",
+      "how_to": "Identify the dimensions along which user preferences vary (e.g., content types, features, use cases) to understand how slowly your value curve diminishes with scale and where power potential exists"
+    },
+    {
+      "advice": "Delay monetization until after achieving significant scale",
+      "how_to": "Prioritize user growth and engagement in early stages, then gradually increase monetization (e.g., ad loads, fees) as network effects strengthen and switching costs develop"
+    },
+    {
+      "advice": "Measure and mitigate multi-homing risks",
+      "how_to": "Quantify how easily users can switch to or use competing platforms, and identify what creates unique value or switching costs that prevent multi-homing (e.g., data accumulation, specialized features, integrated services)"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Platform power comes more from heterogeneity of preferences than from network effects alone",
+      "context": "While network effects are commonly cited as the source of platform power, the real determinant is how heterogeneous user preferences are - the more varied what users want, the slower the value curve diminishes with scale, allowing platforms to maintain power longer even in competitive markets"
+    },
+    {
+      "claim": "Ancient village matchmakers operated as platforms with the same fundamental economics as modern digital platforms like Uber or Airbnb",
+      "context": "Platforms are typically viewed as digital innovations, but the core intermediary function facilitating transactions has existed for thousands of years (e.g., matchmakers maintaining knowledge bases of eligible partners), demonstrating that the platform model's durability extends far beyond specific technologies"
+    },
+    {
+      "claim": "YouTube's power derives primarily from reducing search costs for viewers through accumulated behavioral data, not just from content volume",
+      "context": "While YouTube's dominance is often attributed to its vast content library, its real competitive advantage lies in reducing search costs through accumulated user behavior data (watch time, preferences) that competitors cannot easily replicate even with identical content libraries, making search friction a key barrier to entry"
+    }
+  ],
+  "episode_id": "platforms-and-power-with-hamilton-helmer-and-chenyi-shi",
+  "episode_url": "https://podscripts.co/podcasts/acquired/platforms-and-power-with-hamilton-helmer-and-chenyi-shi",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T23:25:59.969807"
+}

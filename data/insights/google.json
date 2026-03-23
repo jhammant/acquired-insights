@@ -1,0 +1,68 @@
+{
+  "guest_name": "Acquired",
+  "expertise_area": "",
+  "episode_title": "",
+  "key_insights": [
+    {
+      "insight": "Google's PageRank algorithm originated from a need to rank annotations, leading to ranking web pages by backlinks and anchor text.",
+      "quote": "It wasn't that we intended to build a search engine. We built a ranking system to deal with annotations. Hence, PageRank.",
+      "importance": "high"
+    },
+    {
+      "insight": "Early search engines relied on keyword frequency, making them vulnerable to spam, whereas Google's link-based approach delivered true relevance.",
+      "quote": "So if you wanted to rank highly for dog food, you just spam dog food and invisible text all over your page. Or even not invisible. You just want to make the dog foodiest dog food page on the web.",
+      "importance": "high"
+    },
+    {
+      "insight": "Google's early growth was viral within Stanford, consuming half the university's bandwidth due to overwhelming demand.",
+      "quote": "At one point, they're using about half the bandwidth of the entire university to be serving out Google.com pages.",
+      "importance": "medium"
+    },
+    {
+      "insight": "The portal business model (banner ads) conflicted with better search because portals profit from keeping users on site, while Google's goal was to send users away quickly to the best results.",
+      "quote": "I want people to stay on my site. I make money when people stay on my site. I don't want them to leave my site.",
+      "importance": "high"
+    },
+    {
+      "insight": "Larry and Sergey's ambition to build a world-changing company was evident from an early age, countering the narrative that Google was an accidental research project.",
+      "quote": "Larry would say later, this is a quote from him, probably when I was 12, I knew I was going to start a company eventually. I wanted to make the world better. And in order to do that, you need to do more than just invent things.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "PageRank algorithm",
+    "Stanford search engine project",
+    "Early search engine business model (banner ads)",
+    "Google founding and seed round",
+    "Viral growth via university bandwidth"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Prioritize solving a core user problem over aligning with existing business models that may misalign long-term value.",
+      "how_to": "Focus on user experience and relevance, even if it reduces metrics like page views that legacy models rely on."
+    },
+    {
+      "advice": "Adapt proven models from other fields to innovate in new domains (e.g., apply academic citation ranking to web links).",
+      "how_to": "Look for analogous systems in academia or other industries and translate their core principles to your problem."
+    },
+    {
+      "advice": "Launch a minimal viable product to a niche community and let word-of-mouth drive adoption before scaling.",
+      "how_to": "Release early to a targeted user group (such as a university or specific community) and rely on organic spread to validate demand."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Better search technology reduces user engagement on the search site, which was seen as detrimental by portals but actually creates greater long-term value.",
+      "context": "Portals like Excite believed keeping users on site increased ad revenue, but Google's approach of sending users to the best results built trust and usage frequency, ultimately leading to dominance."
+    },
+    {
+      "claim": "Google's founders intended to build a company from the start, contrary to the myth that it was an accidental research project.",
+      "context": "Larry Page expressed a desire to start a company at age 12 and emphasized using business and entrepreneurship to make inventions real, showing early ambition beyond academia."
+    }
+  ],
+  "episode_id": "google",
+  "episode_url": "https://podscripts.co/podcasts/acquired/google",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T22:02:58.512061",
+  "_name_source": "metadata"
+}

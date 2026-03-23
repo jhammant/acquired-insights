@@ -1,0 +1,72 @@
+{
+  "guest_name": "Dan Primack",
+  "expertise_area": "Journalist covering WeWork and venture capital",
+  "episode_title": "WeWork: The Rise and Fall",
+  "key_insights": [
+    {
+      "insight": "WeWork's model resembles an airline operator, squeezing many users into a fixed physical asset.",
+      "quote": "maybe a better analogy is like an airline operator because really what they're trying to do is take a physical asset and squeeze as many people into it just like coach on an airplane",
+      "importance": "high"
+    },
+    {
+      "insight": "Early WeWork growth was driven by selling a cultural workspace experience, not eco-friendly features.",
+      "quote": "they were selling a culture they were selling a workspace feel design culture",
+      "importance": "high"
+    },
+    {
+      "insight": "Founder Adam Neumann retained outsized control through owning a third of the company.",
+      "quote": "Adam owned a third of the company.",
+      "importance": "high"
+    },
+    {
+      "insight": "SoftBank saw WeWork as a vehicle to deploy large amounts of capital quickly.",
+      "quote": "We could really put a lot of billions to work in this company",
+      "importance": "high"
+    },
+    {
+      "insight": "Adam Neumann's personal investments in commercial real estate created a clear conflict of interest.",
+      "quote": "He starts using this money to invest in commercial real estate. And this is a huge conflict of interest because...",
+      "importance": "high"
+    },
+    {
+      "insight": "WeWork valuations were often driven by narrative, with investors backing into financial models.",
+      "quote": "I have so little faith that people do that or really do that and don't just come up. There is a big part of me that believes... people come up with a valuation and then they back their math into that valuation.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Airline operator analogy for workspace aggregation",
+    "SoftBank Vision Fund capital deployment strategy",
+    "Founder super-voting share structure",
+    "Real estate arbitrage via long-term leases and subleasing",
+    "Founder personal real estate investments conflict of interest"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Validate unit economics before scaling capital-intensive real estate ventures.",
+      "how_to": "Calculate break-even occupancy period and required capital expenditure before signing long-term leases."
+    },
+    {
+      "advice": "Align founder incentives with long-term company health through independent board oversight.",
+      "how_to": "Limit founder voting power and require independent director approval for related-party transactions and major investments."
+    },
+    {
+      "advice": "Focus on core customer value proposition identified through research, not peripheral features.",
+      "how_to": "Conduct surveys and interviews to determine what drives customer adoption and double down on those elements."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "WeWork's business model is more akin to an airline operator than to Airbnb.",
+      "context": "Most observers compared WeWork to Airbnb, but the hosts argue the financial dynamics resemble squeezing users into a fixed asset like airline seats."
+    },
+    {
+      "claim": "SoftBank's massive investment enabled and encouraged founder Adam Neumann's risky behavior rather than imposing discipline.",
+      "context": "Typically large investors exert governance control, but SoftBank's founder Masayoshi Son embraced Neumann's 'crazy guy' persona, providing capital without checks."
+    }
+  ],
+  "episode_id": "the-wework-acquisition-with-dan-primack",
+  "episode_url": "https://podscripts.co/podcasts/acquired/the-wework-acquisition-with-dan-primack",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T03:01:46.640624"
+}

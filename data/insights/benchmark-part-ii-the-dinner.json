@@ -1,0 +1,71 @@
+{
+  "guest_name": "Peter Fenton, Bill Gurley, Sarah Tavel, Eric Vishria, Matt Cohler, Mitch Lasky, Miles Grimshaw",
+  "expertise_area": "Venture capital, early-stage technology investing",
+  "episode_title": "Benchmark Partner Dinner and Venture Philosophy",
+  "key_insights": [
+    {
+      "insight": "The dinner tradition nurtures curiosity as the essential lifeblood of the firm through open-ended, agenda-free conversations",
+      "quote": "And so the dynamic range of a dinner with, you know, an open-ended, no agenda, wild explorations of the most bizarre things your partners might be curious about.",
+      "importance": "high"
+    },
+    {
+      "insight": "The unique table design prevents power dynamics by ensuring all conversation is shared and no sidebar talks can occur",
+      "quote": "you can't have a sidebar conversation in this table because everybody else can hear it. And so it's all one conversation.",
+      "importance": "high"
+    },
+    {
+      "insight": "Avoiding investment memos prevents bias and ego from influencing partner decisions",
+      "quote": "I would say the memo is a crutch often because, yes, it can force you into clarity of thought, but it also allows you to fill in blanks that the entrepreneur themselves are not saying.",
+      "importance": "high"
+    },
+    {
+      "insight": "Benchmark's no-agenda Monday meetings allow organic discussion to surface important topics naturally",
+      "quote": "we don't have a next topic to jump to. It's not like we're working through a list. And so we allow ourselves to have that open discussion.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Partners hold themselves accountable by 'firing themselves' when they stop contributing more value than they take from the firm",
+      "quote": "And if you stay true to that and ruthlessly true to it, then you fire yourself. Because there's a day where you realize, I will not give to the firm more than I take.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Venture capital partnership dynamics",
+    "Founder-investor relationship optimization",
+    "Investment decision-making without bias",
+    "Organizational culture in venture firms",
+    "Early-stage vs growth-stage investment strategies"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Structure partner discussions to follow curiosity rather than predefined agendas",
+      "how_to": "Allow conversations to rove naturally and explore 'bizarre' topics partners are curious about"
+    },
+    {
+      "advice": "Eliminate written investment memos that can introduce bias",
+      "how_to": "Rely on direct notes from founder conversations and share discoveries without trying to persuade partners"
+    },
+    {
+      "advice": "Design meeting spaces to prevent hierarchical dynamics",
+      "how_to": "Use tables that eliminate head positions and ensure all participants can hear every part of the conversation"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Partners should voluntarily leave when they stop contributing net value to the firm",
+      "context": "This contradicts typical VC partnership models where senior partners gain increased economic benefits over time"
+    },
+    {
+      "claim": "Avoiding growth funds leads to better long-term results despite apparent financial opportunity",
+      "context": "Most successful VC firms launch growth funds to capitalize on winners, but Benchmark believes this creates conflicts with founders"
+    },
+    {
+      "claim": "Investment memos create bias rather than clarity in venture decision-making",
+      "context": "Industry standard practice is to write detailed investment memos, but Benchmark sees them as tools for ego and pre-selling rather than objective analysis"
+    }
+  ],
+  "episode_id": "benchmark-part-ii-the-dinner",
+  "episode_url": "https://podscripts.co/podcasts/acquired/benchmark-part-ii-the-dinner",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T17:35:54.695058"
+}

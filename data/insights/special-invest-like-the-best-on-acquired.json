@@ -1,0 +1,81 @@
+{
+  "guest_name": "Patrick O'Shaughnessy",
+  "expertise_area": "Quantitative investing and asset management",
+  "episode_title": "Patrick O'Shaughnessy on O'Shaughnessy Asset Management and Invest Like the Best",
+  "key_insights": [
+    {
+      "insight": "The original O'Shaughnessy Capital research was based on the remarkably simple 'Dogs of the Dow' strategy, which outperformed the Dow through discipline rather than complexity.",
+      "quote": "The original version of the research was literally the dogs of the Dow strategy, which is nothing more than taking of the 30 Dow stocks, the 10 stocks that have the highest dividend yield, buying them, holding them a year, redoing that same rule set a year later with a single trade.",
+      "importance": "high"
+    },
+    {
+      "insight": "Access to unique, differentiated data sets matters more than complex modeling in quantitative investing.",
+      "quote": "If you're willing to just go grind and put in the work and find differentiated data sets, maybe we'll talk about this too. You know, it's often not the modeling exercise that matters. It's the information that you're able to access, clean, you know, normalize and control.",
+      "importance": "high"
+    },
+    {
+      "insight": "The 'Invest Like the Best' podcast was created as a tribute to Patrick's father's book, focused on extracting portable lessons from successful investors through public learning.",
+      "quote": "You know, I'm basically going to do a version of that where I'm talking to people because I'm interested in getting them to share portable lessons with me and everybody else. So it'd be kind of a neat tip of the hat to my dad's original research.",
+      "importance": "high"
+    },
+    {
+      "insight": "O'Shaughnessy Asset Management evolved from a traditional quant firm into a software business through its Canvas platform, which internalizes their investment process for advisors.",
+      "quote": "I would say the major deviation has happened in just the last couple of years, which is our move to become much more of a software business. So we still are an asset manager in the sense of the business model... But the way that we're accessed and the way we deliver our product, I'll call it, is now heavily through a piece of software that we call Canvas.",
+      "importance": "high"
+    },
+    {
+      "insight": "A liberal arts education focused on learning how to learn is more valuable for long-term career success than specific technical training.",
+      "quote": "I think the best thing that can come out of any early education is just the feeling of what it's like to enjoy learning in whatever, whatever area that happens to be, it opens the door for you to be a high slope learner and other stuff.",
+      "importance": "medium"
+    },
+    {
+      "insight": "The podcast grew organically without marketing goals, driven purely by curiosity and focus on niche, wonky topics.",
+      "quote": "I never really had any goal with it. I just wanted to talk to interesting people and let my own curiosity guide me to the next guest or let the past guest guide me to the next guest. And it grew organically from there. I never marketed it. I never did anything but tweet out a link to it.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Quantitative investment strategies",
+    "Dogs of the Dow investment approach",
+    "Microfiche historical data analysis",
+    "Canvas investment platform for advisors",
+    "Learning in public through podcasting",
+    "Philosophy education applied to finance"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Prioritize finding unique, overlooked data sets over building complex models",
+      "how_to": "Visit libraries and archives to locate historical data sources others have ignored, then clean and normalize this data to discover investment patterns"
+    },
+    {
+      "advice": "Build internal tools to solve your own problems before considering productization",
+      "how_to": "Identify recurring pain points in your workflow, develop solutions for internal team use, then evaluate if these tools could solve similar problems for external clients"
+    },
+    {
+      "advice": "Use conversations with experts as your primary learning mechanism",
+      "how_to": "Start a podcast, interview series, or regular conversation practice focused on topics you're curious about, treating each discussion as a learning opportunity rather than content creation"
+    },
+    {
+      "advice": "Follow intellectual curiosity rather than rigid career goals",
+      "how_to": "Allow your natural interests to guide your learning and project choices, trusting that organic growth from genuine curiosity will lead to meaningful opportunities"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Quantitative funds are not inherently value investors, despite common perception",
+      "context": "There's a common misconception about quants in general, where I would count us, that we're value investors. We're not slaves to value. It just happens to be one of those things that has worked really well historically."
+    },
+    {
+      "claim": "The podcast was never intended as a marketing tool for the business",
+      "context": "Never. I don't believe intentional marketing almost ever works. I feel like the best marketing is like a, how did this happen sort of question after the fact. And the podcast remains a critical marketing asset for everything I and we do, but it's never with the mind towards that."
+    },
+    {
+      "claim": "A philosophy education provided better preparation for a finance career than formal business or finance training",
+      "context": "I think the best thing that can come out of any early education is just the feeling of what it's like to enjoy learning in whatever, whatever area that happens to be, it opens the door for you to be a high slope learner and other stuff. Like if you're, if you're curious and let that be the, the pull mechanism versus some sort of push mechanism..."
+    }
+  ],
+  "episode_id": "special-invest-like-the-best-on-acquired",
+  "episode_url": "https://podscripts.co/podcasts/acquired/special-invest-like-the-best-on-acquired",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T01:44:19.105367"
+}

@@ -1,0 +1,65 @@
+{
+  "guest_name": "Acquired - Nintendo",
+  "expertise_area": "",
+  "episode_title": "Nintendo's Part 2: From Console Wars of the 90s Forward",
+  "key_insights": [
+    {
+      "insight": "Gunpei Yokoi's 'lateral thinking with withered technology' philosophy enabled Nintendo to create innovative products like Game Boy by repurposing mature, cheap calculator tech.",
+      "quote": "Gunpei just expanded his mind a little bit in what could be silicon technology powering video games. And he reached over and grabbed a bunch of mature technology from the calculator industry and voila, portable Donkey Kong.",
+      "importance": "high"
+    },
+    {
+      "insight": "The Game Boy's black-and-green display, initially seen as a technological step backward, was actually a strategic advantage for battery life and cost efficiency.",
+      "quote": "It's going to be black and white. And not even black and white, but black and green.",
+      "importance": "high"
+    },
+    {
+      "insight": "Tetris served as the killer app that expanded Game Boy's market beyond children to adults, transforming it from a toy to a mass-market product.",
+      "quote": "Minoru Arakawa deeply understood once he saw a demo of Tetris for Game Boy that this could expand the market beyond just games for little boys and teenage boys. This is not a kid's game. This is an adult's game.",
+      "importance": "high"
+    },
+    {
+      "insight": "Nintendo's decision to remove backward compatibility from the Super NES to compete on price sacrificed their key advantage of leveraging the existing NES install base.",
+      "quote": "Nintendo was planning originally to include backward compatibility in the Super Nintendo so that it could also play NES games... And the thing you cut is the thing that makes it so you no longer take advantage of the fact that you have this huge install base.",
+      "importance": "high"
+    },
+    {
+      "insight": "Sega's four-point competitive strategy (price war, bundling Sonic, American-developed games, aggressive marketing) effectively challenged Nintendo's dominance by creating a level playing field.",
+      "quote": "Point one, we need to preemptively start a price war... Point two, we need to change the pack-in game... Point three, speaking of games... Point four, as we alluded to, no more of this 80s jingles in our marketing.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "lateral thinking withered technology",
+    "Game Boy black-and-green display",
+    "Tetris licensing deal",
+    "Super Nintendo backward compatibility removal",
+    "Sega Genesis four-point strategy",
+    "Sonic the Hedgehog bundling"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "When competing against entrenched incumbents, consider preemptive price cuts to force cost consciousness and neutralize their hardware margin advantage.",
+      "how_to": "Analyze competitor's pricing strategy and cost structure; implement early price reductions to pressure them into sacrificing strategic features (like backward compatibility) to match prices."
+    },
+    {
+      "advice": "To expand market reach for a product, identify and leverage unexpected 'killer apps' that appeal to broader demographics beyond the core audience.",
+      "how_to": "Monitor adjacent industries and user behaviors for unexpected use cases; partner with creators of such applications even if they seem mismatched with your product's original positioning."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "A black-and-white (actually black-and-green) display could succeed in the video game market despite industry expectations for color graphics.",
+      "context": "Internal Nintendo skepticism viewed this as a 'hopeless game' (Dame Game) since black-and-white was associated with 1960s technology, not the advanced graphical market of the 1980s."
+    },
+    {
+      "claim": "A puzzle game created by a Soviet programmer (Tetris) would become the killer app driving mass-market success for Nintendo's Game Boy.",
+      "context": "Tetris was not an obvious choice for a handheld gaming killer app, especially coming from the Soviet Union during the Cold War, and it appealed to adults rather than the expected child demographic."
+    }
+  ],
+  "episode_id": "nintendo-the-console-wars",
+  "episode_url": "https://podscripts.co/podcasts/acquired/nintendo-the-console-wars",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T23:07:11.152032",
+  "_name_source": "metadata"
+}

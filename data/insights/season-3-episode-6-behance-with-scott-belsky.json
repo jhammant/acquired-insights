@@ -1,0 +1,82 @@
+{
+  "guest_name": "Scott Belsky",
+  "expertise_area": "Product development, entrepreneurship, and creative industry platforms",
+  "episode_title": "Adobe Systems' 2012 Acquisition of Behance",
+  "key_insights": [
+    {
+      "insight": "Behance was created to solve the lack of attribution and professional organization for creative professionals whose careers were disorganized and at the mercy of circumstance.",
+      "quote": "They never got attribution for the work that they were doing. And a lot of them were always kind of being traded by headhunters, marked up as freelancers, you know, passing from agency to agency.",
+      "importance": "high"
+    },
+    {
+      "insight": "Bootstrapping through mission-aligned products like action journals and conferences allowed Behance to retain control and validate demand before building the core platform.",
+      "quote": "We actually bootstrapped our company for the first five years with very little of the capital that I saved at Goldman to get this company off the ground. And the action pads and journals were a big part of that, as well as these conferences and the first book that I wrote.",
+      "importance": "high"
+    },
+    {
+      "insight": "When facing competitive pressure, founders should evaluate whether competitors' approaches align with their core principles before deciding to copy them.",
+      "quote": "When you see competitors doing things that are not in line with your principles, but seem to be working, you have to really determine whether you should change your principles or stick with it.",
+      "importance": "high"
+    },
+    {
+      "insight": "Founder outcomes depend more on post-dilution ownership than absolute exit valuation, making lower-valuation funding rounds potentially better for long-term wealth.",
+      "quote": "What matters is, you know, when you have a quote-unquote exit of whatever form, how much do you and the team own of the company?",
+      "importance": "high"
+    },
+    {
+      "insight": "Behance succeeded by focusing on organizing existing creative work rather than inspiring new creativity, deliberately avoiding words like 'inspiration' on their platform.",
+      "quote": "In Behance, there's no word of inspiration or creativity because the purpose of the platform is the opposite. It's to help you organize the creativity you've already got.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Customers often don't know what they need; breakthrough innovations come from observing their frustrations with current solutions rather than asking for feature requests.",
+      "quote": "We realized, wow, this is one of those moments where our customers don't know what they need. What they do need is they need a better professional network to showcase their work.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Product integration within tools provides superior distribution compared to standalone marketing efforts, as seen with Behance's placement in Creative Cloud.",
+      "quote": "all of a sudden, if you've got a publish to, you know, to Behance button in Photoshop, like, that's the best form of distribution you could ever ask for, right?",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Bootstrapping startups through product sales",
+    "Transition from box software to subscription models",
+    "Building professional networks for creatives",
+    "Competitive response strategy and principle adherence",
+    "Founder equity dilution and valuation trade-offs",
+    "Product integration as distribution channel"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "When building a platform for a professional community, focus on solving organizational and attribution problems rather than just inspiring creativity.",
+      "how_to": "Conduct focus groups to understand professionals' daily frustrations with showcasing work, then build solutions that organize existing output rather than just providing inspiration."
+    },
+    {
+      "advice": "When competitors introduce features that seem successful but violate your product principles, step back to evaluate alignment before reacting.",
+      "how_to": "Ask whether the competitive feature serves your core purpose; if not, double down on communicating your principles to users rather than copying the feature."
+    },
+    {
+      "advice": "Create bootstrap revenue streams that reinforce your mission while validating demand for your core product.",
+      "how_to": "Develop products or services that embody your brand values (like Behance's action journals) to generate early revenue and awareness without diluting equity."
+    },
+    {
+      "advice": "When evaluating acquisition offers, model the actual equity retention for founders and team after accounting for future dilution from additional funding rounds.",
+      "how_to": "Run apples-to-apples comparisons between accepting an offer now versus raising more money and exiting later, factoring in option pool increases and additional dilution from future rounds."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Raising less capital at lower valuations can lead to better founder outcomes than pursuing high-valuation funding rounds.",
+      "context": "This contradicts startup culture's celebration of high valuations and large funding rounds, as excessive dilution can leave founders with less absolute wealth despite a higher headline exit value."
+    },
+    {
+      "claim": "Behance succeeded by deliberately avoiding inspirational language and focusing solely on organizing existing creative work.",
+      "context": "This goes against typical creative platforms that emphasize inspiration and creativity, but Behance found professionals valued organization and attribution more than inspiration."
+    }
+  ],
+  "episode_id": "season-3-episode-6-behance-with-scott-belsky",
+  "episode_url": "https://podscripts.co/podcasts/acquired/season-3-episode-6-behance-with-scott-belsky",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T00:41:02.638843"
+}

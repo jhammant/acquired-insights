@@ -1,0 +1,68 @@
+{
+  "guest_name": "Acquired",
+  "expertise_area": "Business history and media industry analysis",
+  "episode_title": "The New York Times: From Penny Paper to Digital Dominance",
+  "key_insights": [
+    {
+      "insight": "Adolph Ochs turned around the near-bankrupt New York Times by cutting the price from 3 cents to 1 cent while competitors raised prices, triggering explosive circulation growth.",
+      "quote": "he cuts the price from three cents down to one cent which would seem crazy like you're trying to make more money why would you cut the price uh this is huge circulation, subscriptions go through the roof.",
+      "importance": "high"
+    },
+    {
+      "insight": "Ochs created the iconic motto 'All the news that's fit to print' but initially doubted it, running a public contest for a better slogan before keeping his original phrase.",
+      "quote": "he comes up with the phrase, all the news that's fit to print. And he's not too sure about it, though... he runs a prize competition for anybody in New York who can come up with a better slogan, offering a hundred dollar prize for the winner.",
+      "importance": "high"
+    },
+    {
+      "insight": "Ochs originated the insight that 'more than 50% of money spent on advertising is squandered,' later popularized by John Wanamaker as his own quote.",
+      "quote": "I affirm that more than 50%, so more than 50% of money spent on advertising is squandered and is a sheer waste of printer's ink.",
+      "importance": "medium"
+    },
+    {
+      "insight": "The Sulzberger family trust was structured to prioritize editorial independence over profits, requiring trustees to retain control unless a sale better serves the mission of being 'fearless, free of ulterior influence, and unselfishly devoted to the public welfare'.",
+      "quote": "the primary objective of the trust, which is to maintain the editorial independence and integrity of the New York Times and to continue it as an independent newspaper, entirely fearless, free of ulterior influence, and unselfishly devoted to the public welfare",
+      "importance": "high"
+    },
+    {
+      "insight": "Yellow journalism got its name from the 'Yellow Kid' comic shared by sensationalist papers like Pulitzer's World and Hearst's Journal, which used lowbrow cartoons alongside exaggerated headlines.",
+      "quote": "both of these papers published a comic called The Yellow Kid. And this cartoon was like, you know, trashy. Like it was like a lowbrow cartoon. And coupled with it, both of them were obviously doing tons of sensational headlines.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Yellow journalism and The Yellow Kid comic",
+    "Newspaper pricing strategy (1 cent vs 3 cents)",
+    "Advertising waste insight (50% rule)",
+    "Family trust structure for media independence",
+    "Adolph Ochs' turnaround playbook using other people's money"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "When competing against established players, undercut on price while maintaining or improving quality to gain market share from price-sensitive customers.",
+      "how_to": "Identify where competitors are overcharging for equivalent quality, test a significantly lower price point with equal or better product/service, and target customers who prioritize value over perceived prestige."
+    },
+    {
+      "advice": "Protect long-term mission by creating governance structures that prioritize purpose over short-term financial gains.",
+      "how_to": "Establish legal trusts, voting agreements, or charter provisions that require supermajority approval for transactions that could compromise core mission, with explicit language defining what constitutes mission adherence."
+    },
+    {
+      "advice": "Leverage endorsements from credible third parties to attract resources when lacking personal capital or track record.",
+      "how_to": "Secure public endorsements from respected figures (industry leaders, officials, experts) and use them as social proof to convince investors, partners, or stakeholders to provide funding, resources, or opportunities based on borrowed credibility."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Dropping the newspaper price to 1 cent (while competitors charged 3+ cents) would attract quality readers away from trashy tabloids, contrary to belief that cheap papers only appealed to lowbrow audiences.",
+      "context": "Conventional wisdom held that one-cent newspapers were inherently sensationalist and low-quality, but Ochs bet that price-sensitive readers would switch to his quality-focused paper at the lower price point, which proved correct as circulation grew 3x in the first year."
+    },
+    {
+      "claim": "The insight that 'half of advertising spend is wasted' originated with Adolph Ochs in 1916, not John Wanamaker who later popularized it as his own quote.",
+      "context": "During the early 20th century, advertising was generally viewed as largely effective, but Ochs publicly asserted most ad spending was wasted\u2014a contrarian view that Wanamaker later adapted and claimed as his own insight without crediting Ochs."
+    }
+  ],
+  "episode_id": "the-new-york-times-company",
+  "episode_url": "https://podscripts.co/podcasts/acquired/the-new-york-times-company",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T02:35:15.946134",
+  "_name_source": "metadata"
+}

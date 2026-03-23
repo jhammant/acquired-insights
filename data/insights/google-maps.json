@@ -1,0 +1,58 @@
+{
+  "guest_name": "Acquired",
+  "expertise_area": "Technology business history and mapping technology",
+  "episode_title": "Google Maps",
+  "key_insights": [
+    {
+      "insight": "The AJAX technique (Asynchronous JavaScript and XML) enabled dynamic web pages and was foundational to Web 2.0",
+      "quote": "Asynchronous JavaScript and XML. Indeed. The wave of the future.",
+      "importance": "high"
+    },
+    {
+      "insight": "Google's Ground Truth project solved mapping data dependency by deriving structured data from Street View imagery",
+      "quote": "Freaking amazing. Incredible engineering project.",
+      "importance": "high"
+    },
+    {
+      "insight": "Google rebuilt Maps for iOS in just three months post-Apple Maps launch, demonstrating exceptional engineering velocity",
+      "quote": "It is like a tall, cool drink of water in a desert.",
+      "importance": "high"
+    },
+    {
+      "insight": "The one-handed zoom gesture (double tap + slide) significantly improved mobile map usability",
+      "quote": "Oh, that's awesome. I did know that, but I'd forgotten that. Oh, that's huge. That's huge. Life-changing here on Acquired.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "AJAX (Asynchronous JavaScript and XML)",
+    "Ground Truth project",
+    "Google Maps API business model",
+    "Turn-by-turn navigation"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Use double tap and slide for one-handed zooming in Google Maps",
+      "how_to": "Double tap on the map, then slide your finger up or down to zoom without pinching"
+    },
+    {
+      "advice": "Explore historical changes using Street View's time travel feature",
+      "how_to": "In Street View, click the clock icon in the top-left to view imagery from previous years"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Google Maps' impact rivals Instagram's despite receiving less popular discussion",
+      "context": "Ben notes that while Instagram gets more daily usage sessions, Google Maps' API powers countless apps making its influence equally significant"
+    },
+    {
+      "claim": "The WhereTo acquisition was likely a small (<$50M) deal for four engineers",
+      "context": "Contrary to typical mega-acquisition narratives, WhereTo was purchased for an undisclosed amount believed to be relatively modest given the team size and timing"
+    }
+  ],
+  "episode_id": "google-maps",
+  "episode_url": "https://podscripts.co/podcasts/acquired/google-maps",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T06:27:47.366099",
+  "_name_source": "metadata"
+}

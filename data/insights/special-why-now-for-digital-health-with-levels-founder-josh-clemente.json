@@ -1,0 +1,66 @@
+{
+  "guest_name": "Josh Clemente",
+  "expertise_area": "Metabolic health and continuous glucose monitoring technology",
+  "episode_title": "Levels and the Dynamic Digital Health Ecosystem",
+  "key_insights": [
+    {
+      "insight": "Commonly recommended healthy foods like oatmeal can cause significant blood sugar spikes in many people",
+      "quote": "one of the worst foods in the data set was oatmeal. So like something like 70 plus percent of people that were eating oatmeal while using levels had, you know, exceeded that, that prediabetes threshold",
+      "importance": "high"
+    },
+    {
+      "insight": "Psychological stress can directly elevate blood glucose levels to pre-diabetic ranges without caloric intake",
+      "quote": "sitting through a stressful meeting with the CGM on and seeing without calories, my blood sugar exceed 145 milligrams per deciliter, which is the postprandial kind of threshold for kind of a pre-diabetic response, changed my perspective on stress in one fell swoop",
+      "importance": "high"
+    },
+    {
+      "insight": "Most people with prediabetes are unaware of their condition due to lack of real-time feedback on lifestyle choices",
+      "quote": "we have 90 million people in the United States with prediabetes, 70% of whom will convert to type two diabetes within their lifetime. And 84% of them don't know that they have this situation. It's because we're making these chronic choices without feedback.",
+      "importance": "high"
+    },
+    {
+      "insight": "The true value of biometric sensors like CGMs comes from an insights layer that contextualizes raw data for behavior change",
+      "quote": "you take an LED that costs a few pennies and can measure heart rate and you transform it into a behavior change tool by adding an insights layer that tells you what factors have affected your sleep, what a recovery score looks like, and why you should want to focus in this area of your lifestyle in order to improve it.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "continuous glucose monitoring",
+    "metabolic health",
+    "prediabetes",
+    "blood glucose variability",
+    "direct-to-consumer healthcare"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Start by tracking your normal diet without making changes to establish a baseline",
+      "how_to": "Use your CGM to log your regular meals for 1-2 weeks before attempting dietary modifications"
+    },
+    {
+      "advice": "Correlate subjective symptoms (shakiness, irritability) with objective glucose data to understand your body's signals",
+      "how_to": "When experiencing energy crashes or mood changes, check your glucose levels to identify patterns"
+    },
+    {
+      "advice": "Monitor how stress events affect your glucose levels to manage stress more effectively",
+      "how_to": "During stressful meetings or situations, observe glucose trends to see the physiological impact of stress"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Foods marketed as 'heart healthy' like oatmeal may actually be detrimental to metabolic health for many individuals",
+      "context": "This contradicts widespread nutritional advice, as 70%+ of Levels users exceeded prediabetes thresholds after eating oatmeal despite its healthy reputation"
+    },
+    {
+      "claim": "Psychological stress alone can elevate blood glucose to dangerous levels without any food consumption",
+      "context": "Challenges the assumption that blood sugar only rises from carbohydrate intake, showing stress can trigger pre-diabetic levels through cortisol release"
+    },
+    {
+      "claim": "Continuous glucose monitoring has greater preventive value than therapeutic use for diabetes management",
+      "context": "While CGMs are currently used mainly by diabetics, Josh argues they're more powerful for preventing metabolic dysfunction in healthy people"
+    }
+  ],
+  "episode_id": "special-why-now-for-digital-health-with-levels-founder-josh-clemente",
+  "episode_url": "https://podscripts.co/podcasts/acquired/special-why-now-for-digital-health-with-levels-founder-josh-clemente",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T01:50:22.934144"
+}

@@ -1,0 +1,79 @@
+{
+  "guest_name": "Rahul Vora",
+  "expertise_area": "Email productivity and startup founding",
+  "episode_title": "Superhuman: The Fastest Email Experience Ever Made",
+  "key_insights": [
+    {
+      "insight": "Validating product ideas through extensive landing page interviews is crucial before building",
+      "quote": "In that first year of Superhuman, I think that we had maybe in the region of 5,000 signups on that landing page, 5,000 emails that went out, 1,000 conversations that actually happened, therefore 1,000 interviews that I did with early users, probably way more than most founders would actually do.",
+      "importance": "high"
+    },
+    {
+      "insight": "Premium pricing should be based on when customers feel it's expensive but would still buy it",
+      "quote": "Now for us, the median answer to that third question was $30 per month. And that's how we picked the price.",
+      "importance": "high"
+    },
+    {
+      "insight": "Startups should only launch when they need users, capital, or hiring - not just because they can",
+      "quote": "A startup should only launch for one of three reasons. Number one, either you need more users or customers to sell to. Number two, you need more capital to spend. Or number three, you need more candidates to hire. If you're benchmarking well across all three, if you're attracting all the users you need to, if you have all the capital you could spend, and if you have no trouble hiring, then why would you launch?",
+      "importance": "high"
+    },
+    {
+      "insight": "A founder's primary job is to create momentum by getting the flywheel moving",
+      "quote": "I think the fundamental job of a founder is to create momentum. And in my mind, I like to imagine this gigantic flywheel, and it's made up of the most dense material in the universe. And the job is to get this thing moving.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Product-market fit is evident when customers buy as fast as you can add servers and investors stake out your house",
+      "quote": "My favorite is the part about staking out the house. Does actually happen. Can confirm. Wild.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Competing in an existing market with high-bar incumbents requires a different approach than land grab opportunities",
+      "quote": "But for a startup like superhuman in an existing market exactly where the alternative product is gmail and without an explicit network effect built into it right now the bar is very different",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "email productivity tools",
+    "product-market fit validation",
+    "Van Westendorp pricing sensitivity meter",
+    "startup launch timing strategy",
+    "founder momentum building",
+    "Superhuman development process",
+    "Reportive acquisition by LinkedIn",
+    "premium SaaS positioning"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Use landing page interviews to validate product ideas before building",
+      "how_to": "Create a simple landing page collecting emails, send automated questions about current tools and pain points, conduct interviews with respondents to validate hypotheses"
+    },
+    {
+      "advice": "Apply the Van Westendorp pricing sensitivity meter for premium products",
+      "how_to": "Ask target users four price perception questions, focus on the median answer to 'at what price would you consider it expensive but still buy it' for premium positioning"
+    },
+    {
+      "advice": "Delay public launch until you need users, capital, or hiring",
+      "how_to": "Benchmark against user acquisition needs, capital requirements, and hiring needs before launching; only launch when deficient in one of these areas"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Charging $30/month for an email client when competitors like Gmail are free",
+      "context": "Most email clients are free, but Superhuman positioned itself as a premium product worth paying for by targeting high-value users who value time savings"
+    },
+    {
+      "claim": "Spending significant early resources on domain name acquisition and design agency",
+      "context": "While most startups minimize early expenses, Rahul viewed these as signaling seriousness to attract co-founders and investors, creating momentum"
+    },
+    {
+      "claim": "Not launching for years despite pressure to ship early versions",
+      "context": "Contradicts Reid Hoffman's 'if you're not embarrassed by your first version, you've launched too late' philosophy; Superhuman waited until product was exceptional before launching"
+    }
+  ],
+  "episode_id": "superhuman-with-ceo-rahul-vohra",
+  "episode_url": "https://podscripts.co/podcasts/acquired/superhuman-with-ceo-rahul-vohra",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T02:06:08.726850"
+}

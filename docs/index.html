@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acquired Insights - Acquired Podcast Knowledge Base</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+<script>new Image().src='https://echo.ai.hammant.io/t.gif?s=acquired-insights&p='+encodeURIComponent(location.pathname+location.search)+'&r='+encodeURIComponent(document.referrer)+'&t='+Date.now();</script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>📈 Acquired <span>Insights</span></h1>
+            <p class="subtitle">Business stories decoded — insights from every Acquired episode</p>
+            <nav class="nav">
+                <a href="#consensus" class="nav-link active" data-view="consensus">Top Insights</a>
+                <a href="#guests" class="nav-link" data-view="guests">Guests</a>
+                <a href="#episodes" class="nav-link" data-view="episodes">Episodes</a>
+                <a href="#topics" class="nav-link" data-view="topics">Topics</a>
+                <a href="#contrarian" class="nav-link" data-view="contrarian">Contrarian Corner</a>
+                <a href="#advice" class="nav-link" data-view="advice">Actionable Advice</a>
+            </nav>
+        </header>
+
+        <div class="stats-header" id="statsHeader">
+            <div class="stat-card">
+                <div class="stat-number" id="statEpisodes">-</div>
+                <div class="stat-label">Episodes</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="statGuests">-</div>
+                <div class="stat-label">Guests</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="statInsights">-</div>
+                <div class="stat-label">Insights</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="statAdvice">-</div>
+                <div class="stat-label">Advice Items</div>
+            </div>
+        </div>
+
+        <div class="search-container">
+            <input type="text" id="searchInput" class="search-input" placeholder="Search insights, guests, topics...">
+            <button id="searchBtn" class="search-btn">Search</button>
+        </div>
+
+        <main class="main-content">
+            <div id="consensusView" class="view active">
+                <h2>Top Consensus Insights</h2>
+                <p class="view-description">The most validated learnings shared by multiple guests</p>
+                <div id="consensusList" class="consensus-list"></div>
+            </div>
+
+            <div id="guestsView" class="view">
+                <h2>Guest Directory</h2>
+                <p class="view-description">Browse all podcast guests and their insights</p>
+                <div class="filters">
+                    <select id="guestExpertiseFilter" class="filter-select">
+                        <option value="">All Expertise Areas</option>
+                    </select>
+                    <input type="text" id="guestSearch" class="search-input" placeholder="Search guests..." style="margin-left: 10px; max-width: 300px;">
+                </div>
+                <div id="guestsList" class="guests-list"></div>
+            </div>
+
+            <div id="episodesView" class="view">
+                <h2>All Episodes</h2>
+                <p class="view-description">Browse all analyzed podcast episodes</p>
+                <div class="filters">
+                    <select id="topicFilter" class="filter-select">
+                        <option value="">All Topics</option>
+                    </select>
+                </div>
+                <div id="episodesList" class="episodes-list"></div>
+            </div>
+
+            <div id="topicsView" class="view">
+                <h2>Topics Explorer</h2>
+                <p class="view-description">Explore insights by category</p>
+                <div id="topicsList" class="topics-list"></div>
+            </div>
+
+            <div id="contrarianView" class="view">
+                <h2>Contrarian Corner</h2>
+                <p class="view-description">Surprising and unconventional viewpoints</p>
+                <div id="contrarianList" class="contrarian-list"></div>
+            </div>
+
+            <div id="adviceView" class="view">
+                <h2>Actionable Advice</h2>
+                <p class="view-description">Practical recommendations you can implement today</p>
+                <div class="filters">
+                    <select id="adviceTopicFilter" class="filter-select">
+                        <option value="">All Topics</option>
+                    </select>
+                </div>
+                <div id="adviceList" class="advice-list"></div>
+            </div>
+
+            <div id="searchView" class="view">
+                <h2>Search Results</h2>
+                <div id="searchResults" class="search-results"></div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Data sourced from <a href="https://www.youtube.com/@AcquiredFM" target="_blank">Acquired</a> by Ben Gilbert & David Rosenthal</p>
+            <p>Not affiliated with, endorsed by, or connected to Acquired or Ben Gilbert & David Rosenthal. This is an independent fan project for educational and commentary purposes only.</p>
+        </footer>
+    </div>
+
+    <div id="insightModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

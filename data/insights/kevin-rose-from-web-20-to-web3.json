@@ -1,0 +1,73 @@
+{
+  "guest_name": "KevinRose",
+  "expertise_area": "Web 2.0/3.0 entrepreneurship, early-stage investing, and crypto/blockchain",
+  "episode_title": "Kevin Rose on Web 2.0 Origins, Digg, and the Parallels to Web 3.0",
+  "key_insights": [
+    {
+      "insight": "Attending Comdex as a teenager with a fake business pass revealed that tech innovation was centered in Silicon Valley, not Las Vegas",
+      "quote": "And that's how I realized that all these companies were not based here. They were based... Most of them were California, Silicon Valley based.",
+      "importance": "high"
+    },
+    {
+      "insight": "The idea for Digg came from recognizing that Slashdot had great user-submitted content but wasn't surfacing all submissions",
+      "quote": "I was like, gosh, there has to be just so many good submitted stories here that they're just not surfacing. And I was like, why don't you make it? I literally told him, I was like, why don't you make it so we can see all the submissions and then we can vote up the best ones?",
+      "importance": "high"
+    },
+    {
+      "insight": "Kevin didn't know the term 'Web 2.0' while building Digg; it was later applied to what they were doing",
+      "quote": "And he said to me during that lunch, he was like, you're one of the biggest Web 2.0 companies. And literally, I thought, is there a software I need to upgrade on my servers that makes me Web 2.0?",
+      "importance": "high"
+    },
+    {
+      "insight": "The doubt and excitement around Web 3.0 mirrors the early skepticism around Web 2.0 concepts like social voting",
+      "quote": "And we're all early and we all see it and we all believe in it. And it's just a matter of time. Time creates confidence.",
+      "importance": "high"
+    },
+    {
+      "insight": "Investing in experiences (like flying his dad to see Digg Nation) provides the best returns",
+      "quote": "Yeah. And experiences, I would say, are definitely the number one thing to invest in. They're the best money spent.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Comdex computer convention",
+    "Social bookmarking limitations (Slashdot)",
+    "Web 2.0 terminology emergence",
+    "Early Bitcoin adoption via Coinbase",
+    "Digg Nation live events",
+    "Web 3.0 vs Web 2.0 comparison",
+    "Angel investing in Twitter/Facebook/Square"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Attend industry events with creative access methods to discover innovation hubs",
+      "how_to": "When young and interested in tech, find ways to access industry conferences (even creatively) to see where real innovation is happening"
+    },
+    {
+      "advice": "Identify limitations in existing platforms to build better alternatives",
+      "how_to": "When using a platform, notice what frustrates you or what's missing, then consider building a solution that addresses those gaps"
+    },
+    {
+      "advice": "Invest in experiences rather than just material possessions",
+      "how_to": "Prioritize spending on meaningful experiences with family and friends that create lasting memories"
+    },
+    {
+      "advice": "Stay open to emerging technologies despite skepticism",
+      "how_to": "When you see early-stage technology that excites you despite widespread doubt, allocate time to learn and experiment with it"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "The biggest innovators often don't realize they're part of a major movement while they're building it",
+      "context": "Kevin didn't know the term 'Web 2.0' while building Digg, which later became seen as a defining Web 2.0 company"
+    },
+    {
+      "claim": "Current skepticism about Web 3.0/NFTs/crypto mirrors early skepticism about Web 2.0 concepts like social voting",
+      "context": "Just as people doubted whether showing what you're into by voting on things would be big, people now doubt if NFTs are really collectible or if crypto will scale"
+    }
+  ],
+  "episode_id": "kevin-rose-from-web-20-to-web3",
+  "episode_url": "https://podscripts.co/podcasts/acquired/kevin-rose-from-web-20-to-web3",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T22:42:10.450546"
+}

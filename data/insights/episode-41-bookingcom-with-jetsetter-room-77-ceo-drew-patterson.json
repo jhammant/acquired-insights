@@ -1,0 +1,69 @@
+{
+  "guest_name": "Drew Patterson",
+  "expertise_area": "Travel industry, specifically online travel agencies (OTAs)",
+  "episode_title": "Episode 41: The 2005 Booking.com Acquisition by Priceline Group",
+  "key_insights": [
+    {
+      "insight": "Booking.com's agency model (5-10% commission, no inventory risk) was fundamentally superior to the merchant model used by US OTAs despite lower apparent margins",
+      "quote": "the merchant model is effectively a wholesale model.In the merchant model, the online travel agency contracts for wholesale rates with a supplier.So Expedia would go to Hilton and say,we'll pay you $100 for this room, and we're going to market up 20%. We're going to sell it for $120.",
+      "importance": "high"
+    },
+    {
+      "insight": "Booking.com succeeded by aggregating the long tail of independent European hotels not covered by GDS systems, which mainly contained only chain hotels",
+      "quote": "the GDS only has about 75,000 hotels on it, you know, varies a little bit from GDS to GDS, but the kinds of hotels that are generally on the GDS are, well, going back to our example with Cure, you know, it's the Hilton's of the world. It's the Marriotts of the world.",
+      "importance": "high"
+    },
+    {
+      "insight": "Priceline's acquisition strategy involved buying early-stage companies with potential and letting them operate autonomously rather than integrating them",
+      "quote": "I think that definitely characterized a lot of the deals that made Priceline successful, active, booking, Agoda. And again, I think you saw the strategy we just talked about from Priceline of buying these businesses and effectively being largely a passive investor, holding them accountable for growth, giving them capital to continue to grow, but not taking too active a role in the management and integration of those businesses.",
+      "importance": "high"
+    },
+    {
+      "insight": "Marketplace defensibility emerges at scale when both supply and demand are locked in, making it extremely difficult for users to switch to competitors",
+      "quote": "once you get to a certain scale point, and I think this is the value of capital in building marketplaces, is accelerating to get to that scale point, then it tips, right? And then it's just the defensibility.",
+      "importance": "high"
+    },
+    {
+      "insight": "Booking.com's massive annual marketing spend ($3.5B) is necessary to maintain its position despite strong network effects",
+      "quote": "They today generate half a billion room nights. They spend $3.5 billion per year in marketing.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Online travel agency business models",
+    "Agency model vs merchant model in travel",
+    "Long tail hotel inventory aggregation in Europe",
+    "Priceline's acquisition strategy for early-stage companies",
+    "Marketplace network effects and defensibility",
+    "Digital marketing spend in online travel",
+    "Cultural adaptation challenges for US companies in Europe"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "For marketplace businesses, prioritize acquiring long tail supply first as it's easier to onboard and creates defensibility against competitors",
+      "how_to": "Implement simple, low-friction onboarding processes (like Booking.com's postcard system) to quickly aggregate fragmented supply from small independent providers"
+    },
+    {
+      "advice": "When entering foreign markets with high cultural fragmentation, consider acquiring established local players rather than building from scratch",
+      "how_to": "Identify early-stage companies with product-market fit in the target region, acquire them, and allow autonomous operation post-acquisition to leverage local expertise"
+    },
+    {
+      "advice": "When evaluating business models, look beyond headline margins to working capital advantages",
+      "how_to": "Analyze cash conversion cycles - businesses that collect payment from customers before paying suppliers (negative working capital) have significant financial advantages"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Booking.com could have achieved its dominant scale without Priceline's acquisition",
+      "context": "While conventional wisdom suggests the acquisition was essential for scale, Drew argues Booking.com had the inherent potential to grow independently through profit reinvestment, making the acquisition more about Priceline's opportunity recognition than Booking.com's necessity"
+    },
+    {
+      "claim": "The agency model's seemingly inferior margins (5-10%) were actually superior to the merchant model's attractive margins (25-30%)",
+      "context": "Despite lower percentage margins, the agency model provided better consumer flexibility, supplier relationships, and crucially, a negative working capital cycle that created stronger long-term economics"
+    }
+  ],
+  "episode_id": "episode-41-bookingcom-with-jetsetter-room-77-ceo-drew-patterson",
+  "episode_url": "https://podscripts.co/podcasts/acquired/episode-41-bookingcom-with-jetsetter-room-77-ceo-drew-patterson",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T20:47:11.991440"
+}

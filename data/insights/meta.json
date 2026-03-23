@@ -1,0 +1,73 @@
+{
+  "guest_name": "Acquired",
+  "expertise_area": "Technology business history and company analysis",
+  "episode_title": "Facebook, the Mark Zuckerberg production",
+  "key_insights": [
+    {
+      "insight": "Harvard's dense initial network created a self-sustaining growth engine that radiated outward",
+      "quote": "Within two weeks, over half of the entire undergraduate population is active on Facebook. This initial network is super dense, super engaged and super active. That not only sets the norms for how you're going to behave on Facebook going forward, it also means that as the network grows virally, it radiates out from this nuclear reactor of a base.",
+      "importance": "high"
+    },
+    {
+      "insight": "Authenticated real-name identity was foundational to Facebook's trust model from day one",
+      "quote": "the very core thing here is authenticated people. at the start are people you know go to the same college as you and have to use their real name matched against a university-issued email address. Identity and authentic identity is a part of the company from its first moment.",
+      "importance": "high"
+    },
+    {
+      "insight": "User-submitted content scaled organically without pre-population or scraping",
+      "quote": "Coupled with super important learning number two from FaceMash, it's all user-submitted content. So no pre-population with anything from Harvard, no scraping from Harvard servers, et cetera.",
+      "importance": "high"
+    },
+    {
+      "insight": "Harvard's elite university brand provided crucial expansion credibility as a 'patina'",
+      "quote": "Harvard is the top global brand among universities... This was really important as Facebook expanded because it had this patina to it. It was like elite, especially as they grew.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Mark Zuckerberg's repeated 'luck' stems from skillful positioning, not chance",
+      "quote": "Mark gets way too lucky. And he posted this in the summer of 2003. And Adam was telling me this story and he was like, you know, I have thought about that post for 20 years since then. Because on the one hand, it was like a stupid throwaway, you know, double entendre that I put on there because it was a, you know, a dating site. On the other hand, it is both absolutely true about Mark that he always gets way too lucky and Facebook and Meta always gets way too lucky, but it's not luck. Yeah. It's actually Mark.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Harvard Facebook seeding strategy",
+    "Authenticated user identity systems",
+    "User-generated content model",
+    "LAMP stack open source utilization",
+    "Competitive market entry strategy",
+    "Elite university brand leverage"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Create a super-dense initial user network before broad expansion",
+      "how_to": "Launch in a confined, high-engagement community (like a single university) to establish network effects before widening access"
+    },
+    {
+      "advice": "Implement verified real-name identity from product launch",
+      "how_to": "Require institutional email verification (e.g., .edu) to ensure authentic user identities and build trust"
+    },
+    {
+      "advice": "Leverage open-source stacks to minimize technical barriers",
+      "how_to": "Use freely available technologies (LAMP stack) to build and iterate rapidly without licensing costs"
+    },
+    {
+      "advice": "Target strong competitors first to validate product superiority",
+      "how_to": "Enter markets with existing entrenched players rather than white spaces to prove your solution's dominance"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Mark Zuckerberg's repeated 'luck' in business outcomes stems from skill, not chance",
+      "context": "Adam D'Angelo's 2003 Friendster testimonial noted Mark 'gets way too lucky,' which he later reflected on as evidence of Zuckerberg's systematic ability to create favorable outcomes through preparation and positioning"
+    },
+    {
+      "claim": "Successful network expansion requires attacking strongest competitors first",
+      "context": "Contrary to conventional 'white space' wisdom, Facebook deliberately launched at Columbia (which had a competing social network) to test and prove superiority against the toughest opposition before expanding to easier markets"
+    }
+  ],
+  "episode_id": "meta",
+  "episode_url": "https://podscripts.co/podcasts/acquired/meta",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T06:52:05.003257",
+  "_name_source": "metadata"
+}

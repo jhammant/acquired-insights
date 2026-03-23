@@ -1,0 +1,78 @@
+{
+  "guest_name": "Rahul Vora",
+  "expertise_area": "Game design applied to software/product design",
+  "episode_title": "Designing Software Like It Is A Game",
+  "key_insights": [
+    {
+      "insight": "A game is simply something you play",
+      "quote": "A game is simply something that you play.",
+      "importance": "high"
+    },
+    {
+      "insight": "Fun requires surprise, not just pleasure",
+      "quote": "It turns out that fun needs surprise. And in fact, our brain is hardwired in a very neurological sense to enjoy surprise.",
+      "importance": "high"
+    },
+    {
+      "insight": "Bushnell's Law (easy to learn, difficult to master) is necessary but not sufficient for a good game",
+      "quote": "There's a phrase for this. I think that is necessary, but not sufficient.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Seven principles of good game design across goals, emotions, controls, toys, and flow",
+      "quote": "So there are seven principles that we think of when it comes to what makes a good game at Superhuman. And those seven principles, we think of them across roughly five different factors. Things like goals, emotions, controls, toys, and flow.",
+      "importance": "high"
+    },
+    {
+      "insight": "Extrinsic motivation (like points/badges) can undermine intrinsic motivation",
+      "quote": "Exactly. And the perhaps counterintuitive conclusion is that extrinsic motivation can actually undermine our intrinsic motivation. We can be less enthused to do a thing once we're being extrinsically motivated.",
+      "importance": "high"
+    },
+    {
+      "insight": "Streaks feature works when implemented as celebratory moments rather than primary motivators",
+      "quote": "And so we gained conviction that if we built this in in the right way, and if it wasn't too front and center, but if it was a celebratory moment for the people who achieve it, it wouldn't actually undermine the intrinsic motivation. It would in fact reinforce it.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Inbox Zero imagery designed to evoke specific nuanced emotions like tranquility and awe",
+      "quote": "We pick images that are peaceful and tranquil. That's in the love end of the spectrum... We also push into surprise images that amaze and inspire a sense of awe.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Game design principles applied to productivity software",
+    "Intrinsic vs extrinsic motivation in user engagement",
+    "Flow state engineering in applications",
+    "Emotional design using nuanced emotion frameworks",
+    "Streak-based achievement systems",
+    "Applying game design to general experience design"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Design for pleasant surprise rather than just pleasure",
+      "how_to": "Identify user journey moments where unexpected delight can be introduced through thoughtful details"
+    },
+    {
+      "advice": "Ensure intrinsic motivation exists before adding extrinsic motivators",
+      "how_to": "First validate that users find inherent value in your product, then consider light-touch recognition systems"
+    },
+    {
+      "advice": "Implement achievement systems as celebratory moments",
+      "how_to": "Design streaks or badges to acknowledge existing user accomplishments rather than drive new behaviors"
+    },
+    {
+      "advice": "Use nuanced emotion frameworks in design",
+      "how_to": "Reference emotion wheels (like Hunter Institute's) to target specific feelings like tranquility or awe rather than broad emotions"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Gamification (points, badges, levels) often decreases user motivation",
+      "context": "Contrary to popular belief that game mechanics boost engagement, extrinsic rewards can undermine intrinsic motivation, as shown in Stanford studies where rewarded children drew less than unrewarded ones."
+    }
+  ],
+  "episode_id": "special-superhuman-part-ii-designing-software-to-feel-like-a-game-with-rahul-vohra",
+  "episode_url": "https://podscripts.co/podcasts/acquired/special-superhuman-part-ii-designing-software-to-feel-like-a-game-with-rahul-vohra",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T01:49:08.212287"
+}

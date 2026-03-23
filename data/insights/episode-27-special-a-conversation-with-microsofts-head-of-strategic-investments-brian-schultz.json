@@ -1,0 +1,80 @@
+{
+  "guest_name": "Brian Schultz",
+  "expertise_area": "Strategic investments and M&A at Microsoft",
+  "episode_title": "M&A at Microsoft with Brian Schultz",
+  "key_insights": [
+    {
+      "insight": "Brian Schultz's startup founder experience made him better at corporate development through increased empathy for customers",
+      "quote": "having been on the other side, if you will. Talk about empathy. Empathy for your customer.",
+      "importance": "high"
+    },
+    {
+      "insight": "Microsoft relies on product teams to identify acquisition targets because they know their markets better than a central team could",
+      "quote": "our product teams, they know their markets much better than we do. And certainly at Microsoft, we have such a broad based business in so many different areas, it would be really difficult for the central team to be all knowing",
+      "importance": "high"
+    },
+    {
+      "insight": "Microsoft's strategic investments are not primarily evaluated for direct financial returns that impact share price",
+      "quote": "Wall Street isn't evaluating the Microsoft share price based on how good you are as an investor.",
+      "importance": "high"
+    },
+    {
+      "insight": "Startups should view the acquisition process as a relationship-building exercise similar to a hiring process",
+      "quote": "it is indeed a relationship. And the thing to think about as a startup founders is, you know, getting acquired is almost like going through a hiring exercise. And you do have to develop relationship and trust.",
+      "importance": "high"
+    },
+    {
+      "insight": "Microsoft evaluates strategic investments based on technology product integration and go-to-market synergy",
+      "quote": "One is, on the partnership side, is there a really interesting technology product integration between the two companies that makes this really interesting? And then the second piece, is there some sort of go-to-market sales marketing motion that makes the combination of the partnership powerful.",
+      "importance": "high"
+    },
+    {
+      "insight": "Microsoft focuses on strategic roadmap fit when acquiring companies, not just acquiring profitable standalone businesses",
+      "quote": "We're here to grow our franchises and our products and really be a leading technology company. And so we're looking really at our technology roadmap and saying where things need to fit in",
+      "importance": "high"
+    },
+    {
+      "insight": "Acquisition success at Microsoft is judged over time using metrics like retention, product shipping, and revenue targets",
+      "quote": "we'll have a set of agreed judgment milestones, metrics, and various criteria, which usually include, you know, retention, you know, are all the folks or some folks of the acquired company still here, you know, six months, one year, two years later, are they happy?",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Strategic investments at Microsoft",
+    "M&A process and target identification",
+    "Startup founder perspective in corporate development",
+    "Technology product integration in acquisitions",
+    "Go-to-market synergy evaluation",
+    "Acquisition success measurement criteria",
+    "Relationship building with potential acquirers",
+    "Corporate venture capital vs traditional VC"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Startups should build relationships with Microsoft product teams before seeking investment from the strategic investments team",
+      "how_to": "Engage with relevant Microsoft product teams through partnership discussions and technical collaborations prior to approaching the investment team for funding"
+    },
+    {
+      "advice": "When evaluating acquisitions, establish clear judgment milestones upfront including retention metrics, product shipping targets, and financial goals",
+      "how_to": "Define specific, measurable success criteria at the time of acquisition (e.g., 90% employee retention after 1 year, shipping specific integrated features) and track progress against these metrics over time"
+    },
+    {
+      "advice": "For strategic investments, assess both technical compatibility and go-to-market alignment with Microsoft's existing products",
+      "how_to": "Evaluate potential investments based on two key criteria: (1) whether there's compelling technology integration potential, and (2) whether there are powerful joint sales and marketing opportunities"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Microsoft's strategic investments are not primarily motivated by financial returns that would impact share price",
+      "context": "This contradicts traditional venture capital expectations where financial returns are the primary metric; Microsoft evaluates strategic investments based on strategic value to their business rather than direct financial impact on their stock price"
+    },
+    {
+      "claim": "Microsoft does not acquire companies simply because they are good standalone businesses",
+      "context": "This goes against the common acquisition rationale of buying profitable businesses; Microsoft focuses on strategic fit with their technology roadmap rather than acquiring businesses for their standalone merits, even if those businesses are financially healthy"
+    }
+  ],
+  "episode_id": "episode-27-special-a-conversation-with-microsofts-head-of-strategic-investments-brian-schultz",
+  "episode_url": "https://podscripts.co/podcasts/acquired/episode-27-special-a-conversation-with-microsofts-head-of-strategic-investments-brian-schultz",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T19:50:43.455020"
+}

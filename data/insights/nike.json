@@ -1,0 +1,67 @@
+{
+  "guest_name": "Acquired",
+  "expertise_area": "Business history and technology company analysis",
+  "episode_title": "Nike: The Product vs Marketing Case Study",
+  "key_insights": [
+    {
+      "insight": "Early Nike (Blue Ribbon Sports) was purely a distribution business importing others' shoes, not a manufacturer",
+      "quote": "It's literally just importing and reselling someone else's product. And the plan is to build a big business off the back of not actually making things.",
+      "importance": "high"
+    },
+    {
+      "insight": "Bank financing constraints forced a growth-at-all-costs mindset where debt equaled assets to fuel expansion",
+      "quote": "Your rate of growth is too fast for your equity... Growth off your balance sheet is dangerous.",
+      "importance": "high"
+    },
+    {
+      "insight": "Bowerman's jogging book created the fitness market Nike would later dominate by redefining who counts as an athlete",
+      "quote": "If you have a body, then you're an athlete.",
+      "importance": "high"
+    },
+    {
+      "insight": "The Nike Cortez's nylon upper innovation solved athlete sweat problems by replacing leather with breathable material",
+      "quote": "rather than leather on the upper parts of these track shoes, what if we instead use a breathable material like nylon so that my runner's feet aren't sweating throughout the whole race?",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Japanese track shoe import business (Onitsuka/Tiger)",
+    "Jogging/fitness movement creation",
+    "Shoe material innovation (nylon uppers)",
+    "Early startup bank financing constraints",
+    "Proprietary distribution channel building"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Let genuine product belief drive natural sales effectiveness",
+      "how_to": "Cultivate authentic passion for your product so selling becomes persuasive enthusiasm rather than transactional effort"
+    },
+    {
+      "advice": "Innovate by observing customer pain points in real-world use",
+      "how_to": "Spend time watching customers use existing solutions to notice unarticulated frustrations (e.g., sweaty feet in leather shoes)"
+    },
+    {
+      "advice": "Build proprietary direct distribution before scaling through traditional channels",
+      "how_to": "Start by selling directly to end-users (e.g., from car at events) to own customer relationships and gather feedback"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Nike's early success came from distributing others' products, not innovation",
+      "context": "Contrarian because Nike is perceived as an innovative brand, but initially they just resold Onitsuka/Tiger shoes without manufacturing anything themselves"
+    },
+    {
+      "claim": "Bowerman actively created the jogging market through his book, rather than it emerging organically",
+      "context": "Contrarian because fitness trends are often seen as cultural shifts, but here a coach's book directly created the market Nike later exploited"
+    },
+    {
+      "claim": "Maintaining near 100% debt-to-equity ratio was necessary for Nike's growth",
+      "context": "Contrarian because modern business advice warns against high leverage, but for Nike this extreme ratio was a growth necessity due to 1960s banking constraints limiting equity financing"
+    }
+  ],
+  "episode_id": "nike",
+  "episode_url": "https://podscripts.co/podcasts/acquired/nike",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T23:05:32.873590",
+  "_name_source": "metadata"
+}

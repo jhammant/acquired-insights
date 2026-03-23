@@ -1,0 +1,62 @@
+{
+  "guest_name": "Jan Koum, Brian Acton",
+  "expertise_area": "Mobile messaging platform development",
+  "episode_title": "WhatsApp: The $22 Billion Acquisition",
+  "key_insights": [
+    {
+      "insight": "Using phone numbers instead of usernames solved the cold start problem by leveraging existing trust networks",
+      "quote": "What if instead of having screen names and usernames, we just use phone numbers? Because all of the phone numbers of people you have, you're only going to give your phone number to somebody you really want to communicate with and that you'd want them to know what your status is.",
+      "importance": "high"
+    },
+    {
+      "insight": "The 3G data network created a six-month arbitrage opportunity where WhatsApp could replace expensive SMS",
+      "quote": "Suddenly you could basically spoof the functionality of SMS just over the data layer. These moments like don't happen that often in the world at the scale that they happened here, where you get like a six-month window as a startup to be like, oh my God, the business model of the time is so misaligned with the technology that's available.",
+      "importance": "high"
+    },
+    {
+      "insight": "Charging $1/year allowed WhatsApp to throttle growth and match infrastructure capacity",
+      "quote": "It blew my mind when I realized that they were toggling the dollar on and off when they wanted to throttle growth so that their back end could catch up.",
+      "importance": "high"
+    },
+    {
+      "insight": "Sequoia's non-interference approach was critical because WhatsApp was already profitable and executing well",
+      "quote": "Jim and Sequoia, they said to me like, look, you don't want us like we're not gonna mess with you you know things are working here like if they're not working we can talk about it but like we will help you and do whatever you need but like you guys are doing a great job",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Phone number-based user identification in messaging apps",
+    "SMS to data network transition arbitrage",
+    "Nominal pricing as growth throttling mechanism",
+    "Founder-friendly venture capital partnerships",
+    "Address book seeding for organic user growth"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Use device contact lists as your social graph instead of username systems",
+      "how_to": "Access phone address books to build instant trust networks and eliminate cold start problems"
+    },
+    {
+      "advice": "Time product launches to exploit temporary mismatches between legacy pricing and new technology",
+      "how_to": "Monitor regulatory or infrastructure shifts (like 3G rollout) that make incumbent services suddenly overpriced"
+    },
+    {
+      "advice": "Implement minimal monetization to self-regulate growth velocity",
+      "how_to": "Charge nominal fees to throttle user acquisition when infrastructure scaling lags behind adoption"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Charging users for a messaging app in 2009 was strategically advantageous despite industry trends toward free",
+      "context": "While competitors relied on venture capital subsidies, WhatsApp's $1 fee created early profitability and user commitment signaling"
+    },
+    {
+      "claim": "Avoiding Silicon Valley hype and press attention accelerated product-market fit",
+      "context": "Most startups sought media validation, but WhatsApp's silence allowed founders to focus purely on product iteration and user feedback"
+    }
+  ],
+  "episode_id": "whatsapp",
+  "episode_url": "https://podscripts.co/podcasts/acquired/whatsapp",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T03:41:48.776717"
+}

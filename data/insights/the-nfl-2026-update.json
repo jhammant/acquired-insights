@@ -1,0 +1,72 @@
+{
+  "guest_name": "Acquired",
+  "expertise_area": "NFL business history analysis",
+  "episode_title": "Remastered NFL Episode",
+  "key_insights": [
+    {
+      "insight": "Bert Bell's 'any given Sunday' competitive balance principle became foundational to NFL survival by preventing team dominance.",
+      "quote": "On any given Sunday, any team in the league should be able to beat any other team.",
+      "importance": "high"
+    },
+    {
+      "insight": "Early NFL revenue sharing (60/40 home/visitor split) evolved into a league-first mindset that enabled long-term stability.",
+      "quote": "Sixty percent of that revenue I get to keep because I'm the home team. And at this point in history, super early on, it was that the other 40 percent would go to the visitors.",
+      "importance": "high"
+    },
+    {
+      "insight": "The reverse-order draft (worst teams pick first) was engineered to maintain competitive parity by giving struggling teams elite talent access.",
+      "quote": "a draft in reverse order of where you ended up in the standings in the previous season so that the worst teams in the league get the first picks for the next season's draft.",
+      "importance": "high"
+    },
+    {
+      "insight": "Legalizing the forward pass in 1905 transformed football from violent mob sport to strategic spectacle, creating its enduring appeal.",
+      "quote": "this rule that the NCAA institutes is legalizing the forward pass in 1905. And that becomes obviously defining characteristic of football.",
+      "importance": "high"
+    },
+    {
+      "insight": "The AFL's innovation of centralized national TV contracts with equal revenue sharing forced the NFL to adapt its outdated local-deal model.",
+      "quote": "we'll just centrally negotiate one national television contract for the entire AFL, and then we'll split the revenue completely equally amongst all the teams.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "forward pass legalization",
+    "revenue sharing model",
+    "reverse-order draft",
+    "competitive balance scheduling",
+    "national television contracts"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Implement a reverse-order draft system to maintain competitive balance in sports leagues",
+      "how_to": "Assign the first draft picks to the worst-performing teams from the previous season to accelerate their improvement"
+    },
+    {
+      "advice": "Create centralized league-wide media rights deals with equal revenue distribution",
+      "how_to": "Negotiate national television contracts as a single entity and distribute proceeds equally among all teams regardless of market size"
+    },
+    {
+      "advice": "Design seasonal schedules to preserve competitiveness throughout the year",
+      "how_to": "Match weaker teams against weaker opponents and stronger teams against stronger opponents early in the season to create parity by midseason"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "The early NFL (1920s) had significant racial diversity including Black players and coaches, which was later eliminated by owner-driven segregation",
+      "context": "Fritz Pollard was a Black player-coach who led the Akron Pros to the first NFL championship in 1920, but owners instituted a color barrier in the 1930s following MLB's example"
+    },
+    {
+      "claim": "Early television broadcasts actually decreased live game attendance for NFL teams, contrary to expectations",
+      "context": "When the LA Rams televised games in 1950, attendance dropped 50% as fans preferred watching at home, leading broadcasters to guarantee revenue against losses"
+    },
+    {
+      "claim": "The forward pass reduced football's inherent violence while simultaneously increasing its strategic beauty and mass appeal",
+      "context": "Legalizing the forward pass in 1905 introduced a 'counterbalancing force to the incredible violence of football' creating moments where 'you hold your breath' and 'the world seems to move slowly'"
+    }
+  ],
+  "episode_id": "the-nfl-2026-update",
+  "episode_url": "https://podscripts.co/podcasts/acquired/the-nfl-2026-update",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T02:36:28.784831",
+  "_name_source": "metadata"
+}

@@ -1,0 +1,64 @@
+{
+  "guest_name": "Acquired - Season 4, Episode 1",
+  "expertise_area": "technology acquisitions and IPOs",
+  "episode_title": "ESPN",
+  "key_insights": [
+    {
+      "insight": "Securing the NCAA broadcasting rights provided ESPN with essential live sports content that differentiated them from competitors.",
+      "quote": "Bill emerges from Kansas with a deal in hand, signed deal with the NCAA to air all of their championships across all sports and regular season games across 18 sports everything uh including the then super prestigious men's basketball tournament",
+      "importance": "high"
+    },
+    {
+      "insight": "ESPN revolutionized cable economics by convincing operators to pay them for carriage, reversing the traditional payment model.",
+      "quote": "What if we flip the script on these cable operators and we say, yeah, I know we've been paying you, but now you've got to pay us.",
+      "importance": "high"
+    },
+    {
+      "insight": "ESPN didn't just broadcast the NCAA tournament\u2014they created and popularized 'March Madness' as a cultural phenomenon.",
+      "quote": "people start calling this march madness it didn't exist before 1980 when espn starts showing it",
+      "importance": "high"
+    },
+    {
+      "insight": "ESPN launched as the world's first 24-hour sports network, enabling constant sports consumption that didn't exist before.",
+      "quote": "we're going to be 24-7, the world's first 24-7 cable network and first 24-7 sports destination.",
+      "importance": "high"
+    },
+    {
+      "insight": "Capital Cities' decentralized, cash-flow focused management allowed them to rapidly improve ESPN's profitability after acquisition.",
+      "quote": "they generated a ton of cash and they were able to pay back all that debt in less than three years which was earlier than expected",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "NCAA broadcasting rights",
+    "Affiliate fee model",
+    "March Madness creation",
+    "24-hour sports network",
+    "Capital Cities acquisition strategy"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Lock down foundational content rights early to build competitive advantage.",
+      "how_to": "Identify undervalued content segments (like early-stage sports tournaments) and secure long-term rights before competitors recognize their value."
+    },
+    {
+      "advice": "Flip traditional business models when you have indispensable value.",
+      "how_to": "If customers can't operate without your product/service, reverse payment flows (e.g., make distributors pay you instead of vice versa)."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "ESPN created the March Madness phenomenon rather than merely reporting on it.",
+      "context": "The term 'March Madness' and the national obsession with the NCAA tournament were largely driven by ESPN's broadcasting starting in 1980, not pre-existing cultural demand."
+    },
+    {
+      "claim": "Making cable operators pay ESPN (rather than ESPN paying them) was a radical but necessary innovation.",
+      "context": "Conventionally, TV networks paid distributors for channel carriage; ESPN proved their content was so valuable that distributors would pay premium fees to carry it, flipping the industry economics."
+    }
+  ],
+  "episode_id": "season-4-episode-1-espn",
+  "episode_url": "https://podscripts.co/podcasts/acquired/season-4-episode-1-espn",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T00:54:57.230082",
+  "_name_source": "metadata"
+}

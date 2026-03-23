@@ -1,0 +1,155 @@
+[
+  {
+    "theme": "Seven Powers framework",
+    "count": 13,
+    "guest_count": 2,
+    "episode_count": 2,
+    "guests": [
+      "Hamilton Helmer, Chen Yixi",
+      "Hamilton Helmer"
+    ],
+    "insights": [
+      {
+        "text": "Counter-positioning occurs when a challenger adopts a new business model that incumbent competitors cannot easily mimic without suffering significant financial damage.",
+        "quote": "A counter-positioning occurs if a company comes up with a new business model and challenges often a powerful incumbent with it. But for the incumbent to mimic this model, they would incur or at least think they would incur so much immediate financial damage that they just say, I can't go there.",
+        "importance": "high",
+        "episode_id": "7-powers-with-hamilton-helmer",
+        "episode_title": "Seven Powers Framework Interview with Hamilton Helmer",
+        "guest": "Hamilton Helmer",
+        "all_topics": [
+          "Counter-positioning",
+          "Network effects intensity",
+          "Switching costs in SaaS",
+          "Cornered resources",
+          "Takeoff phase of markets",
+          "Power-value relationship",
+          "Seven Powers framework"
+        ]
+      },
+      {
+        "text": "Seven powers is about defending the castle and creating durability after product market fit, not just evaluating whether an idea is good.",
+        "quote": "Seven powers is about defending the castle and less about is this a good idea or not? It is a second invention after product market fit to create a durable business.",
+        "importance": "high",
+        "episode_id": "interview-hamilton-helmer-chenyi-shi-on-how-to-build-an-aws-like-second-business",
+        "episode_title": "Understanding Transforming: How to Build a Second Multi-Billion Dollar Innovation",
+        "guest": "Hamilton Helmer, Chen Yixi",
+        "all_topics": [
+          "Seven Powers framework",
+          "Transforming (business expansion strategy)",
+          "Product market fit",
+          "Power (business strategy)",
+          "Scale economies",
+          "Network economies",
+          "Switching costs",
+          "Business definition",
+          "Corporate vs business strategy",
+          "Co-action (skills sharing)"
+        ]
+      }
+    ],
+    "topics": [
+      "Seven Powers framework"
+    ]
+  },
+  {
+    "theme": "Venture capital partnership dynamics",
+    "count": 12,
+    "guest_count": 2,
+    "episode_count": 2,
+    "guests": [
+      "Peter Fenton, Bill Gurley, Sarah Tavel, Eric Vishria, Matt Cohler, Mitch Lasky, Miles Grimshaw",
+      "Doug Leone"
+    ],
+    "insights": [
+      {
+        "text": "The dinner tradition nurtures curiosity as the essential lifeblood of the firm through open-ended, agenda-free conversations",
+        "quote": "And so the dynamic range of a dinner with, you know, an open-ended, no agenda, wild explorations of the most bizarre things your partners might be curious about.",
+        "importance": "high",
+        "episode_id": "benchmark-part-ii-the-dinner",
+        "episode_title": "Benchmark Partner Dinner and Venture Philosophy",
+        "guest": "Peter Fenton, Bill Gurley, Sarah Tavel, Eric Vishria, Matt Cohler, Mitch Lasky, Miles Grimshaw",
+        "all_topics": [
+          "Venture capital partnership dynamics",
+          "Founder-investor relationship optimization",
+          "Investment decision-making without bias",
+          "Organizational culture in venture firms",
+          "Early-stage vs growth-stage investment strategies"
+        ]
+      },
+      {
+        "text": "Doug transformed from insufferable to charming through self-awareness and effort over time",
+        "quote": "I went from insufferable to charming. It's amazing how it happens.",
+        "importance": "high",
+        "episode_id": "sequoia-capital-part-ii-with-doug-leone",
+        "episode_title": "Season 6, Episode 2 of Acquired - Part two of the Sequoia capital story",
+        "guest": "Doug Leone",
+        "all_topics": [
+          "Venture capital partnership dynamics",
+          "Founder-investor relationships",
+          "Economic downturn navigation in VC",
+          "Global expansion of VC firms (China/India)",
+          "Building firm culture",
+          "Product market fit",
+          "Stages of company funding (seed to growth)",
+          "Immigrant entrepreneur experience"
+        ]
+      }
+    ],
+    "topics": [
+      "Venture capital partnership dynamics"
+    ]
+  },
+  {
+    "theme": "Product market fit",
+    "count": 13,
+    "guest_count": 2,
+    "episode_count": 2,
+    "guests": [
+      "Hamilton Helmer, Chen Yixi",
+      "Doug Leone"
+    ],
+    "insights": [
+      {
+        "text": "Seven powers is about defending the castle and creating durability after product market fit, not just evaluating whether an idea is good.",
+        "quote": "Seven powers is about defending the castle and less about is this a good idea or not? It is a second invention after product market fit to create a durable business.",
+        "importance": "high",
+        "episode_id": "interview-hamilton-helmer-chenyi-shi-on-how-to-build-an-aws-like-second-business",
+        "episode_title": "Understanding Transforming: How to Build a Second Multi-Billion Dollar Innovation",
+        "guest": "Hamilton Helmer, Chen Yixi",
+        "all_topics": [
+          "Seven Powers framework",
+          "Transforming (business expansion strategy)",
+          "Product market fit",
+          "Power (business strategy)",
+          "Scale economies",
+          "Network economies",
+          "Switching costs",
+          "Business definition",
+          "Corporate vs business strategy",
+          "Co-action (skills sharing)"
+        ]
+      },
+      {
+        "text": "Doug transformed from insufferable to charming through self-awareness and effort over time",
+        "quote": "I went from insufferable to charming. It's amazing how it happens.",
+        "importance": "high",
+        "episode_id": "sequoia-capital-part-ii-with-doug-leone",
+        "episode_title": "Season 6, Episode 2 of Acquired - Part two of the Sequoia capital story",
+        "guest": "Doug Leone",
+        "all_topics": [
+          "Venture capital partnership dynamics",
+          "Founder-investor relationships",
+          "Economic downturn navigation in VC",
+          "Global expansion of VC firms (China/India)",
+          "Building firm culture",
+          "Product market fit",
+          "Stages of company funding (seed to growth)",
+          "Immigrant entrepreneur experience"
+        ]
+      }
+    ],
+    "topics": [
+      "Product market fit"
+    ]
+  }
+]

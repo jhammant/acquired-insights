@@ -1,0 +1,72 @@
+{
+  "guest_name": "Jamie Dimon",
+  "expertise_area": "Banking and financial services leadership",
+  "episode_title": "Jamie Dimon",
+  "key_insights": [
+    {
+      "insight": "Risk consciousness means properly pricing and understanding risk, not eliminating it.",
+      "quote": "I've always been very risk conscious. Risk conscious does not mean getting rid of risk. It means properly pricing it and understanding the potential outcomes.",
+      "importance": "high"
+    },
+    {
+      "insight": "A Fortress Balance Sheet prioritizes client service, margins, liquidity, and capital over aggressive accounting.",
+      "quote": "The Fortress balance sheet is that you run a company serving clients well, you have good margins, good liquidity, good capital.",
+      "importance": "high"
+    },
+    {
+      "insight": "Stress testing should use worst\u2011ever historical scenarios, not just regulatory minimums, to ensure resilience.",
+      "quote": "I said, no, our stress test is going to be worst ever. Worst ever was 17%. And the point isn't that you're trying to guess them. The point is you can handle them.",
+      "importance": "high"
+    },
+    {
+      "insight": "Eliminating side deals and private incentives aligns behavior with long\u2011term company health.",
+      "quote": "I got rid of almost all of them. This is for comp with senior bankers.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Concentrated deposits and hidden interest\u2011rate exposure via held\u2011to\u2011maturity accounting created vulnerabilities in SVB and First Republic.",
+      "quote": "They didn't have proper liquidity. They didn't have their collateral posts at the Fed. And they had taken too much interest rate exposure. And the interest rate exposure was hidden by accounting. It was called held to maturity, where you don't have to mark even Treasuries to market.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Fortress Balance Sheet",
+    "Risk Management",
+    "Incentive Alignment",
+    "Stress Testing",
+    "Government Relations",
+    "Concentrated Deposits"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Use worst\u2011ever historical scenarios for stress testing rather than relying solely on regulatory frameworks.",
+      "how_to": "Set stress test parameters based on past extreme events (e.g., 1987 25% one\u2011day market drop, 2008 credit spread widening to 20%) and run them regularly across the portfolio."
+    },
+    {
+      "advice": "Remove side deals and private incentives that encourage excessive risk\u2011taking.",
+      "how_to": "Review compensation plans to ensure they reward long\u2011term client outcomes and sustainable profitability, not short\u2011term deal\u2011based bonuses, and eliminate undisclosed private arrangements."
+    },
+    {
+      "advice": "Maintain a Fortress Balance Sheet with ample liquidity, conservative capital, and transparent accounting.",
+      "how_to": "Avoid marking\u2011to\u2011maturity exemptions for Treasuries, keep liquidity reserves well above regulatory minimums, and ensure capital ratios exceed requirements even under stress."
+    },
+    {
+      "advice": "Diversify funding sources to mitigate concentrated deposit risks.",
+      "how_to": "Monitor deposit concentrations by client segment and industry, set internal limits on uninsured deposits from any single group, and actively broaden the depositor base."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Accepting lower short\u2011term profitability to build a Fortress Balance Sheet leads to better long\u2011term outcomes.",
+      "context": "Most banks pursue high returns through leverage; Dimon argues that durability and survival trump short\u2011term gains, even if it means lower profits in good years."
+    },
+    {
+      "claim": "I would not trust the government again after being bailed out and then sued.",
+      "context": "Despite helping stabilize the financial system during the 2008 crisis, the government later pursued legal actions against JPMorgan, making reliance on future government forbearance unwise."
+    }
+  ],
+  "episode_id": "the-jamie-dimon-interview",
+  "episode_url": "https://podscripts.co/podcasts/acquired/the-jamie-dimon-interview",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T02:14:02.701252"
+}

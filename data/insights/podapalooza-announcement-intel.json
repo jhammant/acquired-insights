@@ -1,0 +1,67 @@
+{
+  "guest_name": "Katie",
+  "expertise_area": "Direct cash transfers and poverty alleviation",
+  "episode_title": "Intel: The Original Adaptation Pivot",
+  "key_insights": [
+    {
+      "insight": "Intel's foundational shift from memory chips to microprocessors exemplifies a strategic adaptation that saved the company.",
+      "quote": "We're doing Intel, the original adaptation pivot you might call.",
+      "importance": "high"
+    },
+    {
+      "insight": "Podapalooza recreates the Live Aid model as a virtual festival to raise COVID-19 relief funds from home.",
+      "quote": "It's effectively like the Live Aid of our time, but at home in sweatpants instead of Van Halen.",
+      "importance": "high"
+    },
+    {
+      "insight": "GiveDirectly's cash transfers empower recipients to allocate funds to their most pressing needs, such as rent, food, diapers, and internet for remote learning.",
+      "quote": "So far, we've delivered funds to over 1,500 people. They spent it on rent, food, diapers, and even cable bills so their kids can learn remotely.",
+      "importance": "high"
+    },
+    {
+      "insight": "Unrestricted cash aid is effective because it lets families prioritize spending according to their own circumstances.",
+      "quote": "That's the great thing about giving cash. It allows families to prioritize and spend on what they need most.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Podapalooza offers a simple way to support the cause with a suggested $25 donation, with all proceeds going directly to GiveDirectly.",
+      "quote": "You can donate whatever you feel is right for a ticket.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Intel microprocessor transition",
+    "Podapalooza virtual charity festival",
+    "Direct cash transfers for poverty relief",
+    "COVID-19 fundraising",
+    "Podcast cross-promotion events"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Donate to Podapalooza to support GiveDirectly's COVID-19 relief efforts",
+      "how_to": "Visit potapalooza.org or plza.org and contribute any amount, with a suggested donation of $25 per ticket"
+    },
+    {
+      "advice": "Consider unrestricted cash giving as a high-impact philanthropic strategy",
+      "how_to": "Research and support organizations like GiveDirectly that provide unconditional cash transfers to low-income families"
+    },
+    {
+      "advice": "Learn from Intel's strategic pivot when navigating industry disruption",
+      "how_to": "Study Andy Grove's leadership and the shift from memory chips to microprocessors as a case study in adaptive business strategy"
+    },
+    {
+      "advice": "Discover new podcasts by exploring charity event lineups",
+      "how_to": "Check the Podapalooza participant list and listen to shows from creators like LeVar Burton, Dan Primack, and Patrick O'Shaughnessy"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Cash transfers are more effective than traditional in-kind aid for poverty relief.",
+      "context": "While many assume providing goods like food or clothing is better, GiveDirectly's evidence shows cash lets families prioritize their own needs, leading to better outcomes."
+    }
+  ],
+  "episode_id": "podapalooza-announcement-intel",
+  "episode_url": "https://podscripts.co/podcasts/acquired/podapalooza-announcement-intel",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T23:27:16.402429"
+}

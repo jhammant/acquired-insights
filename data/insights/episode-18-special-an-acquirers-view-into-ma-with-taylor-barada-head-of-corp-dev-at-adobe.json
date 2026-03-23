@@ -1,0 +1,67 @@
+{
+  "guest_name": "TaylorBarada",
+  "expertise_area": "Corporate development, M&A, and strategic partnerships",
+  "episode_title": "Episode 18 of Acquired",
+  "key_insights": [
+    {
+      "insight": "Early conversations between corp dev and startups are relationship-driven, not transactional at first",
+      "quote": "at some point, it's just sort of natural and it seems very fluid and relationship driven and not some big moment of, you know, hey, we're for sale",
+      "importance": "high"
+    },
+    {
+      "insight": "Building relationships over time ('lines not dots') is more effective than one-time pitches",
+      "quote": "when you've had connections over time and you have the benefit of sort of seeing people say what they're going to go do and then hopefully go do it or something better, it develops credibility",
+      "importance": "high"
+    },
+    {
+      "insight": "Culture fit is paramount - Adobe has walked away from billion-dollar deals due to poor culture fit",
+      "quote": "we've walked away from, you know, extremely large deals, you know, north of a billion dollar because we didn't feel like the culture fit was there",
+      "importance": "high"
+    },
+    {
+      "insight": "Successful acquisitions involve founders who become excited about working inside a larger company",
+      "quote": "they end up loving the concept of getting inside a bigger company. And maybe they're really dyed in the wool product people and all this raising money and all this other stuff is part of what they have to do, but it's not what they love. And all of a sudden they're unleashed and they get to just go do what they want",
+      "importance": "medium"
+    },
+    {
+      "insight": "The business owner (not just corp dev) is critically important in the acquisition process",
+      "quote": "I think of it as there's an executive sponsor and there's a business owner. Oftentimes you will see... they will be really focused on like trying to get in to meet the CEO or get to meet the, you know, the head of the whole business unit.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Relationship building in corporate development",
+    "Culture fit in M&A decisions",
+    "LOI/term sheet negotiation process",
+    "Post-acquisition integration strategies",
+    "Founder transition post-acquisition"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Build relationships through casual, agenda-free conversations over time",
+      "how_to": "Follow the 'lines not dots' approach - get introduced through mutual connections, have coffee meetings without immediate transactional goals, track progress over multiple interactions"
+    },
+    {
+      "advice": "Prioritize culture fit by involving business owners early in discussions",
+      "how_to": "Have the business unit leader (not just corp dev) meet with founders to discuss vision and work style, be prepared to walk away from financially attractive deals with poor culture fit"
+    },
+    {
+      "advice": "Plan integration during the deal process, not after",
+      "how_to": "Involve integration teams from the beginning, create retention packages for key operational leaders (not just founders), treat M&A as a growth function requiring ongoing collaboration"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Passing on billion-dollar deals due to culture concerns is strategically sound",
+      "context": "While most acquirers prioritize financial returns, Adobe considers culture fit so critical they've walked away from major deals when it wasn't right, believing long-term value requires cultural alignment."
+    },
+    {
+      "claim": "Initial meetings with corp dev should focus on advice-seeking, not transaction discussions",
+      "context": "Entrepreneurs often avoid corp dev meetings fearing acquisition pitches, but the most valuable early interactions are about building relationships and getting strategic advice, not immediate transactions."
+    }
+  ],
+  "episode_id": "episode-18-special-an-acquirers-view-into-ma-with-taylor-barada-head-of-corp-dev-at-adobe",
+  "episode_url": "https://podscripts.co/podcasts/acquired/episode-18-special-an-acquirers-view-into-ma-with-taylor-barada-head-of-corp-dev-at-adobe",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T19:17:07.789964"
+}

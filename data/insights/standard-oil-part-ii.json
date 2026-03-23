@@ -1,0 +1,73 @@
+{
+  "guest_name": "Acquired",
+  "expertise_area": "",
+  "episode_title": "Standard Oil Part II: The Breakup and Legacy",
+  "key_insights": [
+    {
+      "insight": "Rockefeller used a New Jersey corporate law loophole to circumvent an Ohio antitrust ruling, transferring assets to Standard Oil of New Jersey while retaining control through figurehead presidents.",
+      "quote": "the 1892 overhaul was mostly shadow play, a charade to appease the courts.",
+      "importance": "high"
+    },
+    {
+      "insight": "Rockefeller's retreat from day-to-day management stemmed from the business no longer amusing him and the burden of philanthropy, not solely health concerns.",
+      "quote": "the business, quote, had ceased to amuse him. It lacked the freshness and variety and had become merely irksome, and he withdrew.",
+      "importance": "high"
+    },
+    {
+      "insight": "He approached philanthropy with the same rigorous, ROI\u2011focused mindset he applied to business, seeking high social returns on his donations.",
+      "quote": "He investigated and worked myself almost to a nervous breakdown in groping my way without sufficient guide or chart through the ever\u2011widening field of philanthropic endeavor.",
+      "importance": "high"
+    },
+    {
+      "insight": "The Rockefeller Institute for Medical Research pioneered a model of basic research that gave scientists freedom to pursue curiosity\u2011driven work without bureaucratic meddling.",
+      "quote": "Gather great minds, liberate them from petty cares, and let them chase intellectual chimeras without pressure or meddling.",
+      "importance": "high"
+    },
+    {
+      "insight": "The Rockefeller Foundation institutionalized systematic giving, creating a lasting philanthropic infrastructure that still operates today.",
+      "quote": "They set up in 1913, they get a charter from the state of New York... to create the Rockefeller Foundation, which still exists to this day.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Standard Oil trust reorganization via New Jersey loophole",
+    "Rockefeller's philanthropic burden and stress",
+    "Rockefeller Institute for Medical Research model",
+    "Creation of the Rockefeller Foundation",
+    "Antitrust legal challenges (Ohio vs New Jersey)",
+    "Impact of automobile adoption on Standard Oil wealth"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "When your passion for a business wanes, consider delegating operational duties while retaining a titular role to maintain stakeholder confidence.",
+      "how_to": "Identify a trusted successor, define clear responsibilities, and transition day-to-day involvement gradually."
+    },
+    {
+      "advice": "Apply the same rigorous, ROI\u2011focused analysis used in business to philanthropic giving to maximize social impact.",
+      "how_to": "Develop criteria for evaluating donations, seek expert advice, and treat philanthropy as an investment in social outcomes."
+    },
+    {
+      "advice": "Create independent institutions that give experts autonomy to pursue breakthrough innovations.",
+      "how_to": "Fund research centers, appoint leading scientists as leaders, and minimize bureaucratic oversight."
+    },
+    {
+      "advice": "Use legal structures strategically to navigate regulatory challenges while preserving economic control.",
+      "how_to": "Study jurisdictional differences, establish entities in favorable locations, and maintain operational control through affiliated entities."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Rockefeller feared that philanthropy would be perceived as an attempt to buy public favor rather than genuine altruism.",
+      "context": "This contradicts the common view that wealthy philanthropists donate to improve their image; Rockefeller wanted to avoid that perception."
+    },
+    {
+      "claim": "The Standard Oil trust deliberately allowed competitors like Pure Oil to exist to maintain the appearance of competition, despite controlling over 90% of the market.",
+      "context": "This challenges the notion that monopolies always eliminate all rivals; Standard Oil used a facade of competition to avoid antitrust scrutiny."
+    }
+  ],
+  "episode_id": "standard-oil-part-ii",
+  "episode_url": "https://podscripts.co/podcasts/acquired/standard-oil-part-ii",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T07:42:05.961642",
+  "_name_source": "metadata"
+}

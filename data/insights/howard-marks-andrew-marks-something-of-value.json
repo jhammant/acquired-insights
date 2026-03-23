@@ -1,0 +1,69 @@
+{
+  "guest_name": "Howard Marks, Andrew Marks",
+  "expertise_area": "Value investing, growth investing, and venture capital",
+  "episode_title": "Something of Value",
+  "key_insights": [
+    {
+      "insight": "The value/growth dichotomy should not be hardwired",
+      "quote": "Probably the biggest single theme of the memo was that that dichotomy should not be so hardwired.",
+      "importance": "high"
+    },
+    {
+      "insight": "Open-mindedness is crucial for investment success",
+      "quote": "So the point is open-mindedness was really the most important single theme of the memo, I think, along with continuing to evolve your thinking as you get older.",
+      "importance": "high"
+    },
+    {
+      "insight": "True value requires looking beyond superficial metrics",
+      "quote": "You have to really get deep. And so you can't, as Andrews says, have a knee-jerk reaction to some superficial knowledge.",
+      "importance": "high"
+    },
+    {
+      "insight": "Market inefficiencies stem from ignorance and prejudice",
+      "quote": "Inefficiencies, which I prefer to say mistakes, things the markets misprices, where do they come from? They come from ignorance and prejudice.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Match investment approach to personal strengths",
+      "quote": "The reason why I went into it is, number one, it sort of suits my skill set more to make long-term qualitative judgments about the future.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Value investing vs growth investing",
+    "High-yield bond investing",
+    "Venture capital and early-stage investing",
+    "Market efficiency and inefficiencies",
+    "Amazon as a value/growth case study",
+    "Newspaper industry disruption",
+    "Second-level thinking in investing"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Analyze cash flow characteristics rather than just income statement profits",
+      "how_to": "When evaluating companies, examine free cash flow and cash conversion cycles to understand true economic value beyond reported earnings."
+    },
+    {
+      "advice": "Align your investment strategy with your personal temperament and skills",
+      "how_to": "Self-assess whether you excel at qualitative long-term judgments (suited for venture/growth) or quantitative analysis (suited for value/public markets) and focus your efforts accordingly."
+    },
+    {
+      "advice": "Actively seek overlooked opportunities due to market prejudices",
+      "how_to": "Look for investment areas that others avoid due to ignorance or bias (like high-yield bonds were historically avoided) where mispricing may create opportunities."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Value investing and growth investing are not opposing approaches but complementary points on a spectrum",
+      "context": "Traditional investing often treats these as mutually exclusive camps, but the discussion shows they represent different points on a continuum of investment approaches that should be viewed flexibly rather than as rigid categories."
+    },
+    {
+      "claim": "Strategic losses can be appropriate for growth companies pursuing future value",
+      "context": "Traditional value investing emphasizes maximizing current profits and cash flow, but growth investing recognizes that accepting short-term losses through reinvestment can create greater long-term value, challenging the notion that all losses are inherently bad."
+    }
+  ],
+  "episode_id": "howard-marks-andrew-marks-something-of-value",
+  "episode_url": "https://podscripts.co/podcasts/acquired/howard-marks-andrew-marks-something-of-value",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T22:19:59.581604"
+}

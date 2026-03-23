@@ -1,0 +1,78 @@
+{
+  "guest_name": "Tim Sweeney",
+  "expertise_area": "Founding and scaling technology companies in the gaming industry, particularly game engines and platform business models",
+  "episode_title": "Season 7 Episode 3 - Epic Games",
+  "key_insights": [
+    {
+      "insight": "Tim Sweeney realized early that entrepreneurship could yield far better returns than wage work",
+      "quote": "that's when I came to a really clear realization that by trying harder and striving to find cool business opportunities, you can do far, far better than wage earners who I was when I was working at the hardware store.",
+      "importance": "high"
+    },
+    {
+      "insight": "Epic licensed the Unreal Engine to other developers before completing their own game, creating a platform business",
+      "quote": "Other developers start coming and studios start coming to Tim and Mark and saying, hey, I hear you're working on this engine. We would also love to make 3D type games and compete with it in Doom. Would you be willing to license it to us and tim says uh yes",
+      "importance": "high"
+    },
+    {
+      "insight": "There's a perfect timing window to create a game engine - too early and the market isn't ready, too late and you're hopelessly behind",
+      "quote": "One of the takeaways there is like the timing to create a game engine is so perfect because before that you couldn't really create a game engine. And after that, you would be so woefully behind that you better be creating a game engine for like a whole new paradigm, because it would be foolish to start building a PC-based game engine 5-10 years after Tim did.",
+      "importance": "high"
+    },
+    {
+      "insight": "Epic realized that while games are hits-driven, the Unreal Engine provided a steady, growing platform business",
+      "quote": "And since more and more, I mean, that business has just grown steadily since its inception. And you now have this massive, steady business underneath your more spiky hits driven games business.",
+      "importance": "high"
+    },
+    {
+      "insight": "After Tencent's investment, Epic pursued three specific strategies: making Unreal Engine their most important product, selling Gears of War to Microsoft, and getting thousands of developers to use their platform",
+      "quote": "We're going to do three things. One, the Unreal Engine is now our most important product and piece of technology, and we need to add much more to it. Two, as Tim says, we're going to rationalize the console business. I don't want to be in that anymore. We're going to sell the Gears of War franchise to Microsoft. And three, to make all this work, we need to have a thousand flowers blooming out there of people developing on the creators and developers and game makers developing on the Unreal platform.",
+      "importance": "high"
+    },
+    {
+      "insight": "Epic shifted from charging licensing fees for Unreal Engine to a 5% royalty model, making it free to use",
+      "quote": "In March, 2015, Epic stops charging a licensing fee for the unreal engine makes it completely free to use and develop on... And instead, the business model is switched to a 5% royalty on revenue that you would earn on your games after publishing.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Unreal Engine licensing business model",
+    "Games as a service/free-to-play innovation",
+    "Platform business models in gaming",
+    "Console wars and cross-platform development",
+    "Shareware distribution model",
+    "Game engine timing and market dynamics",
+    "Tencent's strategic investment in Western gaming companies"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Time your platform creation to hit the sweet spot in market maturity",
+      "how_to": "Build enabling technology just before the market needs it, not too early or too late"
+    },
+    {
+      "advice": "Create steady revenue streams to buffer hits-driven businesses",
+      "how_to": "Develop platform or infrastructure products that provide consistent revenue alongside hit products"
+    },
+    {
+      "advice": "Consider royalty-based licensing over upfront fees for developer tools",
+      "how_to": "Make your technology free to adopt and charge a small percentage of downstream revenue"
+    },
+    {
+      "advice": "Use your own products as your best customer and showcase",
+      "how_to": "Develop internal products that demonstrate the full capabilities of your platform"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Tim Sweeney doesn't care about money despite running a billion-dollar company",
+      "context": "Most tech CEOs focus on wealth accumulation, but Sweeney lives modestly (eating Bojangles fried chicken, wearing $20 cargo pants) and reinvests wealth in land conservation rather than personal luxuries"
+    },
+    {
+      "claim": "Gears of War was a 'red herring' for Epic's economics",
+      "context": "Despite generating $100M revenue with 88% margins initially, the traditional publisher model with Microsoft resulted in significantly lower margins (30-40%) for sequels when Epic had to fund development and marketing themselves, revealing the unsustainable economics of the developer-publisher model for Epic"
+    }
+  ],
+  "episode_id": "epic-games",
+  "episode_url": "https://podscripts.co/podcasts/acquired/epic-games",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T04:41:56.474621"
+}

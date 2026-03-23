@@ -1,0 +1,64 @@
+{
+  "guest_name": "Acquired",
+  "expertise_area": "",
+  "episode_title": "Enron",
+  "key_insights": [
+    {
+      "insight": "Enron's early success stemmed from Ken Lay's innovation of creating a deregulated spot market for natural gas, transforming pipelines into a trading hub.",
+      "quote": "He's like, what if we set up a trading market for this oil and gas that we're contracted to buy, and especially in natural gas, which is now deregulated enough that I think we can do this.",
+      "importance": "high"
+    },
+    {
+      "insight": "Jeff Skilling's insistence on mark-to-market accounting allowed Enron to recognize revenue from long-term contracts immediately, opening the door to aggressive financial engineering.",
+      "quote": "He insists that in order to join Enron and start this new division, Ken Lay and the board had to agree to use mark-to-market accounting.",
+      "importance": "high"
+    },
+    {
+      "insight": "Enron used special purpose entities (SPEs) to keep debt and losses off its balance sheet, exploiting a loophole that required only 3% outside equity to deconsolidate assets.",
+      "quote": "if you set up a separate legal entity from the company, a special purpose entity... as long as at least three percent of the capital in that entity comes from outside investors you can still have the company itself own 97 percent of the economics of that entity, and you can remove it from your consolidated accounting books.",
+      "importance": "high"
+    },
+    {
+      "insight": "A culture of aggressive, risk\u2011seeking trading flourished at Enron, exemplified by traders who would 'step on someone's throat' to double their pay.",
+      "quote": "if I was on my way to the bathroom and someone said that I could double my pay by stepping on someone's throat, I would absolutely step on his throat.",
+      "importance": "medium"
+    },
+    {
+      "insight": "The Enron scandal parallels the FTX collapse, showing how over\u2011leveraged trading firms can hide self\u2011dealing while appearing innovative and successful.",
+      "quote": "This story is every bit as crazy as the FTX story that we are all watching play out in real time. The parallels are totally uncanny.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "natural gas deregulation",
+    "mark-to-market accounting",
+    "special purpose entities",
+    "energy derivatives",
+    "corporate governance failure"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Scrutinize off\u2011balance\u2011sheet vehicles and special purpose entities for hidden debt.",
+      "how_to": "Review financial statement footnotes and ask for consolidation details of all related entities."
+    },
+    {
+      "advice": "Question revenue recognition policies that rely on mark\u2011to\u2011market for non\u2011financial assets.",
+      "how_to": "Compare reported earnings to cash flow from operations; large divergences may signal aggressive accounting."
+    },
+    {
+      "advice": "Monitor executive compensation tied to short\u2011term trading performance for excessive risk\u2011taking incentives.",
+      "how_to": "Examine bonus structures and look for payouts based on volatile trading profits rather than long\u2011term value."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Enron\u2019s early use of energy derivatives and trading was a legitimate innovation that provided real hedging value to utilities and producers.",
+      "context": "The hosts note that before the abuse, Enron\u2019s spot market and futures contracts served a useful function in matching supply and demand and managing price risk."
+    }
+  ],
+  "episode_id": "enron",
+  "episode_url": "https://podscripts.co/podcasts/acquired/enron",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T04:40:27.975260",
+  "_name_source": "metadata"
+}

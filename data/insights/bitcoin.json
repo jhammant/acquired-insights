@@ -1,0 +1,64 @@
+{
+  "guest_name": "Acquired",
+  "expertise_area": "",
+  "episode_title": "Bitcoin",
+  "key_insights": [
+    {
+      "insight": "Bitcoin was designed to create a trustless, peer-to-peer electronic cash system for the internet.",
+      "quote": "Commerce on the internet has come to rely almost exclusively on financial institutions serving as trusted third parties to process electronic payments.",
+      "importance": "high"
+    },
+    {
+      "insight": "The blockchain solves the double-spending problem by ordering transactions via proof-of-work.",
+      "quote": "The solution that Satoshi proposes is a peer-to-peer distributed timestamp server to generate computational proof of the chronological order of transactions.",
+      "importance": "high"
+    },
+    {
+      "insight": "Bitcoin's value derives from the computational work securing the network, not from government backing.",
+      "quote": "The coins get created by doing the work to make the system what it is, which is really, really good. So the value is in the work itself.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Scarcity is enforced by a hard cap of under 21 million bitcoins, with halvings reducing supply over time.",
+      "quote": "Slightly under 21 million will ever get mined.",
+      "importance": "medium"
+    },
+    {
+      "insight": "As network participation grows, attacking Bitcoin becomes exponentially harder due to cumulative proof-of-work.",
+      "quote": "It becomes exponentially difficult to take the hard thing to do in the first place, which is go through a block and, you know, basically find the new block.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Bitcoin blockchain",
+    "Proof-of-work consensus",
+    "Double-spending problem",
+    "Finite supply and halving",
+    "Network effect security"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Learn the basics of public-key cryptography to understand how Bitcoin secures transactions.",
+      "how_to": "Study resources on asymmetric encryption and digital signatures, such as the original Bitcoin whitepaper section on cryptography."
+    },
+    {
+      "advice": "Use a hardware wallet to store private keys and protect against theft.",
+      "how_to": "Purchase a reputable hardware wallet (e.g., Ledger, Trezor), generate a seed phrase offline, and transfer your bitcoin to the wallet's address."
+    },
+    {
+      "advice": "Allocate only a small, speculative portion of your portfolio to Bitcoin given its volatility.",
+      "how_to": "Determine your risk tolerance, limit crypto exposure to e.g., 5% of investable assets, and rebalance periodically."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Bitcoin may be nothing more than a speculative bubble or scam.",
+      "context": "The hosts explicitly question whether Bitcoin is a new form of money, an investment opportunity, the start of a new global economy, or just completely a scam, highlighting skepticism despite its returns."
+    }
+  ],
+  "episode_id": "bitcoin",
+  "episode_url": "https://podscripts.co/podcasts/acquired/bitcoin",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T17:52:43.430309",
+  "_name_source": "metadata"
+}

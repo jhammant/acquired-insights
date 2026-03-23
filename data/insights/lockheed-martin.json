@@ -1,0 +1,68 @@
+{
+  "guest_name": "Acquired",
+  "expertise_area": "Technology business history and analysis",
+  "episode_title": "Lockheed Martin",
+  "key_insights": [
+    {
+      "insight": "Skunk Works success relied on keeping engineers extremely close to production for rapid iteration",
+      "quote": "All that mattered to Kelly was our proximity to the production floor. A stone's throw was too far away. He wanted us, the engineers and designers, only steps away from the shop workers to make quick structural or parts changes.",
+      "importance": "high"
+    },
+    {
+      "insight": "Skunk Works operated with radically small teams (10-25% of normal size) to maintain agility",
+      "quote": "the number of people having any connection with the project must be restricted in an almost vicious manner. Use a small number of good people, 10% to 25% compared to the so-called normal systems.",
+      "importance": "high"
+    },
+    {
+      "insight": "The U-2 spy plane was developed in under 18 months for just $3.5 million, demonstrating extraordinary efficiency",
+      "quote": "for a total project cost of three and a half million dollars that's an m that is not a b a year and a half and three and a half million dollars for one of the most important products and pieces of technology in American history.",
+      "importance": "high"
+    },
+    {
+      "insight": "Despite being tracked by Soviet radar, the U-2 couldn't be intercepted initially due to altitude limitations, creating a valuable intelligence window",
+      "quote": "The Soviets tracked it on radar, even at 70,000 feet. The whole way. [...] They launch surface-to-air missiles. The missiles can't hit anything that high up. So the U-2 just flies along.",
+      "importance": "high"
+    },
+    {
+      "insight": "The Gary Powers U-2 incident revealed the program but didn't escalate to war because both sides preferred mutual suspicion over direct conflict",
+      "quote": "Well... That's 14 miles in the air. Yeah. No. The pilot was not killed. The pilot's name was Francis Gary Powers. Pilot Powers. If you know anything about U.S. history, you probably know his name, and you probably know that he miraculously did survive and was captured and interrogated and probably tortured by the Russians, and that this was the revealing of the U-2 program.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Skunk Works",
+    "U-2 spy plane",
+    "Kelly Johnson",
+    "Area 51",
+    "Francis Gary Powers incident"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Position engineering teams within immediate proximity of manufacturing teams",
+      "how_to": "Locate design and engineering workspaces within steps of the production floor to enable real-time collaboration and rapid iteration"
+    },
+    {
+      "advice": "Staff critical projects with small, elite teams (10-25% of conventional size)",
+      "how_to": "Strictly limit project headcount to top performers only, avoiding bureaucracy by excluding non-essential personnel"
+    },
+    {
+      "advice": "Base promotions and compensation on individual impact and responsibility rather than team size managed",
+      "how_to": "Reward employees who take on high-impact individual contributions over those who simply manage large teams"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "American technological and military superiority was not guaranteed after WWII, creating genuine existential fear",
+      "context": "You got to think back, this was a time where American superiority was not guaranteed. I think we have a reasonable amount of complacency today. Americans feel very secure."
+    },
+    {
+      "claim": "The U-2 being detectable by Soviet radar but uninterceptable was actually optimal for U.S. intelligence goals",
+      "context": "I actually think there may be military historians that understand this better than us, but I think this was actually an optimal outcome for the U.S. Because remember, just like you were saying, Ben, nobody actually wants to go to war here. The goal is for both sides to keep each other in check."
+    }
+  ],
+  "episode_id": "lockheed-martin",
+  "episode_url": "https://podscripts.co/podcasts/acquired/lockheed-martin",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T22:44:53.833836",
+  "_name_source": "metadata"
+}

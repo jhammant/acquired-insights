@@ -1,0 +1,68 @@
+{
+  "guest_name": "Acquired - Announcement",
+  "expertise_area": "",
+  "episode_title": "",
+  "key_insights": [
+    {
+      "insight": "Acquired Live is moving from San Francisco's Chase Center to New York City's Radio City Music Hall.",
+      "quote": "Acquired Live is coming to Radio City Music Hall.",
+      "importance": "high"
+    },
+    {
+      "insight": "The new stage will be three times wider than the previous one at Chase Center.",
+      "quote": "The stage itself is three times the width of the one that we had at Chase Center.",
+      "importance": "medium"
+    },
+    {
+      "insight": "The event coincides with the podcast's 10\u2011year anniversary.",
+      "quote": "It's also acquired 10 year anniversary.",
+      "importance": "medium"
+    },
+    {
+      "insight": "New York now represents a larger listener base for Acquired than the Bay Area.",
+      "quote": "New York is a larger listener base for us than the Bay Area.",
+      "importance": "high"
+    },
+    {
+      "insight": "Ticket prices will be kept low ($100\u2011$200) to maximize accessibility despite the large venue.",
+      "quote": "We are keeping all the tickets in a pretty narrow price range. Think 100, 200 bucks, so as many folks as possible can make it.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Radio City Music Hall",
+    "event stage design",
+    "10-year anniversary",
+    "audience demographics",
+    "ticket pricing strategy"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Sign up for the presale at acquire.fm/NYC.",
+      "how_to": "Visit the website and provide your email to receive early access to tickets before the general sale."
+    },
+    {
+      "advice": "Book travel and accommodation early.",
+      "how_to": "Use the 10\u2011week window to secure flights and hotels for the July 15th event in New York City."
+    },
+    {
+      "advice": "Coordinate group seating with friends or coworkers.",
+      "how_to": "Determine the number of tickets needed and purchase together to ensure adjacent assigned seats."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "The event will not generate profit for Acquired or JP Morgan.",
+      "context": "Most large\u2011scale live productions aim to be profitable, but the hosts state that all ticket revenue will cover production costs only."
+    },
+    {
+      "claim": "New York\u2019s listener base exceeds that of the Bay Area for the podcast.",
+      "context": "Given the podcast\u2019s Silicon Valley origins, many would assume the Bay Area audience is larger, yet the data shows the opposite."
+    }
+  ],
+  "episode_id": "announcement-acquired-live-at-radio-city-music-hall",
+  "episode_url": "https://podscripts.co/podcasts/acquired/announcement-acquired-live-at-radio-city-music-hall",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T17:20:55.222182",
+  "_name_source": "metadata"
+}

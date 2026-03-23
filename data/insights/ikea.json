@@ -1,0 +1,68 @@
+{
+  "guest_name": "Acquired",
+  "expertise_area": "Business history and retail strategy analysis",
+  "episode_title": "IKEA",
+  "key_insights": [
+    {
+      "insight": "IKEA's entire growth was funded by a single 500 kronor loan at age 12, with all subsequent expansion coming from reinvested profits",
+      "quote": "That, listeners, is the only capital that ever goes into IKEA. Ingvar always owned 100% of IKEA. He built it into the world's largest furniture store and one of the world's largest retailers period without anybody else owning a single share of the company.",
+      "importance": "high"
+    },
+    {
+      "insight": "The IKEA showroom concept was created to solve mail-order trust issues by letting customers verify product quality before purchasing",
+      "quote": "At that moment, the basis of the modern IKEA concept was created. And in principle, it still applies. First and foremost, use a catalog to tempt people to come to an exhibition, which today is our store. Come and see us in Elmhut and convince yourself.",
+      "importance": "high"
+    },
+    {
+      "insight": "Flat-pack furniture innovation emerged from a supplier boycott, reducing logistics costs by letting customers transport and assemble products themselves",
+      "quote": "Ingvar is like, a bolt of lightning has hit him. He's like, oh my God, I have just received like, you know, the last commandment from God about how to run this business. Like, yes, we take the legs off and it takes up a lot less space.",
+      "importance": "high"
+    },
+    {
+      "insight": "IKEA's core mission focuses on radical affordability for 'the many' rather than premium markets",
+      "quote": "Offering a wide range of well-designed, functional home furnishing products at prices so low that as many people as possible will be able to afford them.",
+      "importance": "high"
+    },
+    {
+      "insight": "In-house furniture design began as a strategic response to supplier boycotts, creating exclusive products to bypass industry resistance",
+      "quote": "What if we give you a new set of designs for different furniture and you make those designs just for us?",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Flat-pack furniture innovation",
+    "Mail-order catalog business model",
+    "Physical showroom trust-building",
+    "Supplier boycott response strategies",
+    "Affordability-driven mass market targeting"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Use physical showrooms or experience centers to build trust in remote sales models",
+      "how_to": "Create destinations where customers can physically verify product quality before purchasing online or via catalog"
+    },
+    {
+      "advice": "Design products for minimal shipping volume from the outset",
+      "how_to": "Engineer items to be flat-packed or modular to reduce logistics costs and enable customer self-assembly"
+    },
+    {
+      "advice": "Target underserved markets with radical affordability as a primary value proposition",
+      "how_to": "Relentlessly drive prices down through scale and operational efficiency to serve price-sensitive customers overlooked by competitors"
+    },
+    {
+      "advice": "Transform supply chain constraints into innovation opportunities",
+      "how_to": "When facing supplier boycotts, develop in-house design capabilities to create exclusive products that bypass industry resistance"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "IKEA achieved global scale without external funding after its initial small loan",
+      "context": "Most capital-intensive retail businesses require ongoing external investment to scale, but IKEA grew solely through reinvented profits from early matchbox and pen sales, maintaining 100% founder ownership"
+    }
+  ],
+  "episode_id": "ikea",
+  "episode_url": "https://podscripts.co/podcasts/acquired/ikea",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T06:42:33.098253",
+  "_name_source": "metadata"
+}

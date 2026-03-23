@@ -1,0 +1,59 @@
+{
+  "guest_name": "Acquired",
+  "expertise_area": "Consumer electronics innovation and corporate strategy",
+  "episode_title": "Sony Corporation",
+  "key_insights": [
+    {
+      "insight": "Sony originated from a postwar pivot to consumer markets after Japan lost its military industrial base.",
+      "quote": "Japan doesn't have a military anymore. You can't focus technology development on the military. The only thing you can do with technology, the only market you can serve is the consumer market.",
+      "importance": "high"
+    },
+    {
+      "insight": "The TR-63 pocket radio's success relied on innovative physical demonstrations like custom shirts with larger pockets.",
+      "quote": "They get special custom shirts made for all of them with a slightly larger than standard pocket so that they can demonstrate putting the radio in the pocket.",
+      "importance": "high"
+    },
+    {
+      "insight": "Refusing a lucrative OEM deal with Belova Watch Company was pivotal for maintaining Sony's direct-to-consumer brand strategy.",
+      "quote": "Morita would later say that this was the single biggest and best business decision [...] because company culture and company values don't mean anything until they're tested. [...] when they sort of decided they wanted to be a direct to consumer company, that's cute and all until someone offers you a big pile of money to, you know, be a white label OEM product. But I think when you're really tested and when it comes out is when he says, nope, we refuse this order.",
+      "importance": "high"
+    },
+    {
+      "insight": "Akio Morita's legacy was recognized by Japan's Prime Minister as the engine that pulled the postwar Japanese economy.",
+      "quote": "The prime minister of Japan referred to him as the engine that pulled the Japanese economy.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Post-WWII Japanese industrial policy and consumer market creation",
+    "Transistor technology licensing and miniaturization race",
+    "Direct-to-consumer business model defense in 1960s electronics",
+    "Video cassette format wars and copyright implications",
+    "Musician-led business leadership in tech conglomerates"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "When facing lucrative OEM offers that conflict with direct-to-consumer strategy, refuse to preserve brand control and customer relationships.",
+      "how_to": "Evaluate long-term brand value vs short-term revenue; establish clear product strategy principles beforehand."
+    },
+    {
+      "advice": "After major societal disruption, repurpose military/industrial technology for consumer needs by identifying pent-up demand for familiar experiences.",
+      "how_to": "Research which wartime technologies have civilian applications; survey consumer needs for normalcy and entertainment."
+    },
+    {
+      "advice": "Use tangible, experiential demonstrations to make product benefits concrete for sales teams and customers.",
+      "how_to": "Create physical prototypes or modifications (like custom clothing) that allow direct interaction with product features."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Appointing a classically trained musician (opera singer/conductor) to lead a major recorded music joint venture was a strategic masterstroke.",
+      "context": "Contrarian because conventional wisdom would favor business or finance executives for such roles, yet Norio Oga's musical expertise drove CBS Sony Records to become a massive cash cow for both Sony and CBS."
+    }
+  ],
+  "episode_id": "sony",
+  "episode_url": "https://podscripts.co/podcasts/acquired/sony",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T01:23:45.666584",
+  "_name_source": "metadata"
+}

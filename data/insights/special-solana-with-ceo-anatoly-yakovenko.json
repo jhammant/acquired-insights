@@ -1,0 +1,70 @@
+{
+  "guest_name": "Anatoly Yakovenko",
+  "expertise_area": "Blockchain technology and Solana protocol design",
+  "episode_title": "Solana: Building the World's Highest Performance Blockchain",
+  "key_insights": [
+    {
+      "insight": "Solana's Proof of History creates a verifiable delay function that enables scheduled transaction processing like TDMA in telecommunications",
+      "quote": "It went from even a turn-based game to a scheduled game that you have a certain amount of time to take your turn. And if you don't take it, it's passed to somebody else. You're on the clock. It's like chess.",
+      "importance": "high"
+    },
+    {
+      "insight": "Solana's primary goal is maximizing censorship resistance rather than serving as store of value",
+      "quote": "If we're talking about store of value or something like as being the Bitcoin religion, the religion in our little community is maximize censorship resistance. That's the number one focus everybody's working on.",
+      "importance": "high"
+    },
+    {
+      "insight": "Solana achieves high throughput (50k TPS) by optimizing for hardware-level parallelism and minimizing synchronization overhead",
+      "quote": "So we've benchmarked this at about 50,000 TPS with peaks over 65... So that's what Visa is, basically.",
+      "importance": "high"
+    },
+    {
+      "insight": "The validator community served as both early adopters and first customers, providing crucial feedback and network bootstrap",
+      "quote": "And we also in that process discovered this amazing community of validators, like the people actually that are running the nodes, that are crypto OGs that have been doing mining involved in Cosmos and every other network. And it became clear in a span of a year that every round, these guys always came in first without asking any questions.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Solana views itself as a high-frequency messaging network for machines rather than just a blockchain for human transactions",
+      "quote": "So we kind of bought into this idea. And this is probably because Qualcomm is a communication company. I always kind of think of these old school terms of radio, Shannon Hartley theorem. Like, how do we, like, this is just information passing between people, right?",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Proof of History consensus mechanism",
+    "TDMA-inspired transaction scheduling",
+    "Censorship resistance optimization",
+    "Validator network incentivization",
+    "High-frequency trading infrastructure",
+    "Settlement vs execution layers",
+    "Decentralized exchange (DEX) design",
+    "Audius as decentralized music platform"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Build financial applications requiring real-time settlement on Solana",
+      "how_to": "Leverage Solana's 50k TPS capacity for applications like central limit order books that require microsecond-level transaction speeds"
+    },
+    {
+      "advice": "Design applications that eliminate intermediaries through direct peer-to-peer cryptographic verification",
+      "how_to": "Follow Audius' model where artists and fans connect directly using private keys, with blockchain ensuring payment and attribution"
+    },
+    {
+      "advice": "Focus on censorship resistance as a core value proposition rather than store of value narratives",
+      "how_to": "Measure success by the diversity and independence of network validators rather than token price appreciation"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Solana does not aim to compete with Bitcoin as digital gold or store of value",
+      "context": "While many blockchain projects position themselves as potential replacements for Bitcoin, Solana explicitly states its goal is to build the fastest censorship-resistant messaging network, not a sovereign money alternative"
+    },
+    {
+      "claim": "The SOL token's primary function is spam prevention in a super-connected world, not value transfer",
+      "context": "Most cryptocurrencies emphasize their use as money or store of value, but Anatoly states: 'The token itself is just there to prevent spam in this super connected world.'"
+    }
+  ],
+  "episode_id": "special-solana-with-ceo-anatoly-yakovenko",
+  "episode_url": "https://podscripts.co/podcasts/acquired/special-solana-with-ceo-anatoly-yakovenko",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T01:48:25.797857"
+}

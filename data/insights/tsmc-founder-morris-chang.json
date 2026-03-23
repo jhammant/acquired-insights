@@ -1,0 +1,67 @@
+{
+  "guest_name": "Morris Chang",
+  "expertise_area": "Semiconductor manufacturing and TSMC history",
+  "episode_title": "Morris Chang on TSMC's History: NVIDIA, Apple, and Semiconductor Strategy",
+  "key_insights": [
+    {
+      "insight": "TSMC's partnership with NVIDIA began with a cold-call letter from Jensen Huang in 1997 when NVIDIA was a struggling startup",
+      "quote": "It started my relationship with Jensen. Started with a letter that he sent to me, I think it was 1997. And the letter was sent through the post office and I received it in Shenzhou.",
+      "importance": "high"
+    },
+    {
+      "insight": "Chang resolved TSMC's 40nm yield dispute with NVIDIA by offering over $100 million in compensation after calculating fair value based on customer pressures",
+      "quote": "I worked out a number... And I also knew that NVIDIA's customers were after them, you know. They had demands on NVIDIA too. So I used all the intelligence I could get. And I think it turned out that it was good. So about a month after I retook the CEO job, I sent an email to Jensen... It was on the order of a hundred million dollars, right? Yes, more than a hundred million, yeah.",
+      "importance": "high"
+    },
+    {
+      "insight": "Setting TSMC's R&D budget at a fixed 8% of revenue regardless of market conditions enabled consistent technological leadership",
+      "quote": "I wanted to set a number, a percentage of revenue number, when I came back... I almost just literally picked a number I already had. We've been running six or 7% already. So I said, oh, let's pick 8%, okay. 8%, regardless of whether there's a recession or not.",
+      "importance": "high"
+    },
+    {
+      "insight": "The 28nm technology node was viewed as a 'sweet spot' for semiconductor manufacturing, analogous to hitting a tennis ball in the racket's sweet spot",
+      "quote": "28 is going to be the sweet spot. It's just like tennis racket, you know? You hit the ball with a sweet spot of your racket.",
+      "importance": "high"
+    },
+    {
+      "insight": "When Apple requested TSMC shift focus to 20nm instead of 28nm, Chang compromised by agreeing to serve only half of Apple's requested volume",
+      "quote": "I looked at the numbers and just as you said, I decided to take half of what Apple said. What Apple said they needed.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "TSMC-NVIDIA partnership origins",
+    "40nm yield problem resolution",
+    "R&D budget strategy at 8% of revenue",
+    "28nm as technology sweet spot",
+    "TSMC-Apple 20nm node negotiations"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Establish a fixed R&D investment percentage of revenue rather than negotiating annually",
+      "how_to": "Determine a sustainable R&D level based on historical performance (6-7% for TSMC) and set it as a fixed percentage (8%) to avoid yearly negotiations and ensure consistent investment"
+    },
+    {
+      "advice": "Resolve major customer disputes with quantified financial settlements backed by intelligence analysis",
+      "how_to": "Calculate fair compensation based on actual damages and customer pressures, then present a time-limited offer to prevent prolonged bargaining (as Chang did with the $100M+ offer to NVIDIA)"
+    },
+    {
+      "advice": "Build relationships with top investment banks well before capital needs arise",
+      "how_to": "Establish advisory relationships early in company history, including board participation opportunities, so expertise is available when major financial decisions are needed (as TSMC did with Goldman Sachs)"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "TSMC did not need to pursue adjacent businesses like solar and LED because semiconductor manufacturing was already the optimal market",
+      "context": "Contrarian because most technology companies diversify during downturns, but Chang believed staying focused on core semiconductor manufacturing was superior to chasing seemingly promising adjacent markets"
+    },
+    {
+      "claim": "Maintaining a fixed R&D budget percentage during recessions is better than cutting R&D investments",
+      "context": "Contrarian because most companies reduce R&D during economic downturns, but Chang argued for consistent 8% investment regardless of market conditions to maintain technological leadership"
+    }
+  ],
+  "episode_id": "tsmc-founder-morris-chang",
+  "episode_url": "https://podscripts.co/podcasts/acquired/tsmc-founder-morris-chang",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T03:12:05.616197"
+}

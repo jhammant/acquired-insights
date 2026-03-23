@@ -1,0 +1,76 @@
+{
+  "guest_name": "Mark Canlis",
+  "expertise_area": "Restaurant leadership and hospitality industry adaptation during crisis",
+  "episode_title": "Adapting: Canlis Restaurant Adaptation",
+  "key_insights": [
+    {
+      "insight": "In crisis, doing nothing can be as risky as taking radical action",
+      "quote": "And then pretty quickly we realized that it would be just as risky to do nothing as it would to do something really radical.",
+      "importance": "high"
+    },
+    {
+      "insight": "Staff voluntary participation creates stronger commitment than mandates",
+      "quote": "And I just said, you guys, let me just tell you where my head's at. And I'm scared to tell you because I don't know what it means. But this is what we're thinking about as a team. And it would mean all of you need to re-volunteer to work here.",
+      "importance": "high"
+    },
+    {
+      "insight": "Military leadership teaches the principle of prizing people, which translates to business leadership",
+      "quote": "And it's not about adapting your company, but the leadership, I think, the way the military teaches you to prize your people is just, you know, I just learned so much in my time in the service.",
+      "importance": "high"
+    },
+    {
+      "insight": "Adapting means recognizing the game has changed but continuing to play your core game",
+      "quote": "And for us, we're like, if we're going to keep playing our game, we just need to admit to the game changed.",
+      "importance": "medium"
+    },
+    {
+      "insight": "During crisis, preserving employment can be more important than immediate profitability",
+      "quote": "So the point, again, is to keep people employed.",
+      "importance": "high"
+    },
+    {
+      "insight": "Regular experimentation is normal operations for innovative restaurants",
+      "quote": "We open a second restaurant about every 18 months. I would say that's how often the systems inside of Canlis are changing.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Fine dining restaurant drive-thru implementation",
+    "Staff retention through voluntary re-engagement",
+    "Military leadership applied to hospitality",
+    "Crisis-driven business model pivot",
+    "Community-focused restaurant adaptation"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Present crisis honestly to staff and invite voluntary participation to avoid layoffs",
+      "how_to": "Call a team meeting, transparently share the business reality, explain the need for voluntary continued work to prevent layoffs, and let staff choose to re-engage"
+    },
+    {
+      "advice": "Begin business pivot by assessing existing assets and gratitude",
+      "how_to": "Ask 'what do we have to be thankful for?' and 'what assets are at our disposal?' then build new offerings around current resources rather than starting from scratch"
+    },
+    {
+      "advice": "Design crisis response to break even or lose minimally to retain staff",
+      "how_to": "Create offerings focused on staff retention rather than profit, accepting short-term losses to maintain team integrity for stronger recovery"
+    },
+    {
+      "advice": "Apply military leadership principle of prizing people to business decisions",
+      "how_to": "Study how military leadership emphasizes team welfare in crisis and apply similar prioritization of employee well-being in business decisions"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Inaction during crisis carries equal risk to radical action",
+      "context": "Most leaders believe waiting and seeing is safer than making big changes during uncertainty, but Mark realized staying closed would permanently lose staff while taking action offered adaptation chances"
+    },
+    {
+      "claim": "Fine dining restaurants should regularly experiment with completely different concepts like drive-thrus and bagel shops",
+      "context": "Traditional wisdom says fine dining should protect its brand by staying within its niche, but Mark argues constant experimentation is necessary to stay relevant and actually improves core business"
+    }
+  ],
+  "episode_id": "adapting-episode-1-canlis",
+  "episode_url": "https://podscripts.co/podcasts/acquired/adapting-episode-1-canlis",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T03:54:47.572774"
+}

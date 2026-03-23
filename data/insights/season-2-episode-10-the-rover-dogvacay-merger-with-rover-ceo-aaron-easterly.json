@@ -1,0 +1,77 @@
+{
+  "guest_name": "Aaron Easterly",
+  "expertise_area": "Marketplace expertise (specifically in pet services/dog-sitting)",
+  "episode_title": "Rover.com and their merger with Dog Vacay to consolidate the grand rivals of the dog-sitting wars",
+  "key_insights": [
+    {
+      "insight": "Dogs are family now, representing a behavioral shift where dogs went from pets to almost child-level family members over the last 5-10 years.",
+      "quote": "And one was that dogs are family now. And this was a behavioral change that had happened over the last five to 10 years at that point where dogs went from being pets to being, you know, almost at the level of children.",
+      "importance": "high"
+    },
+    {
+      "insight": "The dog-sitting behavior already existed through friends/family networks; Rover just needed to bring it online into a better marketplace experience.",
+      "quote": "And so this was not a new concept of behavior change that we had to do with consumers. We just had to bring it online into a better experience and a closed-loop marketplace.",
+      "importance": "high"
+    },
+    {
+      "insight": "The shadow market of informal friend/family dog sitting was actually 10x larger than the commercial kennel market, not just 'gravy on top'.",
+      "quote": "So it wasn't so much gravy, it was the entire cake.",
+      "importance": "high"
+    },
+    {
+      "insight": "Economies of scale in this business come primarily from backend data optimization, not just pure scale like in Uber or Airbnb.",
+      "quote": "Our view, though, is that most of the economies of scale in this business weren't going to come from just pure scale. It was going to come from the use of data on the back end.",
+      "importance": "high"
+    },
+    {
+      "insight": "Rover prioritized funnel optimization over brand advertising, investing every available dollar into reducing drop-off points in the user journey.",
+      "quote": "If there was a dollar that Rover could spend on a brand advertisement versus a way to further decrease a drop-off in a funnel step, it was absolutely going into that funnel step every single time.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Hiring Brent Turner as COO in 2014 provided critical operational excellence that complemented Aaron's marketplace expertise.",
+      "quote": "And in a lot of ways, Brent's a co-CEO, but the best manager I've ever met, the best developer of talent I've ever met, the best operator I've ever met, kind of rounding out the diversity of skill sets in the Rover executive team.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Dog-sitting marketplace economics",
+    "Sharing economy for pet services",
+    "Marketplace network effects and data optimization",
+    "Startup Weekend origins and early validation",
+    "Merger integration strategy and hard cutover approach",
+    "Shadow market vs. commercial market sizing"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Prioritize backend data science and funnel optimization over brand advertising and marketing spend",
+      "how_to": "Invest every available dollar into reducing drop-off points in the user journey rather than brand advertisements, as Rover did by always choosing funnel improvements over marketing spend"
+    },
+    {
+      "advice": "Hire strong operational leaders to complement technical founder expertise",
+      "how_to": "Bring in executives like Brent Turner as COO who can build operational excellence and talent development to round out the founder's skill set"
+    },
+    {
+      "advice": "Look beyond reported market sizes to understand shadow market opportunities",
+      "how_to": "Recognize that informal transactions (like friends/family pet sitting) often represent significantly larger unmonetized demand than reported commercial market statistics suggest"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "The shadow market of informal friend/family dog sitting was actually the primary market, not just a small addition to the commercial kennel market",
+      "context": "Most assumed the friends/family segment was just 'gravy on top' of the commercial market, but it turned out to be 10x larger - 'the entire cake' rather than just garnish"
+    },
+    {
+      "claim": "Economies of scale in dog-sitting marketplaces come from data/backend optimization, not pure scale like in Uber or Airbnb",
+      "context": "Unlike businesses where scale naturally creates benefits (more drivers = shorter wait times), in this business 'most of the economies of scale... weren't going to come from just pure scale. It was going to come from the use of data on the back end'"
+    },
+    {
+      "claim": "Post-merger, it's better to maintain a single platform/backend rather than preserving separate brands",
+      "context": "Despite emotional attachment to brands, they chose 'hard cut over, go to the Rover platform' because maintaining two backends would have been 'a disaster to lose two years in that type of integration'"
+    }
+  ],
+  "episode_id": "season-2-episode-10-the-rover-dogvacay-merger-with-rover-ceo-aaron-easterly",
+  "episode_url": "https://podscripts.co/podcasts/acquired/season-2-episode-10-the-rover-dogvacay-merger-with-rover-ceo-aaron-easterly",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T23:46:42.030921"
+}

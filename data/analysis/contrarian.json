@@ -1,0 +1,2676 @@
+[
+  {
+    "claim": "Releasing only 8 podcast episodes per year is optimal for audience growth and retention",
+    "context": "Contradicts standard podcasting advice requiring constant content output (weekly/daily) to maintain algorithmic favor and audience engagement",
+    "episode_id": "10-years-of-acquired-with-michael-lewis",
+    "episode_title": "Acquired 10-Year Anniversary Holiday Special",
+    "guest": "Michael Lewis"
+  },
+  {
+    "claim": "Audiences follow the hosts' genuine interest in topics rather than the topics themselves",
+    "context": "Contrary to niche-content strategy where audiences come for specific subjects; here listeners trust the hosts' curiosity and will follow them to new topics",
+    "episode_id": "10-years-of-acquired-with-michael-lewis",
+    "episode_title": "Acquired 10-Year Anniversary Holiday Special",
+    "guest": "Michael Lewis"
+  },
+  {
+    "claim": "Celebrity interview episodes underperform their standard storytelling format despite bigger names",
+    "context": "Goes against expectation that big-name guests (CEOs, celebrities) would boost episode performance; their deep research storytelling format creates more lasting value",
+    "episode_id": "10-years-of-acquired-with-michael-lewis",
+    "episode_title": "Acquired 10-Year Anniversary Holiday Special",
+    "guest": "Michael Lewis"
+  },
+  {
+    "claim": "Founder talent is not a true cornered resource in Silicon Valley.",
+    "context": "This is contrarian because many VCs and founders believe that exceptional founder talent is a durable competitive advantage, but Helmer argues the market arbitrages this value through high valuations for superstar founders.",
+    "episode_id": "7-powers-with-hamilton-helmer",
+    "episode_title": "Seven Powers Framework Interview with Hamilton Helmer",
+    "guest": "Hamilton Helmer"
+  },
+  {
+    "claim": "Simply having network effects doesn't create meaningful power; intensity matters more than existence.",
+    "context": "Contrarian because network effects are widely touted as a key source of power in tech, but Helmer argues most network effects are too weak to translate to meaningful profitability without sufficient intensity.",
+    "episode_id": "7-powers-with-hamilton-helmer",
+    "episode_title": "Seven Powers Framework Interview with Hamilton Helmer",
+    "guest": "Hamilton Helmer"
+  },
+  {
+    "claim": "Researching podcast topics together with your co-host makes episodes less interesting and engaging.",
+    "context": "Most podcast teams collaborate on research, but they found it created identical narratives and reduced conversational dynamism; independent research followed by sharing unique insights creates better listener experience.",
+    "episode_id": "about-acquired-on-the-anchor-podcast-of-the-day",
+    "episode_title": "Inside Acquired: How Ben and David Built Their Technology Podcast",
+    "guest": "Ben Gilbert, David Rosenthal"
+  },
+  {
+    "claim": "Focusing on historical business events (10+ years old) provides better insights than covering breaking news.",
+    "context": "While many business podcasts prioritize recent events, they argue historical perspective allows for clearer analysis of outcomes, themes, and lessons without the noise of immediate reactions.",
+    "episode_id": "about-acquired-on-the-anchor-podcast-of-the-day",
+    "episode_title": "Inside Acquired: How Ben and David Built Their Technology Podcast",
+    "guest": "Ben Gilbert, David Rosenthal"
+  },
+  {
+    "claim": "The world is more equitable and fair than commonly believed, especially regarding access to knowledge and opportunity",
+    "context": "Despite widespread narratives about increasing inequality, Jason argues that free online education and resources have created unprecedented access to high-quality learning and opportunity",
+    "episode_id": "acq-sessions-jason-calacanis",
+    "episode_title": "Acquired Sessions: The All In Origin Story",
+    "guest": "Chamath Palihapitiya, David Sachs, David Friedberg"
+  },
+  {
+    "claim": "Elite university attendance is not a prerequisite for startup success",
+    "context": "Jason notes that only about 5% of the founders he's funded attended Stanford, challenging the belief that top-tier education is necessary for entrepreneurial success",
+    "episode_id": "acq-sessions-jason-calacanis",
+    "episode_title": "Acquired Sessions: The All In Origin Story",
+    "guest": "Chamath Palihapitiya, David Sachs, David Friedberg"
+  },
+  {
+    "claim": "The idea of Silicon Valley as a meritocracy makes people uncomfortable because they resist believing the system is fair",
+    "context": "When Jason points out that Silicon Valley operates as a meritocracy, people react negatively because they don't want to acknowledge that success is based on merit rather than privilege or luck",
+    "episode_id": "acq-sessions-jason-calacanis",
+    "episode_title": "Acquired Sessions: The All In Origin Story",
+    "guest": "Chamath Palihapitiya, David Sachs, David Friedberg"
+  },
+  {
+    "claim": "The airline industry has destroyed more economic value than it has created over its history.",
+    "context": "This is contrarian because most capital-intensive industries eventually create net positive value, but airlines have consistently lost money since inception, with $52 billion lost from 1977-2009 alone.",
+    "episode_id": "acquired-episode-10-virgin-america",
+    "episode_title": "Alaska Airlines Acquires Virgin America",
+    "guest": "Acquired - Acquired Episode 10"
+  },
+  {
+    "claim": "Trying to be both a low-cost and premium airline is an inherently unsustainable business model.",
+    "context": "This is contrarian because many airlines attempt to hybridize these models, but the discussion suggests it creates conflicting operational requirements and brand positioning that cannot be maintained long-term.",
+    "episode_id": "acquired-episode-10-virgin-america",
+    "episode_title": "Alaska Airlines Acquires Virgin America",
+    "guest": "Acquired - Acquired Episode 10"
+  },
+  {
+    "claim": "Network effects in travel actually reduce airline loyalty rather than increase it.",
+    "context": "This is contrarian because loyalty programs are designed to increase retention, but aggregator sites like Kayak and Hipmunk make it easy to compare prices across airlines, weakening loyalty and encouraging consumers to shop solely on price.",
+    "episode_id": "acquired-episode-10-virgin-america",
+    "episode_title": "Alaska Airlines Acquires Virgin America",
+    "guest": "Acquired - Acquired Episode 10"
+  },
+  {
+    "claim": "International expansion via acquiring local resellers is lower risk than direct market entry",
+    "context": "We found a partner in the UK and they spun up essentially an exact target reseller... it was kind of a low cost, low risk way for us to expand internationally before we would have been able to do otherwise",
+    "episode_id": "acquired-episode-15-exacttarget-acquired-by-salesforce-with-scott-dorsey",
+    "episode_title": "The 2013 Salesforce acquisition of ExactTarget",
+    "guest": "Scott Dorsey"
+  },
+  {
+    "claim": "Google's acquisition of Waze was not driven by superior technology but by strategic defensive considerations",
+    "context": "Google Maps already had comparable passive traffic data capabilities; the acquisition was primarily to prevent Facebook from obtaining Waze's active user-reported data and growing user base",
+    "episode_id": "acquired-episode-17-waze",
+    "episode_title": "Google's acquisition of Waze",
+    "guest": "Acquired - Acquired Episode 17"
+  },
+  {
+    "claim": "Waze's $1 billion valuation had little relation to its current monetization efforts at the time of acquisition",
+    "context": "Despite having immature monetization (limited sponsored locations, etc.), Waze was valued for its future data potential and strategic importance rather than present revenue",
+    "episode_id": "acquired-episode-17-waze",
+    "episode_title": "Google's acquisition of Waze",
+    "guest": "Acquired - Acquired Episode 17"
+  },
+  {
+    "claim": "Steve Jobs' brutal honesty with competitors was actually helpful and respectful in its own way",
+    "context": "While telling a competitor 'you don't have a chance' seems harsh, it was based on his accurate assessment of market dynamics and saved everyone from false hopes, allowing them to make informed decisions about their future",
+    "episode_id": "acquired-episode-38-soundjam-itunes",
+    "episode_title": "Apple's 2000 acquisition of SoundJam, which would go on to become iTunes",
+    "guest": "Jeff Robin, Bill Kincaid, Dave Heller, Cable Sasser, Stephen Frank"
+  },
+  {
+    "claim": "Webvan's failure does not disprove the viability of grocery delivery as a business model.",
+    "context": "Many interpreted Webvan's collapse as proof grocery delivery couldn't work, but the hosts argue it only demonstrated how not to run a startup (scaling too fast in low-margin business), not that the market itself was unviable.",
+    "episode_id": "acquired-episode-39-whole-foods-market",
+    "episode_title": "Episode 39",
+    "guest": "Acquired - Acquired Episode 39"
+  },
+  {
+    "claim": "Amazon's Whole Foods acquisition accelerates an existing business line rather than representing entry into a new market.",
+    "context": "While framed as a bold new move, Amazon had already been operating Amazon Fresh for years; this acquisition is about scaling and accelerating what they'd already started in groceries, not initiating a completely new venture.",
+    "episode_id": "acquired-episode-39-whole-foods-market",
+    "episode_title": "Episode 39",
+    "guest": "Acquired - Acquired Episode 39"
+  },
+  {
+    "claim": "Venmo should grow as fast as possible even while losing money on every transaction",
+    "context": "Conventional wisdom suggests slowing growth to reduce losses, but Venmo believed rapid user acquisition was essential to achieve network effects that would eventually enable profitability",
+    "episode_id": "acquired-season-3-episode-7-venmo-live-with-andrew-kortina",
+    "episode_title": "Season 3, Episode 7 of Acquired - The Venmo acquisition",
+    "guest": "Andrew Cortina"
+  },
+  {
+    "claim": "A simple, authentic ad campaign featuring an employee drinking coffee would be more effective than complex professional marketing",
+    "context": "Traditional marketing wisdom favors polished, professional campaigns, but Venmo's 'Lucas uses Venmo' campaign succeeded precisely because of its simplicity and authenticity",
+    "episode_id": "acquired-season-3-episode-7-venmo-live-with-andrew-kortina",
+    "episode_title": "Season 3, Episode 7 of Acquired - The Venmo acquisition",
+    "guest": "Andrew Cortina"
+  },
+  {
+    "claim": "Hiring employees through casual street encounters while wearing company t-shirts is an effective recruiting strategy",
+    "context": "Conventional hiring relies on formal processes like job boards and recruiters, but Venmo found early talent through organic, unplanned interactions in public settings",
+    "episode_id": "acquired-season-3-episode-7-venmo-live-with-andrew-kortina",
+    "episode_title": "Season 3, Episode 7 of Acquired - The Venmo acquisition",
+    "guest": "Andrew Cortina"
+  },
+  {
+    "claim": "Inaction during crisis carries equal risk to radical action",
+    "context": "Most leaders believe waiting and seeing is safer than making big changes during uncertainty, but Mark realized staying closed would permanently lose staff while taking action offered adaptation chances",
+    "episode_id": "adapting-episode-1-canlis",
+    "episode_title": "Adapting: Canlis Restaurant Adaptation",
+    "guest": "Mark Canlis"
+  },
+  {
+    "claim": "Fine dining restaurants should regularly experiment with completely different concepts like drive-thrus and bagel shops",
+    "context": "Traditional wisdom says fine dining should protect its brand by staying within its niche, but Mark argues constant experimentation is necessary to stay relevant and actually improves core business",
+    "episode_id": "adapting-episode-1-canlis",
+    "episode_title": "Adapting: Canlis Restaurant Adaptation",
+    "guest": "Mark Canlis"
+  },
+  {
+    "claim": "Publishing a warning memo like the Black Swan Memo could be seen as causing panic, but it's a duty to warn",
+    "context": "Despite concerns about being seen as alarmist or causing market panic, Sequoia felt obligated to share their view of impending challenges based on their observations in China and historical patterns",
+    "episode_id": "adapting-episode-2-sequoias-black-swan-memo-with-roelof-botha",
+    "episode_title": "The Story Behind Sequoia Capital's Black Swan Memo",
+    "guest": "Rulof Bota"
+  },
+  {
+    "claim": "Constraints during crises foster innovation rather than hinder it",
+    "context": "Limitations and pressures during downturns can drive creative solutions, as seen when PayPal developed innovative approaches to fraud prevention and business modeling under duress",
+    "episode_id": "adapting-episode-2-sequoias-black-swan-memo-with-roelof-botha",
+    "episode_title": "The Story Behind Sequoia Capital's Black Swan Memo",
+    "guest": "Rulof Bota"
+  },
+  {
+    "claim": "Virtual meetings can be better than in-person ones for certain purposes",
+    "context": "Despite initial expectations that virtual LP meetings would be inferior, the experience showed they could actually be more effective than traditional in-person meetings for certain types of discussions",
+    "episode_id": "adapting-episode-2-sequoias-black-swan-memo-with-roelof-botha",
+    "episode_title": "The Story Behind Sequoia Capital's Black Swan Memo",
+    "guest": "Rulof Bota"
+  },
+  {
+    "claim": "Exiting the memory business (where Intel held 80%+ market share) was necessary despite it being the company's core identity and founding purpose.",
+    "context": "Conventional wisdom would dictate doubling down on core competencies, but Grove recognized memory had become a pure commodity with no sustainable competitive advantage against Japanese producers.",
+    "episode_id": "adapting-episode-3-intel",
+    "episode_title": "Intel and their incredible bet-the-company move on their newly emerging microprocessor business in 1985",
+    "guest": "Andy Grove"
+  },
+  {
+    "claim": "Refusing to second source the 386 processor went against standard industry practice where second sourcing was used for risk mitigation.",
+    "context": "Industry norm was to have multiple suppliers for critical components, but Grove bet that sole sourcing would create stronger long-term advantage through control, marketing, and ecosystem lock-in.",
+    "episode_id": "adapting-episode-3-intel",
+    "episode_title": "Intel and their incredible bet-the-company move on their newly emerging microprocessor business in 1985",
+    "guest": "Andy Grove"
+  },
+  {
+    "claim": "Paying competitors' marketing costs to promote 'Intel Inside' was counterintuitive but created unbeatable market dominance.",
+    "context": "Normally companies minimize spending to help rivals, but this created end-user demand that forced PC makers to prefer Intel chips, making AMD's later entry economically unviable for years.",
+    "episode_id": "adapting-episode-3-intel",
+    "episode_title": "Intel and their incredible bet-the-company move on their newly emerging microprocessor business in 1985",
+    "guest": "Andy Grove"
+  },
+  {
+    "claim": "The entrepreneur's primary skill is suspending disbelief about what can go wrong, not just envisioning what can go right",
+    "context": "This contradicts the popular narrative of entrepreneurs as pure visionaries; Rich Barton told Brad that entrepreneurs must suspend disbelief about risks while investors focus on probability distributions",
+    "episode_id": "altimeter-with-brad-gerstner",
+    "episode_title": "Altimeter Capital and the Evolution of Crossover Investing",
+    "guest": "Brad Gerstner"
+  },
+  {
+    "claim": "The crossover model (combining hedge fund and venture capital) wasn't recognized as a distinct business model until recently",
+    "context": "Despite historical precedents like Warren Buffett's early activities, the industry treated public and private investing as completely separate activities until firms like Altimeter demonstrated the integrated approach",
+    "episode_id": "altimeter-with-brad-gerstner",
+    "episode_title": "Altimeter Capital and the Evolution of Crossover Investing",
+    "guest": "Brad Gerstner"
+  },
+  {
+    "claim": "Even brilliant ideas and extraordinary effort can fail due to unfavorable market conditions ('the deck is so stacked against you')",
+    "context": "This challenges the meritocratic startup narrative; Brad's father's business failed not due to lack of effort but due to macroeconomic conditions (stagflation, Japanese auto competition) that made success impossible regardless of execution",
+    "episode_id": "altimeter-with-brad-gerstner",
+    "episode_title": "Altimeter Capital and the Evolution of Crossover Investing",
+    "guest": "Brad Gerstner"
+  },
+  {
+    "claim": "AWS profits have consistently exceeded Amazon's retail profits since 2015.",
+    "context": "Contrary to the perception of Amazon as primarily an e-commerce company, its cloud division generates more operating income than its retail business.",
+    "episode_id": "amazon-web-services",
+    "episode_title": "Amazon Web Services",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "The popular 'excess capacity' origin story for AWS is completely false.",
+    "context": "Many believe AWS started by monetizing idle servers during off-peak retail periods, but AWS CTO Werner Vogels called this a myth, and AWS was built from scratch as a deliberate business.",
+    "episode_id": "amazon-web-services",
+    "episode_title": "Amazon Web Services",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Amazon was never just a retailer using technology\u2014it was always a technology company at its core.",
+    "context": "This counters the narrative that Amazon 'stumbled into' tech; Bezos viewed technology as a strategic investment from day one, not a cost center to be minimized.",
+    "episode_id": "amazon-web-services",
+    "episode_title": "Amazon Web Services",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Amazon's early business plan was fundamentally flawed and unrealistic, with success coming from execution rather than the initial concept",
+    "context": "This is contrarian because we typically attribute Amazon's success to a brilliant, innovative business plan, but the hosts argue the plan itself was common and flawed, with Bezos' maniacal execution being the true differentiator.",
+    "episode_id": "amazoncom",
+    "episode_title": "Amazon.com: The Everything Store",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Silicon Valley has always worked with government despite modern perceptions that it avoids government work",
+    "context": "This contradicts the common belief that Silicon Valley avoids government contracts; Catherine points to historical examples like Don Valentine selling to the DoD and organic adoption of Valley tech (Lyft/Uber transforming transportation, cloud providers winning government contracts) as evidence of long-standing engagement",
+    "episode_id": "american-dynamism-with-katherine-boyle",
+    "episode_title": "American Dynamism with Catherine Boyle (Andreessen Horowitz)",
+    "guest": "Catherine Boyle"
+  },
+  {
+    "claim": "The real innovation in American dynamism comes from founders outside traditional tech backgrounds",
+    "context": "This challenges the typical founder profile of engineers/computer scientists; Catherine highlights how former teachers, defense procurement officers, and others with direct experience in physical sectors are now building transformative companies in those same sectors",
+    "episode_id": "american-dynamism-with-katherine-boyle",
+    "episode_title": "American Dynamism with Catherine Boyle (Andreessen Horowitz)",
+    "guest": "Catherine Boyle"
+  },
+  {
+    "claim": "The 2008 financial crisis would be great for Silicon Valley startups",
+    "context": "While most investors were pessimistic and pulling back during the crisis, Andreessen Horowitz believed it was an excellent time to start a VC firm and invest in startups",
+    "episode_id": "andreessen-horowitz-part-ii",
+    "episode_title": "Andreessen Horowitz Part 2",
+    "guest": "Mark Andreessen, Ben Horowitz"
+  },
+  {
+    "claim": "Venture capitalists should engage in marketing and PR for themselves and their portfolio companies",
+    "context": "The traditional VC wisdom valued opacity and avoided public self-promotion, believing it could harm their competitive position",
+    "episode_id": "andreessen-horowitz-part-ii",
+    "episode_title": "Andreessen Horowitz Part 2",
+    "guest": "Mark Andreessen, Ben Horowitz"
+  },
+  {
+    "claim": "Technical founders should remain as CEOs of their companies as they scale",
+    "context": "Traditional VC practice often involved replacing technical founders with professional CEOs when companies needed to scale, but Andreessen Horowitz believed the innovator should stay in charge with proper support",
+    "episode_id": "andreessen-horowitz-part-ii",
+    "episode_title": "Andreessen Horowitz Part 2",
+    "guest": "Mark Andreessen, Ben Horowitz"
+  },
+  {
+    "claim": "The event will not generate profit for Acquired or JP Morgan.",
+    "context": "Most large\u2011scale live productions aim to be profitable, but the hosts state that all ticket revenue will cover production costs only.",
+    "episode_id": "announcement-acquired-live-at-radio-city-music-hall",
+    "episode_title": "",
+    "guest": "Acquired - Announcement"
+  },
+  {
+    "claim": "New York\u2019s listener base exceeds that of the Bay Area for the podcast.",
+    "context": "Given the podcast\u2019s Silicon Valley origins, many would assume the Bay Area audience is larger, yet the data shows the opposite.",
+    "episode_id": "announcement-acquired-live-at-radio-city-music-hall",
+    "episode_title": "",
+    "guest": "Acquired - Announcement"
+  },
+  {
+    "claim": "Focusing exclusively on serious runners (rather than casual athletes or multiple sports) actually expands your market and creates stronger loyalty than trying to appeal to everyone.",
+    "context": "Most believed Brooks needed to serve multiple sports and price points to survive, but Weber found that doubling down on performance running created a stronger, more loyal customer base willing to pay premium prices and repurchase frequently.",
+    "episode_id": "arena-show-part-ii-brooks-running-with-ceo-jim-weber",
+    "episode_title": "The Arena Show",
+    "guest": "Jim Weber"
+  },
+  {
+    "claim": "A performance-focused brand should not be serious or victory-oriented; approachability and inclusivity for all skill levels creates stronger brand equity in running.",
+    "context": "Most athletic brands focus on elite athletes and winning, but Brooks found success by being welcoming to all runners regardless of skill level or goals, recognizing that the real market is people investing in themselves, not just those chasing podiums.",
+    "episode_id": "arena-show-part-ii-brooks-running-with-ceo-jim-weber",
+    "episode_title": "The Arena Show",
+    "guest": "Jim Weber"
+  },
+  {
+    "claim": "Inventory management is less of a risk for Brooks than for other apparel/footwear companies because their exclusive focus on performance running gear creates more predictable demand.",
+    "context": "While most footwear companies struggle with inventory obsolescence from fashion trends or multi-sport products, Brooks argues their focus on consistent running demand (rather than trend-driven products) reduces inventory risk and allows for better flow-through economics.",
+    "episode_id": "arena-show-part-ii-brooks-running-with-ceo-jim-weber",
+    "episode_title": "The Arena Show",
+    "guest": "Jim Weber"
+  },
+  {
+    "claim": "Partners should voluntarily leave when they stop contributing net value to the firm",
+    "context": "This contradicts typical VC partnership models where senior partners gain increased economic benefits over time",
+    "episode_id": "benchmark-part-ii-the-dinner",
+    "episode_title": "Benchmark Partner Dinner and Venture Philosophy",
+    "guest": "Peter Fenton, Bill Gurley, Sarah Tavel, Eric Vishria, Matt Cohler, Mitch Lasky, Miles Grimshaw"
+  },
+  {
+    "claim": "Avoiding growth funds leads to better long-term results despite apparent financial opportunity",
+    "context": "Most successful VC firms launch growth funds to capitalize on winners, but Benchmark believes this creates conflicts with founders",
+    "episode_id": "benchmark-part-ii-the-dinner",
+    "episode_title": "Benchmark Partner Dinner and Venture Philosophy",
+    "guest": "Peter Fenton, Bill Gurley, Sarah Tavel, Eric Vishria, Matt Cohler, Mitch Lasky, Miles Grimshaw"
+  },
+  {
+    "claim": "Investment memos create bias rather than clarity in venture decision-making",
+    "context": "Industry standard practice is to write detailed investment memos, but Benchmark sees them as tools for ego and pre-selling rather than objective analysis",
+    "episode_id": "benchmark-part-ii-the-dinner",
+    "episode_title": "Benchmark Partner Dinner and Venture Philosophy",
+    "guest": "Peter Fenton, Bill Gurley, Sarah Tavel, Eric Vishria, Matt Cohler, Mitch Lasky, Miles Grimshaw"
+  },
+  {
+    "claim": "Purchasing Berkshire Hathaway was Warren Buffett's biggest investment mistake",
+    "context": "Despite Berkshire's tremendous success, Buffett believes allocating that capital to other investments would have yielded superior returns over time",
+    "episode_id": "berkshire-hathaway-part-i",
+    "episode_title": "The Story of Warren Buffett, the Learning Machine",
+    "guest": "Warren Buffett"
+  },
+  {
+    "claim": "Being a stockbroker is equivalent to being a 'prescriptionist' rather than a doctor",
+    "context": "Commission-based stockbroking incentivizes transaction volume over client outcomes, similar to doctors being paid per pill prescribed rather than patient health results",
+    "episode_id": "berkshire-hathaway-part-i",
+    "episode_title": "The Story of Warren Buffett, the Learning Machine",
+    "guest": "Warren Buffett"
+  },
+  {
+    "claim": "Ben Graham's cigar butt investing approach was fundamentally flawed because it assumed the future was 'more fraught with hazard than ripe with opportunity'",
+    "context": "This was contrarian because Graham's approach was the dominant value investing philosophy, but Munger argued it was too pessimistic for the post-war American economy full of opportunities",
+    "episode_id": "berkshire-hathaway-part-ii",
+    "episode_title": "Empire Strikes Back",
+    "guest": "Charles Thomas Munger"
+  },
+  {
+    "claim": "Paying 6x book value for See's Candy (which appeared expensive by traditional metrics) was a rational investment",
+    "context": "This went against traditional Ben Graham value investing principles which would have rejected such a high multiple based on tangible assets, but Munger and Buffett recognized the intangible value of the brand and business quality",
+    "episode_id": "berkshire-hathaway-part-ii",
+    "episode_title": "Empire Strikes Back",
+    "guest": "Charles Thomas Munger"
+  },
+  {
+    "claim": "Bitcoin may be nothing more than a speculative bubble or scam.",
+    "context": "The hosts explicitly question whether Bitcoin is a new form of money, an investment opportunity, the start of a new global economy, or just completely a scam, highlighting skepticism despite its returns.",
+    "episode_id": "bitcoin",
+    "episode_title": "Bitcoin",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Hollywood agents are fiercely loyal to clients, contrary to the money-grubbing stereotype",
+    "context": "Ovitz states that agents he knew and competed against were 'vigorously and ferociously loyal' to clients, challenging the industry's perception of agents as disloyal and short-sighted",
+    "episode_id": "caa-with-michael-ovitz",
+    "episode_title": "Season 9, Episode 8",
+    "guest": "Michael Ovitz"
+  },
+  {
+    "claim": "CAA's talent sharing model created positive-sum games where competitors saw zero-sum",
+    "context": "While others believed sharing talent reduced individual value (zero-sum), Ovitz argued that packaging talent together increased the overall pie, making it positive-sum for all parties",
+    "episode_id": "caa-with-michael-ovitz",
+    "episode_title": "Season 9, Episode 8",
+    "guest": "Michael Ovitz"
+  },
+  {
+    "claim": "Avoiding long-term customer contracts despite conventional wisdom",
+    "context": "Locking customers in with long-term contracts actually reduces long-term value because customers will pay less when locked in, and it prevents earning the business annually through continuous value delivery.",
+    "episode_id": "capital-efficient-growth-with-zoom-ceo-eric-yuan-veeva-ceo-peter-gassner",
+    "episode_title": "Capital Efficient Growth Lessons from Zoom and Viva CEOs at Emergence Capital CEO Summit",
+    "guest": "EricYuan, Peter Gassner"
+  },
+  {
+    "claim": "Building a completely different second product rather than an add-on to the first product",
+    "context": "Most companies try to leverage existing sales teams by building add-on products, but truly transformative growth requires building products so different they require entirely different buyers, products, and code lines to avoid internal cannibalization and unlock new markets.",
+    "episode_id": "capital-efficient-growth-with-zoom-ceo-eric-yuan-veeva-ceo-peter-gassner",
+    "episode_title": "Capital Efficient Growth Lessons from Zoom and Viva CEOs at Emergence Capital CEO Summit",
+    "guest": "EricYuan, Peter Gassner"
+  },
+  {
+    "claim": "Not raising additional capital after achieving cash flow profitability",
+    "context": "Most companies continue raising money after becoming profitable, but Peter Gassner never raised another round after Viva achieved cash flow positivity, demonstrating that profitability can fund growth without dilution when capital efficiency is prioritized.",
+    "episode_id": "capital-efficient-growth-with-zoom-ceo-eric-yuan-veeva-ceo-peter-gassner",
+    "episode_title": "Capital Efficient Growth Lessons from Zoom and Viva CEOs at Emergence Capital CEO Summit",
+    "guest": "EricYuan, Peter Gassner"
+  },
+  {
+    "claim": "Venture capital is 'very poorly done' in society",
+    "context": "Contrary to the popular belief that VC drives innovation, Charlie argues the fee structure enriches managers while delivering poor returns to investors like endowments",
+    "episode_id": "charlie-munger",
+    "episode_title": "Charlie Munger on Investing, Partnerships, and Business Wisdom",
+    "guest": "Charlie Munger"
+  },
+  {
+    "claim": "Bitcoin is good as an independent store of value not pegged to nation states",
+    "context": "Surprising given his age and traditional value investing background, as most older investors are skeptical of cryptocurrency's utility",
+    "episode_id": "charlie-munger",
+    "episode_title": "Charlie Munger on Investing, Partnerships, and Business Wisdom",
+    "guest": "Charlie Munger"
+  },
+  {
+    "claim": "Short-term gains should be taxed with no offset for losses to drive speculators out of business",
+    "context": "Contrary to free market views that oppose additional taxes on trading, Charlie sees this as necessary to reduce harmful speculation that resembles gambling",
+    "episode_id": "charlie-munger",
+    "episode_title": "Charlie Munger on Investing, Partnerships, and Business Wisdom",
+    "guest": "Charlie Munger"
+  },
+  {
+    "claim": "Coca-Cola's success was due more to business model innovations than the product formula itself",
+    "context": "While many attribute Coca-Cola's success to its secret formula, the hosts argue the couponing system and bottler partnership model were more critical to achieving massive scale than the specific ingredients",
+    "episode_id": "coca-cola",
+    "episode_title": "The Coca-Cola Business Model: Syrup, Sugar, and Water",
+    "guest": "Mark Pendergrast"
+  },
+  {
+    "claim": "Removing cocaine actually helped Coca-Cola become more mainstream and successful",
+    "context": "One might think the cocaine provided a competitive advantage, but its removal allowed broader market appeal by distancing the product from patent medicine associations and making it acceptable as a everyday refreshment",
+    "episode_id": "coca-cola",
+    "episode_title": "The Coca-Cola Business Model: Syrup, Sugar, and Water",
+    "guest": "Mark Pendergrast"
+  },
+  {
+    "claim": "Not bottling their own product was a strategic advantage that enabled faster scaling",
+    "context": "Conventionally, owning the full production process is seen as better, but Coca-Cola benefited from letting others handle capital-intensive bottling operations while they focused on high-margin syrup production and marketing",
+    "episode_id": "coca-cola",
+    "episode_title": "The Coca-Cola Business Model: Syrup, Sugar, and Water",
+    "guest": "Mark Pendergrast"
+  },
+  {
+    "claim": "Hypergrowth is often detrimental to long-term investment success; slow, steady compounding creates superior value.",
+    "context": "Contrasts with pervasive investing culture that celebrates high growth rates and penalizes companies for missing quarterly estimates, despite evidence that sustainable moderate growth over decades generates more wealth.",
+    "episode_id": "complexity-investing-semiconductors-with-nzs-capital",
+    "episode_title": "NZS Capital Investment Philosophy Discussion",
+    "guest": "Brinton Johns, John Bathgate"
+  },
+  {
+    "claim": "Organizational idleness (like half an ant colony doing nothing) can be optimal for resilience and longevity.",
+    "context": "Contrasts with conventional business management that views any non-productive activity as waste to be eliminated, when in fact biological systems show built-in 'slack' is critical for adaptation to unpredictable environments.",
+    "episode_id": "complexity-investing-semiconductors-with-nzs-capital",
+    "episode_title": "NZS Capital Investment Philosophy Discussion",
+    "guest": "Brinton Johns, John Bathgate"
+  },
+  {
+    "claim": "High conviction in investing is often a sign of overconfidence and bias rather than skill.",
+    "context": "Contrasts with widespread investment advice emphasizing conviction-based position sizing, when the speakers argue that maintaining optionality requires avoiding overcommitment to single views due to the non-ergodic nature of markets.",
+    "episode_id": "complexity-investing-semiconductors-with-nzs-capital",
+    "episode_title": "NZS Capital Investment Philosophy Discussion",
+    "guest": "Brinton Johns, John Bathgate"
+  },
+  {
+    "claim": "The best way to build a marketplace flywheel is to start with demand, not supply",
+    "context": "Conventional wisdom suggests starting with supply side first for marketplaces, but Convoy found success by securing shipper commitments first then approaching truckers with actual loads",
+    "episode_id": "convoy-with-ceo-dan-lewis",
+    "episode_title": "Convoy",
+    "guest": "DanLewis"
+  },
+  {
+    "claim": "You should recruit your technical team before having a concrete startup idea",
+    "context": "Standard startup advice often focuses on finding a co-founder around a specific idea, but Convoy's approach was to build a team of trusted engineers first then explore ideas together",
+    "episode_id": "convoy-with-ceo-dan-lewis",
+    "episode_title": "Convoy",
+    "guest": "DanLewis"
+  },
+  {
+    "claim": "Quality branded content matters more than quantity or user-generated content in the age of exploding content choices.",
+    "context": "While many media companies chased UGC and volume (like YouTube), Iger bet that consumers would need trusted brands to guide their time and money decisions in an overwhelming content landscape.",
+    "episode_id": "disney-plus",
+    "episode_title": "Disney Plus and Bob Iger's Transformation Strategy",
+    "guest": "Bob Iger"
+  },
+  {
+    "claim": "Owning distribution (not just partnering with platforms like Netflix) is essential for long-term brand relevance and capturing customer relationships.",
+    "context": "At the time, the industry assumed partnering with emerging streamers was sufficient, but Iger argued Disney needed direct consumer connections to avoid commoditization and build lasting value.",
+    "episode_id": "disney-plus",
+    "episode_title": "Disney Plus and Bob Iger's Transformation Strategy",
+    "guest": "Bob Iger"
+  },
+  {
+    "claim": "Suburban markets provide better opportunities than urban centers for food delivery logistics",
+    "context": "Contrary to the belief that cities' density makes them ideal for delivery services, DoorDash found suburbs offered easier driver availability (more car ownership), less competition, and higher service quality potential",
+    "episode_id": "doordash",
+    "episode_title": "The DoorDash Story: How Stanford Students Built a Food Delivery Giant",
+    "guest": "Tony Hsu, Evan Moore, Andy Fang, Stanley Tang"
+  },
+  {
+    "claim": "Owning the fulfillment logistics network is superior to being a pure demand aggregator in food delivery",
+    "context": "While most investors favored Grubhub's capital-light model (merely connecting orders), DoorDash realized controlling delivery was essential for unit economics and scalability, comparable to Domino's or FedEx operations",
+    "episode_id": "doordash",
+    "episode_title": "The DoorDash Story: How Stanford Students Built a Food Delivery Giant",
+    "guest": "Tony Hsu, Evan Moore, Andy Fang, Stanley Tang"
+  },
+  {
+    "claim": "Positive unit economics are achievable in food delivery despite widespread investor skepticism",
+    "context": "Many VCs believed food delivery had fundamentally poor unit economics (echoing the Square IPO backlash), but DoorDash demonstrated viability through scale, driver utilization optimization, and restaurant partnership economics",
+    "episode_id": "doordash",
+    "episode_title": "The DoorDash Story: How Stanford Students Built a Food Delivery Giant",
+    "guest": "Tony Hsu, Evan Moore, Andy Fang, Stanley Tang"
+  },
+  {
+    "claim": "Enron\u2019s early use of energy derivatives and trading was a legitimate innovation that provided real hedging value to utilities and producers.",
+    "context": "The hosts note that before the abuse, Enron\u2019s spot market and futures contracts served a useful function in matching supply and demand and managing price risk.",
+    "episode_id": "enron",
+    "episode_title": "Enron",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Tim Sweeney doesn't care about money despite running a billion-dollar company",
+    "context": "Most tech CEOs focus on wealth accumulation, but Sweeney lives modestly (eating Bojangles fried chicken, wearing $20 cargo pants) and reinvests wealth in land conservation rather than personal luxuries",
+    "episode_id": "epic-games",
+    "episode_title": "Season 7 Episode 3 - Epic Games",
+    "guest": "Tim Sweeney"
+  },
+  {
+    "claim": "Gears of War was a 'red herring' for Epic's economics",
+    "context": "Despite generating $100M revenue with 88% margins initially, the traditional publisher model with Microsoft resulted in significantly lower margins (30-40%) for sequels when Epic had to fund development and marketing themselves, revealing the unsustainable economics of the developer-publisher model for Epic",
+    "episode_id": "epic-games",
+    "episode_title": "Season 7 Episode 3 - Epic Games",
+    "guest": "Tim Sweeney"
+  },
+  {
+    "claim": "Avoiding sales, marketing, and discounts creates stronger customer demand in healthcare software",
+    "context": "While competitors aggressively sell and discount, Epic's refusal to engage in traditional sales tactics actually increases demand through product excellence and scarcity",
+    "episode_id": "epic-systems-mychart",
+    "episode_title": "Epic Systems: The Quiet Giant of Healthcare IT",
+    "guest": "Judith Faulkner"
+  },
+  {
+    "claim": "Permanently staying private enables better long-term product decisions in healthcare technology",
+    "context": "Most software companies face pressure to go public or get acquired, but Epic's independence allows them to avoid short-term investor pressures and maintain control over their mission",
+    "episode_id": "epic-systems-mychart",
+    "episode_title": "Epic Systems: The Quiet Giant of Healthcare IT",
+    "guest": "Judith Faulkner"
+  },
+  {
+    "claim": "Facebook's failed attempt to clone Snapchat (Poke) actually helped Snapchat grow by legitimizing it and driving user attention",
+    "context": "Conventional wisdom suggests competitive cloning destroys startups, but here the clone brought massive legitimacy and awareness to Snapchat",
+    "episode_id": "episode-12-snapchat",
+    "episode_title": "Facebook's Attempted Acquisition of Snapchat for $3 Billion",
+    "guest": "Acquired - Episode 12"
+  },
+  {
+    "claim": "Declining Facebook's $3 billion acquisition offer was the correct decision for Snapchat despite appearing irrational at the time",
+    "context": "Most observers thought turning down $3B for a pre-revenue app was foolish, but Snapchat's subsequent growth to ~$16B+ valuation validated the rejection",
+    "episode_id": "episode-12-snapchat",
+    "episode_title": "Facebook's Attempted Acquisition of Snapchat for $3 Billion",
+    "guest": "Acquired - Episode 12"
+  },
+  {
+    "claim": "Snapchat could not have thrived as part of Facebook due to fundamental cultural incompatibility, making the failed acquisition beneficial for both companies",
+    "context": "Standard acquisition logic assumes synergies create value, but here the hosts argue Snapchat's unique anti-Facebook ethos would have been destroyed within the parent company",
+    "episode_id": "episode-12-snapchat",
+    "episode_title": "Facebook's Attempted Acquisition of Snapchat for $3 Billion",
+    "guest": "Acquired - Episode 12"
+  },
+  {
+    "claim": "Facebook's acquisition of Push Pop Press was primarily for talent (people) rather than technology.",
+    "context": "While Ben argued it was primarily a people acquisition, David initially thought it was primarily technology acquisition, showing debate about the true motivation behind the deal.",
+    "episode_id": "episode-13-push-pop-press-facebook-instant-articles-with-todd-bishop",
+    "episode_title": "Facebook's acquisition of Push Pop Press",
+    "guest": "Todd Bishop"
+  },
+  {
+    "claim": "Facebook wasn't interested in starting a digital publishing business with the acquisition, despite Push Pop Press being a book/app company.",
+    "context": "The Push Pop Press founders stated 'Facebook isn't planning to start publishing digital books,' but some observers were skeptical given the nature of what Push Pop Press had built and the subsequent development of Instant Articles for publishers.",
+    "episode_id": "episode-13-push-pop-press-facebook-instant-articles-with-todd-bishop",
+    "episode_title": "Facebook's acquisition of Push Pop Press",
+    "guest": "Todd Bishop"
+  },
+  {
+    "claim": "Despite LinkedIn's poor user experience (slow load times, basic interface), its network effects make it virtually unbeatable",
+    "context": "Most users criticize LinkedIn's product quality, but the hosts argue the professional network's value creates an insurmountable moat that competitors can't overcome through better UX alone",
+    "episode_id": "episode-14-linkedin",
+    "episode_title": "LinkedIn Acquisition by Microsoft",
+    "guest": "Acquired - Episode 14"
+  },
+  {
+    "claim": "Microsoft's acquisition of LinkedIn wasn't primarily about current revenue but about acquiring a strategic identity dataset",
+    "context": "While LinkedIn generates ~$3B revenue, the hosts suggest Microsoft's real goal is to use LinkedIn's professional identity data to enhance its productivity suite and compete with Salesforce",
+    "episode_id": "episode-14-linkedin",
+    "episode_title": "LinkedIn Acquisition by Microsoft",
+    "guest": "Acquired - Episode 14"
+  },
+  {
+    "claim": "Passing on billion-dollar deals due to culture concerns is strategically sound",
+    "context": "While most acquirers prioritize financial returns, Adobe considers culture fit so critical they've walked away from major deals when it wasn't right, believing long-term value requires cultural alignment.",
+    "episode_id": "episode-18-special-an-acquirers-view-into-ma-with-taylor-barada-head-of-corp-dev-at-adobe",
+    "episode_title": "Episode 18 of Acquired",
+    "guest": "TaylorBarada"
+  },
+  {
+    "claim": "Initial meetings with corp dev should focus on advice-seeking, not transaction discussions",
+    "context": "Entrepreneurs often avoid corp dev meetings fearing acquisition pitches, but the most valuable early interactions are about building relationships and getting strategic advice, not immediate transactions.",
+    "episode_id": "episode-18-special-an-acquirers-view-into-ma-with-taylor-barada-head-of-corp-dev-at-adobe",
+    "episode_title": "Episode 18 of Acquired",
+    "guest": "TaylorBarada"
+  },
+  {
+    "claim": "E-commerce will not evolve into a winner-take-all market dominated by a single player like Amazon; there will be space for multiple large competitors.",
+    "context": "This contradicts the prevailing view driven by aggregation theory and network effects that suggested e-commerce would naturally consolidate around one dominant player, with Mark Lorre arguing there would be 'a really large number two, three, and four' in the market.",
+    "episode_id": "episode-19-jet",
+    "episode_title": "Walmart Acquires Jet.com",
+    "guest": "Mark Lorre"
+  },
+  {
+    "claim": "Apple receives 34% of Google's mobile search revenue from iPhone users",
+    "context": "Surprising because Google pays its competitor to be the default search engine despite their rivalry",
+    "episode_id": "episode-20-android",
+    "episode_title": "Google's 2005 acquisition of Android",
+    "guest": "Acquired - Episode 20"
+  },
+  {
+    "claim": "Android's primary value to Google is protecting search revenue, not direct profitability",
+    "context": "Contrarian to the perception that Android is a money-losing side project; it's actually a strategic defensibility move",
+    "episode_id": "episode-20-android",
+    "episode_title": "Google's 2005 acquisition of Android",
+    "guest": "Acquired - Episode 20"
+  },
+  {
+    "claim": "The 15-minute news delay is becoming irrelevant for most traders due to algorithmic trading operating on millisecond advantages",
+    "context": "Really, you just need to be first. And as long as you're 0.0001 seconds first, you've paid it off. After that point, when the stock jumps and everything's programmed in there, it's much less important.",
+    "episode_id": "episode-21-inside-the-ma-press-with-bloombergs-alex-sherman",
+    "episode_title": "Episode 21: The press perspective of mergers and acquisitions",
+    "guest": "Alex Sherman"
+  },
+  {
+    "claim": "Bloomberg sometimes redheads competitors' stories (like FT) when they trust the competitor's judgment more than their own",
+    "context": "When the FT ran that story, their headline was redheaded. So we did redhead their headline because the people that made that decision thought that that was an important enough headline. And the FT is of a stature where we have decided at Bloomberg that they're right almost all the time.",
+    "episode_id": "episode-21-inside-the-ma-press-with-bloombergs-alex-sherman",
+    "episode_title": "Episode 21: The press perspective of mergers and acquisitions",
+    "guest": "Alex Sherman"
+  },
+  {
+    "claim": "Maintaining separate brands after acquiring a direct competitor can create more value than integrating them.",
+    "context": "This contradicts the common M&A assumption that integration eliminates redundancy and creates synergies; Zillow found that keeping Zillow and Trulia brands separate preserved distinct consumer bases and team strengths that would have been lost in a full integration.",
+    "episode_id": "episode-22-zillow-trulia-with-zillow-group-cfo-kathleen-philips",
+    "episode_title": "The Zillow-Trulia Acquisition Story",
+    "guest": "Kathleen Phillips"
+  },
+  {
+    "claim": "Microsoft's strategic investments are not primarily motivated by financial returns that would impact share price",
+    "context": "This contradicts traditional venture capital expectations where financial returns are the primary metric; Microsoft evaluates strategic investments based on strategic value to their business rather than direct financial impact on their stock price",
+    "episode_id": "episode-27-special-a-conversation-with-microsofts-head-of-strategic-investments-brian-schultz",
+    "episode_title": "M&A at Microsoft with Brian Schultz",
+    "guest": "Brian Schultz"
+  },
+  {
+    "claim": "Microsoft does not acquire companies simply because they are good standalone businesses",
+    "context": "This goes against the common acquisition rationale of buying profitable businesses; Microsoft focuses on strategic fit with their technology roadmap rather than acquiring businesses for their standalone merits, even if those businesses are financially healthy",
+    "episode_id": "episode-27-special-a-conversation-with-microsofts-head-of-strategic-investments-brian-schultz",
+    "episode_title": "M&A at Microsoft with Brian Schultz",
+    "guest": "Brian Schultz"
+  },
+  {
+    "claim": "Choosing Deutsche Bank over Goldman Sachs or Morgan Stanley as lead IPO underwriter was advantageous",
+    "context": "While Goldman and Morgan Stanley were considered the top choices, Tom Wahlberg believed that the individuals working the deal (Frank Quattrone and Bill Gurley from Deutsche Bank) mattered more than the firm's prestige",
+    "episode_id": "episode-28-the-amazon-ipo-with-original-amazon-board-member-tom-alberg",
+    "episode_title": "The Amazon IPO",
+    "guest": "Tom Wahlberg"
+  },
+  {
+    "claim": "Regretting failure is worse than regretting not trying",
+    "context": "This contradicts conventional wisdom where failure is often seen negatively; Tom attributes this mindset to Jeff Bezos as a key entrepreneurial trait",
+    "episode_id": "episode-28-the-amazon-ipo-with-original-amazon-board-member-tom-alberg",
+    "episode_title": "The Amazon IPO",
+    "guest": "Tom Wahlberg"
+  },
+  {
+    "claim": "Amazon's early exclusive focus on books was strategic despite pressure to diversify",
+    "context": "While others urged Amazon to expand product categories early, maintaining focus on executing well in one large market (books) provided a stronger foundation for later expansion",
+    "episode_id": "episode-28-the-amazon-ipo-with-original-amazon-board-member-tom-alberg",
+    "episode_title": "The Amazon IPO",
+    "guest": "Tom Wahlberg"
+  },
+  {
+    "claim": "Pure capitalism may fail in an era of AI-driven job elimination.",
+    "context": "Pure capitalism may not actually work anymore... technology eliminates jobs but doesn't create enough new ones in the AI/automation era, challenging traditional job creation assumptions.",
+    "episode_id": "episode-29-special-2016-review-and-2017-predictions",
+    "episode_title": "Year in Review and 2017 Predictions",
+    "guest": "Acquired - Episode 29"
+  },
+  {
+    "claim": "Technology is a neutral amplifier of human tendencies, not inherently good/bad.",
+    "context": "it just magnifies the consequences... whether that's good or evil or indifferent, meaning technology amplifies existing human behaviors rather than changing them fundamentally.",
+    "episode_id": "episode-29-special-2016-review-and-2017-predictions",
+    "episode_title": "Year in Review and 2017 Predictions",
+    "guest": "Acquired - Episode 29"
+  },
+  {
+    "claim": "Classical macroeconomics is fundamentally flawed.",
+    "context": "classical and traditional macroeconomics uh is kind of like voodoo... assumptions that every individual is rational, has perfect information, and is motivated by money... have been proven to be not true.",
+    "episode_id": "episode-29-special-2016-review-and-2017-predictions",
+    "episode_title": "Year in Review and 2017 Predictions",
+    "guest": "Acquired - Episode 29"
+  },
+  {
+    "claim": "Apple's focus on vertical integration and custom silicon may not set them up for success in the next wave of technology, which could be service-driven rather than hardware-driven.",
+    "context": "The hosts discuss that while Apple's silicon investments have been tremendously successful for the iPhone era, the next wave might be dominated by cloud and machine learning where companies like Google have advantages in data scale that on-device processing cannot match.",
+    "episode_id": "episode-30-pa-semi-authentec",
+    "episode_title": "Episode 30: Apple's Acquisition of PA Semi and Authentic",
+    "guest": "Acquired - Episode 30"
+  },
+  {
+    "claim": "The Uber-Didi deal was advantageous for Uber despite appearing as a retreat or loss",
+    "context": "While framed as Uber losing China, the 17% stake in Didi (which became more valuable than Uber's China operations would have been) and $1B investment avoided billions in future subsidies, making it financially superior to continuing the unwinnable China war",
+    "episode_id": "episode-31-the-uber-didi-chuxing-merger-with-brad-stone-author-of-the-upstarts-the-everything-store",
+    "episode_title": "Episode 31: The Uber-Didi China War and Merger",
+    "guest": "Brad Stone"
+  },
+  {
+    "claim": "Network effects provide less advantage in ride-sharing than in other tech sectors like Airbnb or Amazon",
+    "context": "Contrary to assumptions about global scale benefits, ride-sharing's local nature means international presence doesn't create the same network effects as in travel (Airbnb) or e-commerce (Amazon), where global supply and demand directly interconnect",
+    "episode_id": "episode-31-the-uber-didi-chuxing-merger-with-brad-stone-author-of-the-upstarts-the-everything-store",
+    "episode_title": "Episode 31: The Uber-Didi China War and Merger",
+    "guest": "Brad Stone"
+  },
+  {
+    "claim": "Yahoo's acquisition of Overture was actually beneficial despite failing to beat Google in search",
+    "context": "Yahoo sells 4.2 million shares of Google, pocketing nearly a billion dollars, which very much boosted its bottom line in that year.",
+    "episode_id": "episode-33-overture-with-the-internet-history-podcast",
+    "episode_title": "Yahoo's Acquisition of Overture (2003)",
+    "guest": "Brian McCullough"
+  },
+  {
+    "claim": "Overture's patent weakness was strategic rather than accidental, as they prioritized other innovations over core patent protection",
+    "context": "I don't know why they hadn't done this before. And the quote is, we patented everything else we could think of, a bunch of obscure things like the way we could accept the bids. But these were silly patents. The real patents would have been worth billions.",
+    "episode_id": "episode-33-overture-with-the-internet-history-podcast",
+    "episode_title": "Yahoo's Acquisition of Overture (2003)",
+    "guest": "Brian McCullough"
+  },
+  {
+    "claim": "The founder's determination and vision (the 'mensch' quality) is the primary competitive moat, not traditional business advantages like patents or network effects",
+    "context": "Most analysts look for moats in patents, network effects, or scale economies, but Dan argues that resilient founders like Schultz, Bezos, and Jobs create defensibility through sheer will and vision",
+    "episode_id": "episode-34-the-starbucks-ipo-with-dan-levitan",
+    "episode_title": "The Starbucks IPO",
+    "guest": "Dan Levitan"
+  },
+  {
+    "claim": "Pricing an IPO at the high end of the range (or above conventional advice) can create better long-term outcomes than ensuring a first-day pop",
+    "context": "Conventional IPO wisdom often focuses on achieving a first-day price pop to keep investors happy, but Dan/Howard believed in capturing full value at pricing",
+    "episode_id": "episode-34-the-starbucks-ipo-with-dan-levitan",
+    "episode_title": "The Starbucks IPO",
+    "guest": "Dan Levitan"
+  },
+  {
+    "claim": "Technology adoption in retail should be judged solely by whether it enhances customer experience, not by its novelty or innovation potential",
+    "context": "Many retailers implement technology just to appear innovative, but Starbucks evaluates tech purely on whether it improves the actual customer journey",
+    "episode_id": "episode-34-the-starbucks-ipo-with-dan-levitan",
+    "episode_title": "The Starbucks IPO",
+    "guest": "Dan Levitan"
+  },
+  {
+    "claim": "Facebook should have kept Oculus as a separate division with clear boundaries rather than integrating it deeply into the company",
+    "context": "Integration risks creating internal conflicts where Facebook features get prioritized for Oculus only, repeating mistakes like Office for iPad at Microsoft",
+    "episode_id": "episode-35-oculus",
+    "episode_title": "Facebook acquisition of Oculus",
+    "guest": "Acquired - Episode 35"
+  },
+  {
+    "claim": "The Oculus acquisition was primarily a technology acquisition rather than a business line acquisition",
+    "context": "Debate between hosts where Ben argues it was defensive play to own future computing platform access, while David saw it as new product line",
+    "episode_id": "episode-35-oculus",
+    "episode_title": "Facebook acquisition of Oculus",
+    "guest": "Acquired - Episode 35"
+  },
+  {
+    "claim": "Fully integrating Bungie into Microsoft's Redmond campus may have been a mistake that undermined their unique culture",
+    "context": "Ed reflects: 'I didn't [struggle with moving them to RedNet], but in retrospect, I probably wouldn't have done it later... the more you can do to preserve the culture of the company, the better'",
+    "episode_id": "episode-4-bungie-with-xbox-co-founder-ed-fries",
+    "episode_title": "The Bungie Acquisition by Microsoft",
+    "guest": "EdFries"
+  },
+  {
+    "claim": "Bungie's spin-out from Microsoft prevented the company from fully capitalizing on mobile gaming opportunities",
+    "context": "Ben argues: 'Microsoft lost Bungie... [which] was the very top of the console market... before the next wave was coming' suggesting unrealized potential in mobile had Bungie stayed",
+    "episode_id": "episode-4-bungie-with-xbox-co-founder-ed-fries",
+    "episode_title": "The Bungie Acquisition by Microsoft",
+    "guest": "EdFries"
+  },
+  {
+    "claim": "Booking.com could have achieved its dominant scale without Priceline's acquisition",
+    "context": "While conventional wisdom suggests the acquisition was essential for scale, Drew argues Booking.com had the inherent potential to grow independently through profit reinvestment, making the acquisition more about Priceline's opportunity recognition than Booking.com's necessity",
+    "episode_id": "episode-41-bookingcom-with-jetsetter-room-77-ceo-drew-patterson",
+    "episode_title": "Episode 41: The 2005 Booking.com Acquisition by Priceline Group",
+    "guest": "Drew Patterson"
+  },
+  {
+    "claim": "The agency model's seemingly inferior margins (5-10%) were actually superior to the merchant model's attractive margins (25-30%)",
+    "context": "Despite lower percentage margins, the agency model provided better consumer flexibility, supplier relationships, and crucially, a negative working capital cycle that created stronger long-term economics",
+    "episode_id": "episode-41-bookingcom-with-jetsetter-room-77-ceo-drew-patterson",
+    "episode_title": "Episode 41: The 2005 Booking.com Acquisition by Priceline Group",
+    "guest": "Drew Patterson"
+  },
+  {
+    "claim": "In enterprise software markets, having the best sales motion can be more important than having the best product for achieving market leadership",
+    "context": "Challenges the common wisdom that superior product quality always wins; Opsware won market share through sales execution despite usability shortcomings compared to competitors like BladeLogic",
+    "episode_id": "episode-42-opsware-with-special-guest-michel-feaster",
+    "episode_title": "The 2007 Acquisition of Opsware by HP",
+    "guest": "Michelle Feaster"
+  },
+  {
+    "claim": "Being your own customer during product development creates a false sense of readiness that doesn't translate to external market success",
+    "context": "Contradicts the 'scratch your own itch' startup advice; building for internal use only solves known problems but misses external customer needs and usability requirements",
+    "episode_id": "episode-42-opsware-with-special-guest-michel-feaster",
+    "episode_title": "The 2007 Acquisition of Opsware by HP",
+    "guest": "Michelle Feaster"
+  },
+  {
+    "claim": "The Starbucks deal was strategically essential despite causing immediate financial losses",
+    "context": "While losing money per transaction, it accelerated Square's enterprise readiness in security and payments infrastructure years ahead of organic development",
+    "episode_id": "episode-43-the-square-ipo",
+    "episode_title": "The 2015 Square IPO",
+    "guest": "Acquired - Episode 43"
+  },
+  {
+    "claim": "Square's true business is small business enablement, not payment processing",
+    "context": "Despite public perception as a payments company, Square's value lies in helping merchants access capital, acquire customers, and build loyalty\u2014with payments as just one enabler",
+    "episode_id": "episode-43-the-square-ipo",
+    "episode_title": "The 2015 Square IPO",
+    "guest": "Acquired - Episode 43"
+  },
+  {
+    "claim": "AOL's success stemmed from bundling and walled garden strategy, not pioneering open internet technology.",
+    "context": "Contrasts the perception of AOL as an innovative tech pioneer; reveals their profitable model was controlling access and content (e.g., charging for headlines) rather than enabling open web innovation.",
+    "episode_id": "episode-44-aol-time-warner-with-the-internet-history-podcast",
+    "episode_title": "AOL-Time Warner Merger",
+    "guest": "Brian McCullough"
+  },
+  {
+    "claim": "The AOL-Time Warner merger failed due to lost advertising revenue from dot-com deals, not broadband adoption killing dial-up.",
+    "context": "Challenges the common narrative that broadband made AOL obsolete; shows the real issue was evaporated B2B advertising contracts (e.g., Dr. Koop deal) immediately after the merger, not consumer shift to broadband.",
+    "episode_id": "episode-44-aol-time-warner-with-the-internet-history-podcast",
+    "episode_title": "AOL-Time Warner Merger",
+    "guest": "Brian McCullough"
+  },
+  {
+    "claim": "Coffee businesses cannot achieve winner-take-all dominance like tech platforms due to the irreplaceable physical experience.",
+    "context": "Even if you could get identical Blue Bottle coffee at Starbucks, the experience of sitting in each caf\u00e9 is fundamentally different and non-interchangeable, preventing market consolidation.",
+    "episode_id": "episode-46-blue-bottle-coffee",
+    "episode_title": "Nestle's Acquisition of Blue Bottle",
+    "guest": "Acquired - Episode 46"
+  },
+  {
+    "claim": "Taking venture capital creates inevitable tension with founder vision due to investors' liquidity timelines.",
+    "context": "VC funds have 10-year lifecycles requiring exits, while founders like Freeman wanted to build indefinitely\u2014creating misalignment that forced the Nestle acquisition as a liquidity event.",
+    "episode_id": "episode-46-blue-bottle-coffee",
+    "episode_title": "Nestle's Acquisition of Blue Bottle",
+    "guest": "Acquired - Episode 46"
+  },
+  {
+    "claim": "Nestle's acquisition may fail to leverage synergies because Blue Bottle's brand is too fragile for corporate integration.",
+    "context": "Nestle risks destroying Blue Bottle's austere, anti-corporate appeal if they attempt to integrate it with Nespresso or expand aggressively, as the brand's value depends on its perceived independence and anti-mainstream ethos.",
+    "episode_id": "episode-46-blue-bottle-coffee",
+    "episode_title": "Nestle's Acquisition of Blue Bottle",
+    "guest": "Acquired - Episode 46"
+  },
+  {
+    "claim": "Atlassian does not consider itself a SaaS company.",
+    "context": "Despite operating as a SaaS business, Atlassian avoids referring to itself as SaaS in investor communications like their S-1 filing.",
+    "episode_id": "episode-47-the-atlassian-ipo",
+    "episode_title": "Atlassian IPO",
+    "guest": "Acquired - Episode 47"
+  },
+  {
+    "claim": "Public markets provide beneficial discipline for strong tech companies rather than short-term pressure.",
+    "context": "Contrary to common Silicon Valley belief that public markets are short-term focused, the hosts argue that companies with solid fundamentals like Atlassian benefit from market accountability.",
+    "episode_id": "episode-47-the-atlassian-ipo",
+    "episode_title": "Atlassian IPO",
+    "guest": "Acquired - Episode 47"
+  },
+  {
+    "claim": "Stitch Fix's slowing growth rate isn't necessarily a warning sign if unit economics remain strong",
+    "context": "Unlike typical VC-backed companies prioritizing growth at all costs, Stitch Fix maintained profitability focus, making slower growth acceptable to investors who valued sustainable economics over rapid expansion",
+    "episode_id": "episode-49-the-stitch-fix-ipo",
+    "episode_title": "Stitch Fix IPO",
+    "guest": "Acquired - Episode 49"
+  },
+  {
+    "claim": "The company might benefit from vertical integration by manufacturing its own apparel",
+    "context": "Contrary to relying solely on third-party vendors, Stitch Fix experimented with purchasing manufacturing assets to test making small quantities of apparel, suggesting potential future shift toward owning more of the supply chain",
+    "episode_id": "episode-49-the-stitch-fix-ipo",
+    "episode_title": "Stitch Fix IPO",
+    "guest": "Acquired - Episode 49"
+  },
+  {
+    "claim": "Word-of-mouth growth in a niche segment can be more scalable than broad marketing campaigns initially",
+    "context": "Stitch Fix achieved $730M revenue with only $25M ad spend, challenging the assumption that e-commerce requires heavy customer acquisition costs and demonstrating efficient growth through product-market fit in a specific customer segment",
+    "episode_id": "episode-49-the-stitch-fix-ipo",
+    "episode_title": "Stitch Fix IPO",
+    "guest": "Acquired - Episode 49"
+  },
+  {
+    "claim": "Headphones should be marketed like musicians (Tupac, U2) rather than as audio technology",
+    "context": "This contradicted industry norms where headphones were sold based on technical specs or as generic electronics accessories",
+    "episode_id": "episode-50-apple-beats",
+    "episode_title": "The Acquisition of Beats by Apple",
+    "guest": "Jimmy Iovine, Andre Young (Dr. Dre)"
+  },
+  {
+    "claim": "Emotional music experience matters more than technical audio fidelity for mainstream consumers",
+    "context": "This opposed the audiophile approach that prioritized accurate sound reproduction over emotional impact",
+    "episode_id": "episode-50-apple-beats",
+    "episode_title": "The Acquisition of Beats by Apple",
+    "guest": "Jimmy Iovine, Andre Young (Dr. Dre)"
+  },
+  {
+    "claim": "Paying for music (no freemium tier) creates a better ecosystem for artists than ad-supported models",
+    "context": "This contrasted with Spotify's freemium model which Beats/Apple Music avoided",
+    "episode_id": "episode-50-apple-beats",
+    "episode_title": "The Acquisition of Beats by Apple",
+    "guest": "Jimmy Iovine, Andre Young (Dr. Dre)"
+  },
+  {
+    "claim": "The NFL banning Beats headphones was actually beneficial for the brand",
+    "context": "Most companies would see such a ban as negative, but Beats framed it as validation of their cultural relevance",
+    "episode_id": "episode-50-apple-beats",
+    "episode_title": "The Acquisition of Beats by Apple",
+    "guest": "Jimmy Iovine, Andre Young (Dr. Dre)"
+  },
+  {
+    "claim": "Being correct about an investment is insufficient for success; you must also be non-consensus",
+    "context": "Most investors believe being right is the key, but the hosts argue that consensus correctness doesn't generate outsized returns",
+    "episode_id": "episode-51-2017-holiday-special",
+    "episode_title": "Holiday Special",
+    "guest": "Acquired - Episode 51"
+  },
+  {
+    "claim": "While social media removed traditional media gatekeepers, it created new monetary tolls where users pay with attention and data",
+    "context": "People celebrate social media's democratization but overlook that platforms like Facebook and Google now extract value through attention/data monetization",
+    "episode_id": "episode-51-2017-holiday-special",
+    "episode_title": "Holiday Special",
+    "guest": "Acquired - Episode 51"
+  },
+  {
+    "claim": "Paying $4.1 billion for Lucasfilm without securing distribution rights to the original Star Wars films was a strategically sound decision.",
+    "context": "Most analysts would view missing distribution rights as a major drawback, but Disney bet on future content creation and franchise expansion being more valuable than existing film royalties.",
+    "episode_id": "episode-6-lucasfilm",
+    "episode_title": "Disney Acquisition of Lucasfilm",
+    "guest": "Acquired - Episode 6"
+  },
+  {
+    "claim": "Disney's low traditional marketing spend for The Force Awakens (despite its massive box office success) demonstrates the power of earned media over paid advertising for established franchises.",
+    "context": "Conventional wisdom suggests blockbuster films require huge marketing budgets, but Disney relied on fan-generated social media content and owned channels.",
+    "episode_id": "episode-6-lucasfilm",
+    "episode_title": "Disney Acquisition of Lucasfilm",
+    "guest": "Acquired - Episode 6"
+  },
+  {
+    "claim": "Microsoft does not acquire companies primarily to keep them from competitors or prevent competitors from acquiring them.",
+    "context": "While keeping a valuable asset from competitors might be a nice side benefit, Kurt states it's never the predominant reason for Microsoft's acquisitions, which are driven by product, technology, talent, or strategic fit considerations.",
+    "episode_id": "episode-8-acompli-sunrise-and-wunderlist-w-kurt-delbene",
+    "episode_title": "Microsoft's Mobile Productivity Acquisition Strategy: Accompli, Sunrise, and Wunderlist (Episode 8)",
+    "guest": "Kurt DelBene"
+  },
+  {
+    "claim": "Building a general-purpose Turing complete blockchain is more valuable than adding specific features to Bitcoin",
+    "context": "While contemporaries like MasterCoin and Colored Coins focused on adding specific functionalities to Bitcoin's blockchain, Vitalik argued for creating an entirely new, flexible platform capable of supporting any application",
+    "episode_id": "ethereum",
+    "episode_title": "Season 8, Episode 8: Ethereum",
+    "guest": "Vitalik Buterin"
+  },
+  {
+    "claim": "Ethereum's computational inefficiency is an acceptable trade-off for unprecedented security and censorship resistance",
+    "context": "Despite criticisms about Ethereum being slow and expensive (comparable to a Raspberry Pi), its global decentralization makes it extremely difficult to shut down or censor",
+    "episode_id": "ethereum",
+    "episode_title": "Season 8, Episode 8: Ethereum",
+    "guest": "Vitalik Buterin"
+  },
+  {
+    "claim": "Traditional TAM analysis is not helpful for platform businesses enabling human experiences",
+    "context": "Julia argues that for businesses like Eventbrite that enable human experiences (referencing Vemp), traditional TAM calculations are fruitless exercises because the value comes from the platform's network effects and real-time data, not top-down market sizing.",
+    "episode_id": "eventbrite-with-julia-kevin-hartz",
+    "episode_title": "Season 7, Episode 2: The Story of Eventbrite",
+    "guest": "Julia Hartz, Kevin Hartz"
+  },
+  {
+    "claim": "Staying private longer can be strategically advantageous despite market pressure to go public",
+    "context": "While many companies felt pressure to go public during the 2014-2019 period, Eventbrite deliberately stayed private until hitting specific revenue and profitability thresholds, believing public market scrutiny would provide beneficial 'antiseptic' effects for business discipline.",
+    "episode_id": "eventbrite-with-julia-kevin-hartz",
+    "episode_title": "Season 7, Episode 2: The Story of Eventbrite",
+    "guest": "Julia Hartz, Kevin Hartz"
+  },
+  {
+    "claim": "Bernie Eccleston's 8% fee for managing F1 negotiations was reasonable and beneficial to teams despite seeming high.",
+    "context": "Teams were earning only $10,000 per race before his involvement; he increased it to $200,000, making 8% of a larger pie better than 100% of a tiny pie.",
+    "episode_id": "formula-1",
+    "episode_title": "Formula One",
+    "guest": "Joshua Robinson and Jonathan Clegg"
+  },
+  {
+    "claim": "Tobacco sponsorship, while later banned, was essential for F1's survival in its early decades by providing critical funding.",
+    "context": "Without cigarette money, most teams would have gone bankrupt as manufacturer support was limited and racing was extremely expensive.",
+    "episode_id": "formula-1",
+    "episode_title": "Formula One",
+    "guest": "Joshua Robinson and Jonathan Clegg"
+  },
+  {
+    "claim": "Ferrari's participation in F1 legitimized the sport more than F1 legitimized Ferrari, contrary to typical sports-league dynamics.",
+    "context": "Enzo Ferrari's road car business relied on F1 racing heritage for luxury brand credibility, making F1 essential to Ferrari's business model.",
+    "episode_id": "formula-1",
+    "episode_title": "Formula One",
+    "guest": "Joshua Robinson and Jonathan Clegg"
+  },
+  {
+    "claim": "Crypto regulation needs legislators who actually use the technology, contrary to the idea that regulators should remain detached",
+    "context": "So in my head, I thought, okay, well, I don't think I should be investing, but I do want to play around with it... It would almost be like asking somebody to, I don't know, regulate cell phone companies, but you're not allowed to use a cell phone.",
+    "episode_id": "from-nfl-to-startup-coo-to-congressman-regulating-crypto-with-rep-anthony-gonzalez",
+    "episode_title": "Congressman Anthony Gonzalez on Crypto Regulation, NFL Career, and Public Service",
+    "guest": "AnthonyGonzalez"
+  },
+  {
+    "claim": "Representing constituents and serving the national interest often align, contrary to the common view of constant conflict",
+    "context": "So the way I think of it is like, how closely do your values align with your voters' values? And for me, the answer is most of the time. So it's not hard, right? There are occasional moments when those things are at odds.",
+    "episode_id": "from-nfl-to-startup-coo-to-congressman-regulating-crypto-with-rep-anthony-gonzalez",
+    "episode_title": "Congressman Anthony Gonzalez on Crypto Regulation, NFL Career, and Public Service",
+    "guest": "AnthonyGonzalez"
+  },
+  {
+    "claim": "Existing exchanges with poor risk management and customer treatment were still highly profitable ('printing money') despite their flaws",
+    "context": "This is contrarian because one would expect poorly performing exchanges to lose customers and money, not generate significant profits due to high market inefficiencies and lack of competition",
+    "episode_id": "ftx-with-sam-bankman-fried-mario-gabriele",
+    "episode_title": "The Story of FTX",
+    "guest": "Sam Bankman-Fried"
+  },
+  {
+    "claim": "Problems in cryptocurrency exchanges would get worse over time, not better, as the market matured",
+    "context": "This is contrarian because most would assume competition and maturation would improve exchange quality, but Sam believed the structural issues would worsen as trading volumes increased",
+    "episode_id": "ftx-with-sam-bankman-fried-mario-gabriele",
+    "episode_title": "The Story of FTX",
+    "guest": "Sam Bankman-Fried"
+  },
+  {
+    "claim": "High margins in existing exchanges represented opportunity rather than a barrier to entry",
+    "context": "This is contrarian because high margins in established markets typically signal strong competition and barriers, but Sam viewed them as evidence of customer dissatisfaction and opening for better alternatives",
+    "episode_id": "ftx-with-sam-bankman-fried-mario-gabriele",
+    "episode_title": "The Story of FTX",
+    "guest": "Sam Bankman-Fried"
+  },
+  {
+    "claim": "Google Maps' impact rivals Instagram's despite receiving less popular discussion",
+    "context": "Ben notes that while Instagram gets more daily usage sessions, Google Maps' API powers countless apps making its influence equally significant",
+    "episode_id": "google-maps",
+    "episode_title": "Google Maps",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "The WhereTo acquisition was likely a small (<$50M) deal for four engineers",
+    "context": "Contrary to typical mega-acquisition narratives, WhereTo was purchased for an undisclosed amount believed to be relatively modest given the team size and timing",
+    "episode_id": "google-maps",
+    "episode_title": "Google Maps",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Larry Page's father pursued AI research in the 1960s when it was widely considered a waste of time in academia",
+    "context": "a lot of people thought specializing in AI was a waste of time because so many of the big theories from 30 years prior to that had been kind of disproven at that point",
+    "episode_id": "google-the-ai-company",
+    "episode_title": "Google, the AI company",
+    "guest": "Acquired - Google"
+  },
+  {
+    "claim": "Data compression is technically equivalent to understanding information",
+    "context": "if you can take a given piece of information and make it smaller, store it away, and then later reinstantiate it in its original form, the only way that you could possibly do that is if whatever force is acting on the data actually understands what it means",
+    "episode_id": "google-the-ai-company",
+    "episode_title": "Google, the AI company",
+    "guest": "Acquired - Google"
+  },
+  {
+    "claim": "Using consumer gaming GPUs (like NVIDIA cards) for serious AI research was a breakthrough approach",
+    "context": "what if we re-architected this stuff, not to run on CPUs but to run on a whole different class of computer chips that were by their very nature highly, highly, highly parallelized. video game graphics cards...That retail for $1,000...Yeah, it lasts at that point in time, a couple hundred bucks.",
+    "episode_id": "google-the-ai-company",
+    "episode_title": "Google, the AI company",
+    "guest": "Acquired - Google"
+  },
+  {
+    "claim": "Neural network research was considered heretical and backwater in academia during its early development",
+    "context": "neural networks were not a respected sub-tree of AI...it was effectively everyone thought disproven and certainly backwater",
+    "episode_id": "google-the-ai-company",
+    "episode_title": "Google, the AI company",
+    "guest": "Acquired - Google"
+  },
+  {
+    "claim": "Better search technology reduces user engagement on the search site, which was seen as detrimental by portals but actually creates greater long-term value.",
+    "context": "Portals like Excite believed keeping users on site increased ad revenue, but Google's approach of sending users to the best results built trust and usage frequency, ultimately leading to dominance.",
+    "episode_id": "google",
+    "episode_title": "",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Google's founders intended to build a company from the start, contrary to the myth that it was an accidental research project.",
+    "context": "Larry Page expressed a desire to start a company at age 12 and emphasized using business and entrepreneurship to make inventions real, showing early ambition beyond academia.",
+    "episode_id": "google",
+    "episode_title": "",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Rejecting manufacturing efficiencies can be a competitive advantage for luxury brands",
+    "context": "While most companies pursue efficiency through mechanization, Hermes maintains that their value comes specifically from non-mechanized, human craftsmanship that cannot be replicated at scale",
+    "episode_id": "hermes",
+    "episode_title": "Hermes",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "A brand can successfully 'own' a color in consumers' minds despite legal limitations",
+    "context": "Despite courts determining that you can't exclusively own a color like orange, Hermes has created such strong association with their specific shade that it functions as a proprietary brand asset",
+    "episode_id": "hermes",
+    "episode_title": "Hermes",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Luxury brands can thrive without prominent logos through 'quiet luxury'",
+    "context": "Contrary to the trend of conspicuous logo display, Hermes signals status through exceptional craftsmanship rather than visible branding, proving that subtlety can be more powerful than overt branding in luxury",
+    "episode_id": "hermes",
+    "episode_title": "Hermes",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Growth is not inherently good or virtuous for a business; it can actually be detrimental to core goals.",
+    "context": "Most businesses and content creators pursue growth as an unquestioned good, but they've realized that optimizing for growth alone would force them to change their format (shorter episodes, more frequency) in ways that would undermine what makes their show special.",
+    "episode_id": "holiday-special-2023",
+    "episode_title": "Season 13, Episode 5: The Season Finale and Holiday Special",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Doing fewer, higher-quality episodes is better than scaling up production, even when demand exists.",
+    "context": "Conventional wisdom in content creation is to scale up when you have an audience, but they've found that maintaining their boutique approach (one episode per month) allows them to maintain quality and enjoy their work more.",
+    "episode_id": "holiday-special-2023",
+    "episode_title": "Season 13, Episode 5: The Season Finale and Holiday Special",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Interview-based content (specials) is less valuable than their deep research-based main episodes.",
+    "context": "Many podcasts rely heavily on interviews as their main format, but they've data showing their interview episodes consistently underperform compared to their deeply researched narrative episodes.",
+    "episode_id": "holiday-special-2023",
+    "episode_title": "Season 13, Episode 5: The Season Finale and Holiday Special",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Value investing and growth investing are not opposing approaches but complementary points on a spectrum",
+    "context": "Traditional investing often treats these as mutually exclusive camps, but the discussion shows they represent different points on a continuum of investment approaches that should be viewed flexibly rather than as rigid categories.",
+    "episode_id": "howard-marks-andrew-marks-something-of-value",
+    "episode_title": "Something of Value",
+    "guest": "Howard Marks, Andrew Marks"
+  },
+  {
+    "claim": "Strategic losses can be appropriate for growth companies pursuing future value",
+    "context": "Traditional value investing emphasizes maximizing current profits and cash flow, but growth investing recognizes that accepting short-term losses through reinvestment can create greater long-term value, challenging the notion that all losses are inherently bad.",
+    "episode_id": "howard-marks-andrew-marks-something-of-value",
+    "episode_title": "Something of Value",
+    "guest": "Howard Marks, Andrew Marks"
+  },
+  {
+    "claim": "IKEA achieved global scale without external funding after its initial small loan",
+    "context": "Most capital-intensive retail businesses require ongoing external investment to scale, but IKEA grew solely through reinvented profits from early matchbox and pen sales, maintaining 100% founder ownership",
+    "episode_id": "ikea",
+    "episode_title": "IKEA",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "IPL is better structured than the NFL and is the most perfect sports league that exists",
+    "context": "Contrarian because the NFL is widely considered the gold standard of sports league structure, claiming IPL surpasses it challenges conventional wisdom",
+    "episode_id": "indian-premier-league-cricket",
+    "episode_title": "The Indian Premier League (IPL) Story",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "IPL functions as more than sports - it's a religion and unifying cultural force in India",
+    "context": "Contrarian because sports leagues are typically viewed as pure entertainment/business ventures, not as cultural or religious institutions with deep societal impact",
+    "episode_id": "indian-premier-league-cricket",
+    "episode_title": "The Indian Premier League (IPL) Story",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Product market fit and power should be considered simultaneously, not sequentially.",
+    "context": "Conventional wisdom suggests achieving product market fit first, then worrying about defensibility/power, but founders should consider both from the beginning.",
+    "episode_id": "interview-hamilton-helmer-chenyi-shi-on-how-to-build-an-aws-like-second-business",
+    "episode_title": "Understanding Transforming: How to Build a Second Multi-Billion Dollar Innovation",
+    "guest": "Hamilton Helmer, Chen Yixi"
+  },
+  {
+    "claim": "Counter-positioning power only works against incumbents, not against new entrants (wannabes).",
+    "context": "Many teach counter-positioning as a general defensive strategy, but it's specifically effective against established players who have incumbent problems to overcome, not against new competitors entering the space.",
+    "episode_id": "interview-hamilton-helmer-chenyi-shi-on-how-to-build-an-aws-like-second-business",
+    "episode_title": "Understanding Transforming: How to Build a Second Multi-Billion Dollar Innovation",
+    "guest": "Hamilton Helmer, Chen Yixi"
+  },
+  {
+    "claim": "The idea that 50% of profits come from non-original businesses challenges the assumption that companies mainly profit from their core innovation.",
+    "context": "Many assume tech companies' value primarily comes from their original product innovation (e.g., Google's search algorithm), but half of profits actually come from subsequent business lines.",
+    "episode_id": "interview-hamilton-helmer-chenyi-shi-on-how-to-build-an-aws-like-second-business",
+    "episode_title": "Understanding Transforming: How to Build a Second Multi-Billion Dollar Innovation",
+    "guest": "Hamilton Helmer, Chen Yixi"
+  },
+  {
+    "claim": "The biggest innovators often don't realize they're part of a major movement while they're building it",
+    "context": "Kevin didn't know the term 'Web 2.0' while building Digg, which later became seen as a defining Web 2.0 company",
+    "episode_id": "kevin-rose-from-web-20-to-web3",
+    "episode_title": "Kevin Rose on Web 2.0 Origins, Digg, and the Parallels to Web 3.0",
+    "guest": "KevinRose"
+  },
+  {
+    "claim": "Current skepticism about Web 3.0/NFTs/crypto mirrors early skepticism about Web 2.0 concepts like social voting",
+    "context": "Just as people doubted whether showing what you're into by voting on things would be big, people now doubt if NFTs are really collectible or if crypto will scale",
+    "episode_id": "kevin-rose-from-web-20-to-web3",
+    "episode_title": "Kevin Rose on Web 2.0 Origins, Digg, and the Parallels to Web 3.0",
+    "guest": "KevinRose"
+  },
+  {
+    "claim": "American technological and military superiority was not guaranteed after WWII, creating genuine existential fear",
+    "context": "You got to think back, this was a time where American superiority was not guaranteed. I think we have a reasonable amount of complacency today. Americans feel very secure.",
+    "episode_id": "lockheed-martin",
+    "episode_title": "Lockheed Martin",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "The U-2 being detectable by Soviet radar but uninterceptable was actually optimal for U.S. intelligence goals",
+    "context": "I actually think there may be military historians that understand this better than us, but I think this was actually an optimal outcome for the U.S. Because remember, just like you were saying, Ben, nobody actually wants to go to war here. The goal is for both sides to keep each other in check.",
+    "episode_id": "lockheed-martin",
+    "episode_title": "Lockheed Martin",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Hershey's chocolate has a sour note due to its production method, yet Americans consider it the standard chocolate flavor.",
+    "context": "Most Europeans find Hershey's chocolate disgusting, but Americans are accustomed because Hershey was first to market and set the regional taste preference.",
+    "episode_id": "mars-inc-the-chocolate-story",
+    "episode_title": "Fall 2024 Season Finale",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Forrest Mars conceived the Milky Way bar idea while in jail after posting illegal Camel cigarette advertisements, then called his estranged father for bail.",
+    "context": "It is surprising that a iconic candy bar originated from a jailhouse reunion and a malted milkshake idea rather than a formal R&D process.",
+    "episode_id": "mars-inc-the-chocolate-story",
+    "episode_title": "Fall 2024 Season Finale",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Mark Zuckerberg's repeated 'luck' in business outcomes stems from skill, not chance",
+    "context": "Adam D'Angelo's 2003 Friendster testimonial noted Mark 'gets way too lucky,' which he later reflected on as evidence of Zuckerberg's systematic ability to create favorable outcomes through preparation and positioning",
+    "episode_id": "meta",
+    "episode_title": "Facebook, the Mark Zuckerberg production",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Successful network expansion requires attacking strongest competitors first",
+    "context": "Contrary to conventional 'white space' wisdom, Facebook deliberately launched at Columbia (which had a competing social network) to test and prove superiority against the toughest opposition before expanding to easier markets",
+    "episode_id": "meta",
+    "episode_title": "Facebook, the Mark Zuckerberg production",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Early stage investments should be valued as options rather than using traditional DCF models with detailed financial projections",
+    "context": "Most investors attempt to value early stage companies with detailed five-year projections, but Michael argues this is inappropriate because early stage investments have asymmetric payoff profiles more like financial options where extreme outcomes dominate",
+    "episode_id": "michael-mauboussin-master-class-moats-skill-luck-decision-making-and-a-whole-lot-more",
+    "episode_title": "Expectations Investing, Measuring Moats, and Decision-Making with Michael Mobison",
+    "guest": "MichaelMobison"
+  },
+  {
+    "claim": "Stock prices reflect a probability distribution of potential outcomes rather than a single expected value",
+    "context": "Traditional valuation approaches seek to determine a single intrinsic value, but Michael contends that prices actually represent the market's probability-weighted average of many possible futures, making probabilistic thinking essential",
+    "episode_id": "michael-mauboussin-master-class-moats-skill-luck-decision-making-and-a-whole-lot-more",
+    "episode_title": "Expectations Investing, Measuring Moats, and Decision-Making with Michael Mobison",
+    "guest": "MichaelMobison"
+  },
+  {
+    "claim": "Intangible investments (R&D, branding, customer acquisition) now represent twice the investment of tangible assets for US public companies",
+    "context": "Traditional accounting and analysis focus heavily on tangible assets on the balance sheet, but Michael points out this misses the true scale of investment in value-creating intangibles that don't appear as assets",
+    "episode_id": "michael-mauboussin-master-class-moats-skill-luck-decision-making-and-a-whole-lot-more",
+    "episode_title": "Expectations Investing, Measuring Moats, and Decision-Making with Michael Mobison",
+    "guest": "MichaelMobison"
+  },
+  {
+    "claim": "Selling a functional computer for $400 was viable when industry standard minicomputers cost $120,000.",
+    "context": "This seemed impossible as the next cheapest computer was a DEC minicomputer at $120,000, making the Altair's price point revolutionary for accessibility and creating a new market.",
+    "episode_id": "microsoft-volume-i",
+    "episode_title": "Microsoft: The PC Era",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Nike's early success came from distributing others' products, not innovation",
+    "context": "Contrarian because Nike is perceived as an innovative brand, but initially they just resold Onitsuka/Tiger shoes without manufacturing anything themselves",
+    "episode_id": "nike",
+    "episode_title": "Nike: The Product vs Marketing Case Study",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Bowerman actively created the jogging market through his book, rather than it emerging organically",
+    "context": "Contrarian because fitness trends are often seen as cultural shifts, but here a coach's book directly created the market Nike later exploited",
+    "episode_id": "nike",
+    "episode_title": "Nike: The Product vs Marketing Case Study",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Maintaining near 100% debt-to-equity ratio was necessary for Nike's growth",
+    "context": "Contrarian because modern business advice warns against high leverage, but for Nike this extreme ratio was a growth necessity due to 1960s banking constraints limiting equity financing",
+    "episode_id": "nike",
+    "episode_title": "Nike: The Product vs Marketing Case Study",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "A black-and-white (actually black-and-green) display could succeed in the video game market despite industry expectations for color graphics.",
+    "context": "Internal Nintendo skepticism viewed this as a 'hopeless game' (Dame Game) since black-and-white was associated with 1960s technology, not the advanced graphical market of the 1980s.",
+    "episode_id": "nintendo-the-console-wars",
+    "episode_title": "Nintendo's Part 2: From Console Wars of the 90s Forward",
+    "guest": "Acquired - Nintendo"
+  },
+  {
+    "claim": "A puzzle game created by a Soviet programmer (Tetris) would become the killer app driving mass-market success for Nintendo's Game Boy.",
+    "context": "Tetris was not an obvious choice for a handheld gaming killer app, especially coming from the Soviet Union during the Cold War, and it appealed to adults rather than the expected child demographic.",
+    "episode_id": "nintendo-the-console-wars",
+    "episode_title": "Nintendo's Part 2: From Console Wars of the 90s Forward",
+    "guest": "Acquired - Nintendo"
+  },
+  {
+    "claim": "The video game industry surpassed Hollywood and music in revenue as early as the late 1970s, contradicting the belief that this is a recent phenomenon.",
+    "context": "Most people think gaming's cultural dominance is new, but arcade revenue alone exceeded movies and music combined by the end of the 70s.",
+    "episode_id": "nintendos-origins",
+    "episode_title": "Season 12 Episode 3",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Nintendo's early success was deeply tied to the Yakuza through playing card sales for illegal gambling parlors.",
+    "context": "While Nintendo is now seen as family-friendly, its origins relied on supplying cards to Yakuza-run casinos.",
+    "episode_id": "nintendos-origins",
+    "episode_title": "Season 12 Episode 3",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Not wearing 'serious business pants' is actually an advantage in business writing",
+    "context": "Most business writers adopt a formal tone, but Packy argues his whimsical, authentic voice is what makes Not Boring successful and scalable",
+    "episode_id": "not-boring-with-packy-mccormick",
+    "episode_title": "The Not Boring Story: How Packy McCormick Built a Media and Investment Empire",
+    "guest": "Packy McCormick"
+  },
+  {
+    "claim": "Aiming for 10% paid conversion is unrealistic for most content creators",
+    "context": "Industry standard is 2-3% conversion; aiming higher usually requires significantly gating free content which hurts growth",
+    "episode_id": "not-boring-with-packy-mccormick",
+    "episode_title": "The Not Boring Story: How Packy McCormick Built a Media and Investment Empire",
+    "guest": "Packy McCormick"
+  },
+  {
+    "claim": "A one-person media operation can be remarkably scalable",
+    "context": "Despite conventional wisdom that media requires large teams, Packy shows how a solo operation can scale through systems and authenticity",
+    "episode_id": "not-boring-with-packy-mccormick",
+    "episode_title": "The Not Boring Story: How Packy McCormick Built a Media and Investment Empire",
+    "guest": "Packy McCormick"
+  },
+  {
+    "claim": "Novo's WWII collaboration with Nazi Germany was ethically justified because it saved diabetic lives across Europe",
+    "context": "This challenges typical condemnation of Nazi collaborations by arguing life-saving drug production under occupation served a greater good despite the regime's atrocities",
+    "episode_id": "novo-nordisk-ozempic",
+    "episode_title": "The company behind these sensational diabetes and weight loss drugs, Ozempic and WeGoV: Novo Nordisk",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "The foundation ownership model that limits Scandinavian profits actually enables greater global impact through export revenue funding research",
+    "context": "Contrary to typical profit-maximization, this structure directs Scandinavia sales to humanitarian pricing while using global profits for R&D, creating sustainable innovation funding",
+    "episode_id": "novo-nordisk-ozempic",
+    "episode_title": "The company behind these sensational diabetes and weight loss drugs, Ozempic and WeGoV: Novo Nordisk",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Having 40+ direct reports works effectively when organized around missions rather than traditional hierarchy",
+    "context": "Most companies believe span of control should be limited (5-10 reports), but Jensen argues NVIDIA's mission-based structure enables wider spans because information flows quickly and leadership is based on expertise rather than positional authority",
+    "episode_id": "nvidia-ceo-jensen-huang",
+    "episode_title": "NVIDIA's Journey: From Graphics to AI Dominance",
+    "guest": "Jensen Huang"
+  },
+  {
+    "claim": "For many practical problems, understanding causality doesn't matter - only predictability is needed",
+    "context": "Traditional scientific approach emphasizes understanding causality, but Jensen argues that for applications like recommendation systems, weather prediction, or consumer behavior, accurate prediction is sufficient without needing to understand underlying causes",
+    "episode_id": "nvidia-ceo-jensen-huang",
+    "episode_title": "NVIDIA's Journey: From Graphics to AI Dominance",
+    "guest": "Jensen Huang"
+  },
+  {
+    "claim": "Jensen Huang's belief that 'My will to survive exceeds almost everybody else's will to kill me' reflects an extraordinary level of personal resilience that was critical to NVIDIA's survival",
+    "context": "This mindset helped NVIDIA persist through three separate near-bankruptcy situations where most founders would have given up, turning potential failures into learning opportunities",
+    "episode_id": "nvidia-part-i-the-gpu-company-1993-2006",
+    "episode_title": "Season 10, Episode 5: The Wild Story of NVIDIA's Founding to Its Rise in Prominence",
+    "guest": "Jensen Huang"
+  },
+  {
+    "claim": "Being first to market with an innovative product can create a strategic disadvantage if it locks you into obsolete technical standards",
+    "context": "NVIDIA's early choice of quadrilaterals over triangles for 3D graphics processing put them at a disadvantage when Microsoft standardized on triangles via Direct3D, forcing a painful pivot that nearly destroyed the company",
+    "episode_id": "nvidia-part-i-the-gpu-company-1993-2006",
+    "episode_title": "Season 10, Episode 5: The Wild Story of NVIDIA's Founding to Its Rise in Prominence",
+    "guest": "Jensen Huang"
+  },
+  {
+    "claim": "Giving away CUDA for free while selling hardware was a winning strategy despite prevailing belief that open models would win",
+    "context": "At the time, most experts believed open/w modular models (like Windows over Mac) would dominate, but NVIDIA's integrated approach proved superior for enabling new compute-intensive markets",
+    "episode_id": "nvidia-part-ii-the-machine-learning-company-2006-2022",
+    "episode_title": "NVIDIA: From Graphics Cards to AI Platform",
+    "guest": "Acquired - Nvidia Part II"
+  },
+  {
+    "claim": "The philosophy 'if you don't build it, they can't come' is more accurate than 'if we build it, they will come' for platform creation",
+    "context": "Most companies assume market demand will follow supply, but Jensen argued you must first enable the technical capability for demand to emerge in new markets like general-purpose GPU computing",
+    "episode_id": "nvidia-part-ii-the-machine-learning-company-2006-2022",
+    "episode_title": "NVIDIA: From Graphics Cards to AI Platform",
+    "guest": "Acquired - Nvidia Part II"
+  },
+  {
+    "claim": "Hiring a black, overweight woman for a prime-time talk show was a contrarian bet that succeeded by appealing to an underserved audience.",
+    "context": "Most stations would choose a conventional host; Dennis Swanson's decision to hire Oprah went against consensus and yielded massive ratings.",
+    "episode_id": "oprah-harpo-studios",
+    "episode_title": "Season 6, Episode 8: Oprah Winfrey and Harpo Studios",
+    "guest": "Oprah Winfrey"
+  },
+  {
+    "claim": "True power and wealth in media come from owning production, not just being on-screen talent.",
+    "context": "Many aspire to be stars; Oprah learned from Quincy Jones and Jeffrey Jacobs that ownership yields greater control and financial upside.",
+    "episode_id": "oprah-harpo-studios",
+    "episode_title": "Season 6, Episode 8: Oprah Winfrey and Harpo Studios",
+    "guest": "Oprah Winfrey"
+  },
+  {
+    "claim": "Increasing Peloton's bike price from $1,200 to $2,245 boosted sales by enhancing perceived product value",
+    "context": "Contradicts standard pricing theory where lower prices increase volume; here the higher price signaled premium quality and reduced churn",
+    "episode_id": "peloton",
+    "episode_title": "Peloton: Engineering the Post-COVID Comeback Story",
+    "guest": "Barry McCarthy"
+  },
+  {
+    "claim": "Physical mall stores were essential for Peloton's early growth despite the prevailing e-commerce trend",
+    "context": "Opposed to direct-to-consumer online-only strategy; hands-on experience was necessary to convey product value that couldn't be communicated digitally",
+    "episode_id": "peloton",
+    "episode_title": "Peloton: Engineering the Post-COVID Comeback Story",
+    "guest": "Barry McCarthy"
+  },
+  {
+    "claim": "Barry McCarthy's age (68) is a significant asset for his CEO role at Peloton rather than a liability",
+    "context": "Challenges Silicon Valley's youth bias; his extensive crisis management experience from Netflix and Spotify provides unique qualifications for leading a turnaround",
+    "episode_id": "peloton",
+    "episode_title": "Peloton: Engineering the Post-COVID Comeback Story",
+    "guest": "Barry McCarthy"
+  },
+  {
+    "claim": "Long shipping times can be acceptable in e-commerce when the experience is browse-driven and social.",
+    "context": "This contradicts the widespread belief that fast shipping (e.g., Amazon Prime) is essential for e-commerce success.",
+    "episode_id": "pinduoduo",
+    "episode_title": "Season 7, Episode 1 of Acquired",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "A marketplace can thrive with a 0.6% take rate, far below industry norms, by relying on volume and network effects.",
+    "context": "Most marketplaces assume they need 10-30% take rates to be profitable; Pinduoduo's ultra-low rate challenges that assumption.",
+    "episode_id": "pinduoduo",
+    "episode_title": "Season 7, Episode 1 of Acquired",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Platform power comes more from heterogeneity of preferences than from network effects alone",
+    "context": "While network effects are commonly cited as the source of platform power, the real determinant is how heterogeneous user preferences are - the more varied what users want, the slower the value curve diminishes with scale, allowing platforms to maintain power longer even in competitive markets",
+    "episode_id": "platforms-and-power-with-hamilton-helmer-and-chenyi-shi",
+    "episode_title": "Applying Seven Powers to Platform Businesses",
+    "guest": "Hamilton Helmer, Chen Yi"
+  },
+  {
+    "claim": "Ancient village matchmakers operated as platforms with the same fundamental economics as modern digital platforms like Uber or Airbnb",
+    "context": "Platforms are typically viewed as digital innovations, but the core intermediary function facilitating transactions has existed for thousands of years (e.g., matchmakers maintaining knowledge bases of eligible partners), demonstrating that the platform model's durability extends far beyond specific technologies",
+    "episode_id": "platforms-and-power-with-hamilton-helmer-and-chenyi-shi",
+    "episode_title": "Applying Seven Powers to Platform Businesses",
+    "guest": "Hamilton Helmer, Chen Yi"
+  },
+  {
+    "claim": "YouTube's power derives primarily from reducing search costs for viewers through accumulated behavioral data, not just from content volume",
+    "context": "While YouTube's dominance is often attributed to its vast content library, its real competitive advantage lies in reducing search costs through accumulated user behavior data (watch time, preferences) that competitors cannot easily replicate even with identical content libraries, making search friction a key barrier to entry",
+    "episode_id": "platforms-and-power-with-hamilton-helmer-and-chenyi-shi",
+    "episode_title": "Applying Seven Powers to Platform Businesses",
+    "guest": "Hamilton Helmer, Chen Yi"
+  },
+  {
+    "claim": "Cash transfers are more effective than traditional in-kind aid for poverty relief.",
+    "context": "While many assume providing goods like food or clothing is better, GiveDirectly's evidence shows cash lets families prioritize their own needs, leading to better outcomes.",
+    "episode_id": "podapalooza-announcement-intel",
+    "episode_title": "Intel: The Original Adaptation Pivot",
+    "guest": "Katie"
+  },
+  {
+    "claim": "The Porsche 911's naming resulted from trademark avoidance rather than internal engineering project sequencing.",
+    "context": "Contrary to the belief that Porsche model numbers reflect sequential projects, the 911 name came specifically to circumvent Peugeot's French trademark on 'X0X' naming patterns, not from an engineering project count.",
+    "episode_id": "porsche-with-doug-demuro",
+    "episode_title": "The Story of Porsche",
+    "guest": "Doug DeMuro"
+  },
+  {
+    "claim": "Spread spectrum technology, deemed impractical for WWII torpedo guidance due to technological limitations, became the foundation for modern wireless communications.",
+    "context": "Contrarian because the U.S. military abandoned it as infeasible with 1940s vacuum tube technology, but it later enabled efficient digital cellular networks when computing advanced, turning a wartime dead end into a telecom breakthrough.",
+    "episode_id": "qualcomm",
+    "episode_title": "Qualcomm: The Complete History and Strategy",
+    "guest": "Dave Mock"
+  },
+  {
+    "claim": "Qualcomm succeeded by licensing chip designs rather than building phones or networks, contrary to industry expectations that telecom success required vertical integration.",
+    "context": "Contrarian because most believed winning in telecom required owning phones, towers, and carrier relationships, but Qualcomm's fabless chip model proved more scalable, profitable, and defensible than vertically integrated approaches.",
+    "episode_id": "qualcomm",
+    "episode_title": "Qualcomm: The Complete History and Strategy",
+    "guest": "Dave Mock"
+  },
+  {
+    "claim": "Lack of initial vision can strengthen company adaptability",
+    "context": "Most startup lore emphasizes founder vision, but Rec Room's accidental origins created a culture more willing to pivot and experiment",
+    "episode_id": "rec-room-part-ii-with-ceo-nick-fajt",
+    "episode_title": "The Rec Room Story: Part Two",
+    "guest": "NickFite"
+  },
+  {
+    "claim": "VR limitations were ultimately beneficial for market expansion",
+    "context": "Conventionally seen as a setback, the VR market stall forced Rec Room to expand platforms, creating a larger addressable market",
+    "episode_id": "rec-room-part-ii-with-ceo-nick-fajt",
+    "episode_title": "The Rec Room Story: Part Two",
+    "guest": "NickFite"
+  },
+  {
+    "claim": "Infinite interaction flexibility > predefined actions for creative platforms",
+    "context": "Most games limit actions to predefined sets, but Rec Room found VR's natural flexibility enabled richer user creativity",
+    "episode_id": "rec-room-part-ii-with-ceo-nick-fajt",
+    "episode_title": "The Rec Room Story: Part Two",
+    "guest": "NickFite"
+  },
+  {
+    "claim": "Active investing can consistently beat the market, contradicting the efficient market hypothesis.",
+    "context": "Most academics and practitioners believe markets are efficient and persistent alpha is impossible; Renaissance's 66% annual returns before fees demonstrate otherwise.",
+    "episode_id": "renaissance-technologies",
+    "episode_title": "Renaissance Technologies: The Medallion Fund",
+    "guest": "Greg Zuckerman"
+  },
+  {
+    "claim": "Being the smartest person in the room is less important than having good taste in choosing what to work on.",
+    "context": "Jim Simons acknowledged he was not the top mathematician but succeeded by identifying which problems were worth solving, challenging the notion that raw IQ alone drives success in quantitative fields.",
+    "episode_id": "renaissance-technologies",
+    "episode_title": "Renaissance Technologies: The Medallion Fund",
+    "guest": "Greg Zuckerman"
+  },
+  {
+    "claim": "Fundamental analysis is unnecessary for successful investing; statistical patterns in price data alone can generate alpha.",
+    "context": "Renaissance ignores fundamentals like revenues, profits, and CEO quality, relying solely on statistical signal processing, which contradicts traditional investing wisdom that intrinsic value drives returns.",
+    "episode_id": "renaissance-technologies",
+    "episode_title": "Renaissance Technologies: The Medallion Fund",
+    "guest": "Greg Zuckerman"
+  },
+  {
+    "claim": "Rolex achieves luxury status while selling high volume (over 1M units/year)",
+    "context": "Contrary to typical luxury brands that restrict supply (e.g., Hermes Birkin), Rolex maintains top-tier luxury perception while selling over a million watches annually at ~$13k average price",
+    "episode_id": "rolex",
+    "episode_title": "Rolex",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Early wristwatch innovation failed due to premature market timing despite correct vision",
+    "context": "Hans Rolex's Boer War-era wristwatch investment was ahead of market demand; the innovation only succeeded after WWI created genuine need for accurate wristwatches, showing that being 'right too early' is indistinguishable from being wrong",
+    "episode_id": "rolex",
+    "episode_title": "Rolex",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Lack of money was actually an advantage for Zappos' success",
+    "context": "Contrary to startup convention that more funding is better, Alfred argues Zappos' early financial constraints forced unit profitability from day one, which contributed to long-term success",
+    "episode_id": "season-2-episode-1-zappos-with-alfred-lin",
+    "episode_title": "Season 2, Episode 1 of Acquired - Zappos",
+    "guest": "Alfred Lin"
+  },
+  {
+    "claim": "Decentralized organizations are more innovative than centralized ones",
+    "context": "Challenges the assumption that centralization improves business outcomes, arguing that decentralized ecosystems foster innovation by avoiding decision-making bottlenecks",
+    "episode_id": "season-2-episode-1-zappos-with-alfred-lin",
+    "episode_title": "Season 2, Episode 1 of Acquired - Zappos",
+    "guest": "Alfred Lin"
+  },
+  {
+    "claim": "Competing with deep-pocketed rivals can help develop the overall market",
+    "context": "Contrary to fear of giant competitors, Alfred suggests Amazon's investment in the shoe market actually helped grow the entire category, benefiting Zappos too through market expansion",
+    "episode_id": "season-2-episode-1-zappos-with-alfred-lin",
+    "episode_title": "Season 2, Episode 1 of Acquired - Zappos",
+    "guest": "Alfred Lin"
+  },
+  {
+    "claim": "The shadow market of informal friend/family dog sitting was actually the primary market, not just a small addition to the commercial kennel market",
+    "context": "Most assumed the friends/family segment was just 'gravy on top' of the commercial market, but it turned out to be 10x larger - 'the entire cake' rather than just garnish",
+    "episode_id": "season-2-episode-10-the-rover-dogvacay-merger-with-rover-ceo-aaron-easterly",
+    "episode_title": "Rover.com and their merger with Dog Vacay to consolidate the grand rivals of the dog-sitting wars",
+    "guest": "Aaron Easterly"
+  },
+  {
+    "claim": "Economies of scale in dog-sitting marketplaces come from data/backend optimization, not pure scale like in Uber or Airbnb",
+    "context": "Unlike businesses where scale naturally creates benefits (more drivers = shorter wait times), in this business 'most of the economies of scale... weren't going to come from just pure scale. It was going to come from the use of data on the back end'",
+    "episode_id": "season-2-episode-10-the-rover-dogvacay-merger-with-rover-ceo-aaron-easterly",
+    "episode_title": "Rover.com and their merger with Dog Vacay to consolidate the grand rivals of the dog-sitting wars",
+    "guest": "Aaron Easterly"
+  },
+  {
+    "claim": "Post-merger, it's better to maintain a single platform/backend rather than preserving separate brands",
+    "context": "Despite emotional attachment to brands, they chose 'hard cut over, go to the Rover platform' because maintaining two backends would have been 'a disaster to lose two years in that type of integration'",
+    "episode_id": "season-2-episode-10-the-rover-dogvacay-merger-with-rover-ceo-aaron-easterly",
+    "episode_title": "Rover.com and their merger with Dog Vacay to consolidate the grand rivals of the dog-sitting wars",
+    "guest": "Aaron Easterly"
+  },
+  {
+    "claim": "Setting specific fundraising terms and amounts rather than deferring to VCs",
+    "context": "Contrary to common advice where founders ask VCs how much to raise and on what terms, Against Gravity determined their own raise amount ($4M) and terms upfront",
+    "episode_id": "season-2-episode-2-raising-a-seed-round-with-against-gravity-ceo-nick-fajt",
+    "episode_title": "Against Gravity's Seed Round: Building Rec Room in Early VR",
+    "guest": "Nick Feit"
+  },
+  {
+    "claim": "Explicitly telling investors VR market would take years to develop",
+    "context": "Contrarian because most startups exaggerate near-term potential to secure funding, but Against Gravity told investors they were in the 'preseason of VR' with regular season 'not even starting for like another two years'",
+    "episode_id": "season-2-episode-2-raising-a-seed-round-with-against-gravity-ceo-nick-fajt",
+    "episode_title": "Against Gravity's Seed Round: Building Rec Room in Early VR",
+    "guest": "Nick Feit"
+  },
+  {
+    "claim": "Thermostats could be the next major technology platform after smartphones",
+    "context": "Most observers thought thermostats were too mundane for innovation, but Nest proved home automation could become the next computing platform",
+    "episode_id": "season-2-episode-3-nest",
+    "episode_title": "Google's 2014 acquisition of Nest",
+    "guest": "Tony Fadell, Matt Rogers"
+  },
+  {
+    "claim": "Public criticism of your startup is a positive sign of traction",
+    "context": "If people are making fun of your startup, take it as a compliment - it means they care enough to notice and engage with your idea",
+    "episode_id": "season-2-episode-3-nest",
+    "episode_title": "Google's 2014 acquisition of Nest",
+    "guest": "Tony Fadell, Matt Rogers"
+  },
+  {
+    "claim": "Acquiring a non-technology asset management firm (Fortress) was a strategic move for a technology-focused Vision Fund.",
+    "context": "Contrarian because Fortress was seen as unrelated to SoftBank's technology investment goals, but provided essential management fee infrastructure.",
+    "episode_id": "season-2-episode-4-softbank-fortress-and-the-vision-fund",
+    "episode_title": "Season 2, Episode 4: SoftBank's Vision Fund and the Fortress Acquisition",
+    "guest": "Acquired - Season 2, Episode 4"
+  },
+  {
+    "claim": "The Vision Fund's extraordinarily long time horizon (12-14 years) is an advantage rather than a limitation.",
+    "context": "Contrarian because conventional wisdom favors shorter-term funds, but SoftBank argues this enables deeper value creation.",
+    "episode_id": "season-2-episode-4-softbank-fortress-and-the-vision-fund",
+    "episode_title": "Season 2, Episode 4: SoftBank's Vision Fund and the Fortress Acquisition",
+    "guest": "Acquired - Season 2, Episode 4"
+  },
+  {
+    "claim": "Raising fewer funding rounds with minimal dilution can lead to better founder outcomes than following standard VC advice.",
+    "context": "While typical startups sell 20-30% per round, Dropbox sold only 6% in its Series B and retained 25% founder ownership at IPO, contrary to conventional dilution expectations.",
+    "episode_id": "season-2-episode-5-the-dropbox-ipo",
+    "episode_title": "Episode Two, Season Five: Dropbox IPO Analysis",
+    "guest": "Acquired - Season 2, Episode 5"
+  },
+  {
+    "claim": "Being cash-flow positive early allowed Dropbox to resist pressure to aggressively monetize consumers and avoid missteps.",
+    "context": "Despite massive funding, Dropbox remained lean and profitable, enabling them to wait for the right moment to expand rather than forcing premature monetization.",
+    "episode_id": "season-2-episode-5-the-dropbox-ipo",
+    "episode_title": "Episode Two, Season Five: Dropbox IPO Analysis",
+    "guest": "Acquired - Season 2, Episode 5"
+  },
+  {
+    "claim": "Spotify's direct listing still incurred substantial bank fees ($44-50M) similar to traditional IPOs, challenging the cost-saving narrative of direct listings.",
+    "context": "Direct listings are often promoted as cheaper alternatives to IPOs by avoiding underwriting fees, but Spotify paid comparable amounts for advisory services to stabilize trading and craft messaging.",
+    "episode_id": "season-2-episode-6-spotifys-direct-listing",
+    "episode_title": "Spotify and their direct listing",
+    "guest": "Acquired - Season 2, Episode 6"
+  },
+  {
+    "claim": "The music industry's initial resistance to streaming misunderstood how aligning artist compensation with streams (not downloads) would ultimately increase total engagement and payouts.",
+    "context": "Labels feared streaming would reduce revenue per play, but Spotify demonstrated that improved user experience from streaming led to higher overall listening volumes, benefiting artists through increased stream counts despite lower per-stream rates.",
+    "episode_id": "season-2-episode-6-spotifys-direct-listing",
+    "episode_title": "Spotify and their direct listing",
+    "guest": "Acquired - Season 2, Episode 6"
+  },
+  {
+    "claim": "Bill Gates initially believed presentation software should be a feature of Microsoft Word, not a standalone product.",
+    "context": "This was contrarian because Jeff Rakes had to convince Gates that presentations represented a distinct market need requiring a dedicated product, challenging Gates' initial vision of simply adding outline printing to Word.",
+    "episode_id": "season-2-episode-7-powerpoint",
+    "episode_title": "Microsoft's 1987 Acquisition of Forethought Incorporated (PowerPoint)",
+    "guest": "Bob Gaskins"
+  },
+  {
+    "claim": "Elon Musk's role at Tesla extended far beyond financing to include deep involvement in product design and engineering decisions",
+    "context": "Musk objected to being portrayed as merely an early investor, stating his influence ran 'from the headlights to the styling to the door sill to the trunk' and predated Tesla by a decade",
+    "episode_id": "season-3-episode-1-tesla",
+    "episode_title": "Tesla: Complete History and Analysis",
+    "guest": "Acquired - Season 3, Episode 1"
+  },
+  {
+    "claim": "Launching with an expensive electric sports car (Roadster) was strategically correct despite conventional wisdom favoring practical, affordable EVs",
+    "context": "While observers expected Tesla to follow the Prius model of practical electric vehicles, Musk believed a high-performance sports car was necessary to demonstrate EV potential and create market desirability",
+    "episode_id": "season-3-episode-1-tesla",
+    "episode_title": "Tesla: Complete History and Analysis",
+    "guest": "Acquired - Season 3, Episode 1"
+  },
+  {
+    "claim": "Tesla's decision to design and manufacture most vehicle subsystems in-house was necessary despite lacking automotive industry experience",
+    "context": "Conventional startup wisdom would suggest partnering with established auto suppliers (fabless approach), but Tesla found they needed to design and build over 100 subsystems themselves due to constant design changes and integration requirements",
+    "episode_id": "season-3-episode-1-tesla",
+    "episode_title": "Tesla: Complete History and Analysis",
+    "guest": "Acquired - Season 3, Episode 1"
+  },
+  {
+    "claim": "Tencent Music's main revenue comes from selling virtual GIFs for tipping entertainers, not from music streaming.",
+    "context": "This contrasts with the typical music streaming model where revenue comes from subscriptions or ads, highlighting an unconventional monetization approach.",
+    "episode_id": "season-3-episode-10-tencent",
+    "episode_title": "Tencent",
+    "guest": "Acquired - Season 3, Episode 10"
+  },
+  {
+    "claim": "Successful product development can involve cloning foreign ideas as long as they are adapted to the local market.",
+    "context": "This challenges the notion that innovation requires original ideas, showing that adaptation and localization can be a viable strategy.",
+    "episode_id": "season-3-episode-10-tencent",
+    "episode_title": "Tencent",
+    "guest": "Acquired - Season 3, Episode 10"
+  },
+  {
+    "claim": "In China tech, success comes from capitalizing on clear trends rather than pursuing disruptive, unknown ideas.",
+    "context": "Contrasts with Silicon Valley's emphasis on disruptive innovations that no one sees coming; in China, executing on proven trends like social, e-commerce, and mobile is prioritized.",
+    "episode_id": "season-3-episode-2-the-xiaomi-ipo",
+    "episode_title": "Xiaomi",
+    "guest": "Hans Tung, Zara Zhang"
+  },
+  {
+    "claim": "China's tech growth is driven by meritocracy and execution, not government subsidies.",
+    "context": "Despite perceptions of state support, Xiaomi's rise came from pure execution without subsidies, grants, or government help.",
+    "episode_id": "season-3-episode-2-the-xiaomi-ipo",
+    "episode_title": "Xiaomi",
+    "guest": "Hans Tung, Zara Zhang"
+  },
+  {
+    "claim": "Supporting multiple voice assistants provides value through customer option value",
+    "context": "Contrary to typical tech strategy of creating ecosystem lock-in to increase switching costs",
+    "episode_id": "season-3-episode-3-the-sonos-ipo",
+    "episode_title": "Sonos IPO",
+    "guest": "Acquired - Season 3, Episode 3"
+  },
+  {
+    "claim": "Delaying Spotify Connect integration was justified despite potential growth loss",
+    "context": "Goes against conventional wisdom of always prioritizing platform integration when possible",
+    "episode_id": "season-3-episode-3-the-sonos-ipo",
+    "episode_title": "Sonos IPO",
+    "guest": "Acquired - Season 3, Episode 3"
+  },
+  {
+    "claim": "Social media engagement doesn't translate to financial benefit for journalists",
+    "context": "Contrary to the belief that building large followings on platforms like Twitter or Facebook helps journalists monetize their work, Kara found these platforms primarily benefited themselves without providing meaningful revenue to creators",
+    "episode_id": "season-3-episode-4-recode-with-kara-swisher",
+    "episode_title": "The Acquisition of Recode by Vox Media",
+    "guest": "Kara Swisher"
+  },
+  {
+    "claim": "Traditional media companies misunderstood the internet as a passing fad",
+    "context": "While many assumed established media would naturally adapt to and benefit from the internet, companies like News Corp viewed it as something temporary that would 'go away' rather than a fundamental shift requiring integration",
+    "episode_id": "season-3-episode-4-recode-with-kara-swisher",
+    "episode_title": "The Acquisition of Recode by Vox Media",
+    "guest": "Kara Swisher"
+  },
+  {
+    "claim": "Alibaba is not an e-commerce company but an enabler of others' e-commerce.",
+    "context": "Contradicts the surface-level perception of Alibaba as China's equivalent to Amazon or eBay; Jack Ma insisted they only facilitate business for others.",
+    "episode_id": "season-3-episode-5-alibaba",
+    "episode_title": "Alibaba: From Translation Agency to E-commerce Giant",
+    "guest": "Acquired - Season 3, Episode 5"
+  },
+  {
+    "claim": "Alibaba's initial zero-revenue model (no transaction fees) was viable and strategic.",
+    "context": "Most marketplaces rely on transaction fees, but Alibaba succeeded in China by charging for visibility/promotion instead, aligning with local business expectations.",
+    "episode_id": "season-3-episode-5-alibaba",
+    "episode_title": "Alibaba: From Translation Agency to E-commerce Giant",
+    "guest": "Acquired - Season 3, Episode 5"
+  },
+  {
+    "claim": "Focusing on small businesses ('shrimp') rather than large enterprises was Alibaba's core strategy.",
+    "context": "Contrary to typical B2B platforms targeting big clients, Alibaba intentionally served tiny vendors, inspired by the Bubba Gump shrimp business metaphor.",
+    "episode_id": "season-3-episode-5-alibaba",
+    "episode_title": "Alibaba: From Translation Agency to E-commerce Giant",
+    "guest": "Acquired - Season 3, Episode 5"
+  },
+  {
+    "claim": "Raising less capital at lower valuations can lead to better founder outcomes than pursuing high-valuation funding rounds.",
+    "context": "This contradicts startup culture's celebration of high valuations and large funding rounds, as excessive dilution can leave founders with less absolute wealth despite a higher headline exit value.",
+    "episode_id": "season-3-episode-6-behance-with-scott-belsky",
+    "episode_title": "Adobe Systems' 2012 Acquisition of Behance",
+    "guest": "Scott Belsky"
+  },
+  {
+    "claim": "Behance succeeded by deliberately avoiding inspirational language and focusing solely on organizing existing creative work.",
+    "context": "This goes against typical creative platforms that emphasize inspiration and creativity, but Behance found professionals valued organization and attribution more than inspiration.",
+    "episode_id": "season-3-episode-6-behance-with-scott-belsky",
+    "episode_title": "Adobe Systems' 2012 Acquisition of Behance",
+    "guest": "Scott Belsky"
+  },
+  {
+    "claim": "ESPN created the March Madness phenomenon rather than merely reporting on it.",
+    "context": "The term 'March Madness' and the national obsession with the NCAA tournament were largely driven by ESPN's broadcasting starting in 1980, not pre-existing cultural demand.",
+    "episode_id": "season-4-episode-1-espn",
+    "episode_title": "ESPN",
+    "guest": "Acquired - Season 4, Episode 1"
+  },
+  {
+    "claim": "Making cable operators pay ESPN (rather than ESPN paying them) was a radical but necessary innovation.",
+    "context": "Conventionally, TV networks paid distributors for channel carriage; ESPN proved their content was so valuable that distributors would pay premium fees to carry it, flipping the industry economics.",
+    "episode_id": "season-4-episode-1-espn",
+    "episode_title": "ESPN",
+    "guest": "Acquired - Season 4, Episode 1"
+  },
+  {
+    "claim": "Intel's refusal to supply Acorn with the 80286 processor was one of the worst business decisions in history.",
+    "context": "Intel dismissed Acorn as a 'little PC company' and declined to sell them processors, which led Acorn to develop its own ARM architecture that eventually powered the majority of smartphones and embedded devices.",
+    "episode_id": "season-4-episode-2-arm-softbank",
+    "episode_title": "SoftBank's $32 billion purchase of Arm Holdings",
+    "guest": "Acquired - Season 4, Episode 2"
+  },
+  {
+    "claim": "The ARM design was 'worse in every way' yet still outperformed competitors due to the 80/20 rule.",
+    "context": "The ARM processor could only execute about 80% of the instructions that complex instruction set chips could, but it executed those instructions in one clock cycle instead of multiple, delivering better real-world performance for most tasks.",
+    "episode_id": "season-4-episode-2-arm-softbank",
+    "episode_title": "SoftBank's $32 billion purchase of Arm Holdings",
+    "guest": "Acquired - Season 4, Episode 2"
+  },
+  {
+    "claim": "Instagram didn't need to make money immediately after acquisition, contrary to typical post-acquisition pressure",
+    "context": "Most acquisitions pressure startups to monetize quickly, but they had the luxury to wait and be thoughtful: 'We were in the advantageous position, as I mentioned earlier, of not having to make money, meaning we didn't have to pay the bills. So we could take our time and move slowly and be really thoughtful.'",
+    "episode_id": "season-4-episode-3-instagram-revisited-with-emily-white",
+    "episode_title": "Building Instagram's Business Model After Facebook's Acquisition",
+    "guest": "Emily White"
+  },
+  {
+    "claim": "Broad targeting was more effective than micro-targeting for their initial Instagram ad strategy",
+    "context": "Conventional wisdom in digital advertising favors micro-targeting, but they found broad targeting worked better for brand advertising: 'Targeting tends to be really important in direct response advertising and less important in brand advertising because you're going for the bigger, broader base.'",
+    "episode_id": "season-4-episode-3-instagram-revisited-with-emily-white",
+    "episode_title": "Building Instagram's Business Model After Facebook's Acquisition",
+    "guest": "Emily White"
+  },
+  {
+    "claim": "Maintaining a separate identity was more important than full integration post-acquisition",
+    "context": "Most acquisitions push for full integration to realize synergies, but they prioritized preserving Instagram's unique culture: 'We really understood what Instagram's voice was and the importance of maintaining a separate identity.'",
+    "episode_id": "season-4-episode-3-instagram-revisited-with-emily-white",
+    "episode_title": "Building Instagram's Business Model After Facebook's Acquisition",
+    "guest": "Emily White"
+  },
+  {
+    "claim": "Early video games like Pong were analog, not digital",
+    "context": "Most historical accounts emphasize digital origins, but Pong used analog RC time constants for gameplay mechanics, challenging the assumption that early video games were purely digital",
+    "episode_id": "season-5-episode-5-atari-with-nolan-bushnell",
+    "episode_title": "Atari",
+    "guest": "Nolan Bushnell"
+  },
+  {
+    "claim": "Atari implemented equal pay for equal work in the 1970s, ahead of Silicon Valley norms",
+    "context": "1970s Silicon Valley wasn't known for gender pay equality, but Atari's company manifesto predated widespread adoption of such practices in the tech industry",
+    "episode_id": "season-5-episode-5-atari-with-nolan-bushnell",
+    "episode_title": "Atari",
+    "guest": "Nolan Bushnell"
+  },
+  {
+    "claim": "Achieving 28 inventory turns per year in a 1970s hardware startup was exceptional (comparable to modern Amazon)",
+    "context": "Such inventory efficiency is rare even today for physical products, let alone 1970s semiconductor-based goods, defying expectations for hardware startups of that era",
+    "episode_id": "season-5-episode-5-atari-with-nolan-bushnell",
+    "episode_title": "Atari",
+    "guest": "Nolan Bushnell"
+  },
+  {
+    "claim": "Don Valentine believed he could invest in companies with mediocre founding teams because 'you can augment management,' contrary to the prevailing VC belief that team quality was paramount.",
+    "context": "In the 1970s, most early VCs considered the founding team the most critical investment criterion, but Don argued that large market opportunities could overcome team deficiencies through strategic hiring and management augmentation, making market size the primary filter.",
+    "episode_id": "sequoia-capital-part-1",
+    "episode_title": "Sequoia Capital: The Early Years (Part 1)",
+    "guest": "DonValentine"
+  },
+  {
+    "claim": "Don's approach of validating market applications before committing engineering resources was inverted relative to how most technology companies operated at the time.",
+    "context": "Technology firms typically developed products based on engineering capabilities then sought markets for them; Don reversed this by first identifying market needs and applications through customer engagement, then guiding product development to meet those validated demands.",
+    "episode_id": "sequoia-capital-part-1",
+    "episode_title": "Sequoia Capital: The Early Years (Part 1)",
+    "guest": "DonValentine"
+  },
+  {
+    "claim": "It's better to be the #2 firm rather than #1 because #1 gets sniped at from behind",
+    "context": "Sometimes you don't want to be number one because then there's people sniping at you from behind... I'm perfectly happy to be in two... It's better to be two.",
+    "episode_id": "sequoia-capital-part-ii-with-doug-leone",
+    "episode_title": "Season 6, Episode 2 of Acquired - Part two of the Sequoia capital story",
+    "guest": "Doug Leone"
+  },
+  {
+    "claim": "Success is a drug that makes investors lazy and less hardworking over time",
+    "context": "Success is a drug. And you can't fall prey to that. We've had investors here that have been successful, made some money and didn't work as hard.",
+    "episode_id": "sequoia-capital-part-ii-with-doug-leone",
+    "episode_title": "Season 6, Episode 2 of Acquired - Part two of the Sequoia capital story",
+    "guest": "Doug Leone"
+  },
+  {
+    "claim": "Past success markers like IPO posters can be detrimental to future performance",
+    "context": "It's interesting that you talk about how it's a negative, all the previous success... Look at this room. Barron. No posters in this room.",
+    "episode_id": "sequoia-capital-part-ii-with-doug-leone",
+    "episode_title": "Season 6, Episode 2 of Acquired - Part two of the Sequoia capital story",
+    "guest": "Doug Leone"
+  },
+  {
+    "claim": "You don't have to be the smartest person to succeed; collecting and applying information matters more than raw intelligence",
+    "context": "This contradicts the common belief that intelligence is the primary determinant of success, suggesting instead that information gathering and application can compensate for or exceed cognitive advantages",
+    "episode_id": "sessions-david-senra-founders-podcast",
+    "episode_title": "Acquired Sessions with David Senra",
+    "guest": "David Senra"
+  },
+  {
+    "claim": "When studying historical figures, extracting ideas is more valuable than verifying every factual detail",
+    "context": "This opposes traditional historical research which emphasizes factual accuracy, arguing that for practical application, the lessons from a 'clean narrative' matter more than exhaustive fact-checking",
+    "episode_id": "sessions-david-senra-founders-podcast",
+    "episode_title": "Acquired Sessions with David Senra",
+    "guest": "David Senra"
+  },
+  {
+    "claim": "Sega Japanese management's reluctance to invest heavily in home consoles was rational, not foolish",
+    "context": "Contrasts with narrative that Sega was dumb; shows they were protecting highly profitable arcade business where they had structural advantages and questioned the wisdom of risking arcade profits for uncertain console returns",
+    "episode_id": "short-the-death-of-sega",
+    "episode_title": "The Death of Sega",
+    "guest": "Acquired - Short"
+  },
+  {
+    "claim": "The surprise Saturn launch was a logical (if flawed) competitive response to the Sony threat",
+    "context": "Contrasts with view that it was purely idiotic panic; frames it as reasonable attempt to preempt Sony given arcade market pressures and internal belief they needed 'anything to stave off this apocalypse'",
+    "episode_id": "short-the-death-of-sega",
+    "episode_title": "The Death of Sega",
+    "guest": "Acquired - Short"
+  },
+  {
+    "claim": "Microsoft Teams' reported user numbers significantly overstate its actual usage as a collaboration tool",
+    "context": "Many Teams users only encounter it as a launcher for Office 365 and don't use it as their primary communication platform, making direct user count comparisons with Slack misleading",
+    "episode_id": "slack-salesforce-emergency-pod-with-packy-mccormick-of-not-boring",
+    "episode_title": "Emergency Pod: Slack Acquisition by Salesforce",
+    "guest": "Paki McCormick"
+  },
+  {
+    "claim": "The biggest long-term threat to Slack isn't Microsoft Teams but collaboration features being built directly into specialized productivity applications",
+    "context": "While most analysts focus on Teams as Slack's competitor, the real threat is that apps like Figma, Notion, and Ironclad are incorporating chat/collaboration features, reducing the need for a separate communication hub",
+    "episode_id": "slack-salesforce-emergency-pod-with-packy-mccormick-of-not-boring",
+    "episode_title": "Emergency Pod: Slack Acquisition by Salesforce",
+    "guest": "Paki McCormick"
+  },
+  {
+    "claim": "Appointing a classically trained musician (opera singer/conductor) to lead a major recorded music joint venture was a strategic masterstroke.",
+    "context": "Contrarian because conventional wisdom would favor business or finance executives for such roles, yet Norio Oga's musical expertise drove CBS Sony Records to become a massive cash cow for both Sony and CBS.",
+    "episode_id": "sony",
+    "episode_title": "Sony Corporation",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Elon believed he could buy an intercontinental ballistic missile from Russia for $8 million when market price was $65 million+",
+    "context": "This was contrarian because he vastly underestimated costs by an order of magnitude, yet proceeded anyway based on incomplete information about post-Soviet arms markets",
+    "episode_id": "spacex",
+    "episode_title": "SpaceX",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "SpaceX's launch services business would fund Mars colonization ambitions rather than relying solely on investor capital",
+    "context": "This was contrarian because most space startups depended on continuous funding, but SpaceX inverted the model by using profitable launch contracts to subsidize long-term R&D",
+    "episode_id": "spacex",
+    "episode_title": "SpaceX",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Vertical integration (making 90%+ of rockets in-house) would succeed in aerospace despite industry reliance on specialized contractors",
+    "context": "This was contrarian because aerospace had operated for decades with complex supplier networks, yet SpaceX bet that bringing production in-house would overcome the industry's 'exponential GNA' cost problem",
+    "episode_id": "spacex",
+    "episode_title": "SpaceX",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "The environmental impact of ultra-fast fashion models like Shein is not yet a central consideration in their business success",
+    "context": "While Shein achieves tremendous success with 5-day design-to-ship cycles and $10 billion revenue, Ying notes 'I don't think the environmental impact is probably fully baked into it. And I'm personally not a fan of the model,' suggesting sustainability concerns are secondary to growth and efficiency metrics.",
+    "episode_id": "special-2021-china-tech-trends-with-tech-buzz-china",
+    "episode_title": "Trends in 2021 for China Tech",
+    "guest": "Ray Ma, Ying Liu"
+  },
+  {
+    "claim": "In China's saturated domestic markets, expanding overseas can be less competitive than operating domestically despite lacking native advantages",
+    "context": "As discussed regarding pricing pressures: 'when someone like Xiaomi enters the same market, then they'll kind of push all of the prices down to something like 5%. And all of the other players will die. So this is kind of another case of like the market in China is so saturated in many categories that some people think it's less vicious to try to sell overseas, even though they don't have the native competitive advantage.'",
+    "episode_id": "special-2021-china-tech-trends-with-tech-buzz-china",
+    "episode_title": "Trends in 2021 for China Tech",
+    "guest": "Ray Ma, Ying Liu"
+  },
+  {
+    "claim": "Charging money early and focusing on profitability is a smarter approach than pursuing growth at all costs",
+    "context": "This contrasts with the typical YC/VC mindset that prioritizes growth over profitability, where companies that weren't growing fast enough were considered failures.",
+    "episode_id": "special-acquired-x-indie-hackers",
+    "episode_title": "Crossover Episode with IndieHackers",
+    "guest": "Cortland Allen"
+  },
+  {
+    "claim": "The collective impact of many small businesses can exceed that of a few giant companies",
+    "context": "This challenges the typical focus on 'unicorn' companies and highlights that widespread small-scale entrepreneurship can create greater economic impact than a few large corporations.",
+    "episode_id": "special-acquired-x-indie-hackers",
+    "episode_title": "Crossover Episode with IndieHackers",
+    "guest": "Cortland Allen"
+  },
+  {
+    "claim": "Internet companies can be successfully revived after failure",
+    "context": "Most people believe internet companies don't get revived ('don't touch it with a 10-foot pole. Internet companies don't get revived. That's not really a thing.'), but Sean successfully revived Bebo by acquiring it from bankruptcy and building something new with the assets",
+    "episode_id": "special-acquired-x-my-first-million",
+    "episode_title": "Crossover episode between Acquired and My First Million",
+    "guest": "Sean Puri"
+  },
+  {
+    "claim": "The legal right to sue a previous owner can be more valuable than the business itself",
+    "context": "In the Bebo acquisition, the asset that turned out to be most valuable was the legal right to sue the previous owner, which resulted in a multi-million dollar settlement, while the obvious assets (email list, domain) were less valuable than expected",
+    "episode_id": "special-acquired-x-my-first-million",
+    "episode_title": "Crossover episode between Acquired and My First Million",
+    "guest": "Sean Puri"
+  },
+  {
+    "claim": "Bezos' claim that he doesn't pay attention to competition is theater; he actively studies and responds to competitors",
+    "context": "Despite saying 'we don't pay attention to the competition,' Bezos actively studies competitors like Flipkart and responds with initiatives like Big Billion Day and Prime Now when he sees threats",
+    "episode_id": "special-amazon-unbound-with-brad-stone",
+    "episode_title": "Amazon Unbound book club discussion",
+    "guest": "BradStone"
+  },
+  {
+    "claim": "Amazon's marketplace changes that overwhelmed Western sellers were ultimately good for customers",
+    "context": "While Western sellers felt 'invited for Thanksgiving dinner and I was the turkey,' the changes benefited customers through lower prices and greater selection, which aligns with Amazon's customer-obsessed approach",
+    "episode_id": "special-amazon-unbound-with-brad-stone",
+    "episode_title": "Amazon Unbound book club discussion",
+    "guest": "BradStone"
+  },
+  {
+    "claim": "Editorial oversight hinders authentic content creation",
+    "context": "Contrary to traditional journalism values, he argued blogs succeed by removing editors to preserve raw, authentic voice that audiences prefer",
+    "episode_id": "special-episode-jason-calacanis",
+    "episode_title": "Jason Calacanis: Building an Empire Across Media, Investing, and Startups",
+    "guest": "Jason Calacanis"
+  },
+  {
+    "claim": "Blogging is the 'MTV Unplugged' of journalism",
+    "context": "Challenged notion that professional media requires heavy production; argued raw, unfiltered content (like acoustic music) resonates more than over-produced studio content",
+    "episode_id": "special-episode-jason-calacanis",
+    "episode_title": "Jason Calacanis: Building an Empire Across Media, Investing, and Startups",
+    "guest": "Jason Calacanis"
+  },
+  {
+    "claim": "Winning reduces entrepreneurial drive rather than increasing it",
+    "context": "Counterintuitive view that success takes the 'edge off' ambition, suggesting hunger from failure is a stronger motivator than past victories",
+    "episode_id": "special-episode-jason-calacanis",
+    "episode_title": "Jason Calacanis: Building an Empire Across Media, Investing, and Startups",
+    "guest": "Jason Calacanis"
+  },
+  {
+    "claim": "Steady, predictable returns (like Bernie Madoff without fraud) are not the ideal outcome for exceptional venture returns",
+    "context": "Most LPs want steady returns, but this mindset leads to missing out on the exceptional outcomes that drive venture returns; Ho argues they want 'Bernie Madoff without the fraud' which contradicts seeking outsized outcomes",
+    "episode_id": "special-ho-nam-from-altos-ventures-a-different-approach-to-vc",
+    "episode_title": "Ho Nam from Altos Ventures on Applying Berkshire Hathaway Principles to Early-Stage Tech Investing",
+    "guest": "Ho Nam"
+  },
+  {
+    "claim": "Selling early for liquidity can be a multi-billion dollar mistake in venture investing",
+    "context": "Conventional wisdom advocates taking profits early, but their experience with Roblox showed that early selling was a tremendous opportunity cost - what they thought was a $200 million mistake turned out to be over a billion dollar mistake",
+    "episode_id": "special-ho-nam-from-altos-ventures-a-different-approach-to-vc",
+    "episode_title": "Ho Nam from Altos Ventures on Applying Berkshire Hathaway Principles to Early-Stage Tech Investing",
+    "guest": "Ho Nam"
+  },
+  {
+    "claim": "Quantitative funds are not inherently value investors, despite common perception",
+    "context": "There's a common misconception about quants in general, where I would count us, that we're value investors. We're not slaves to value. It just happens to be one of those things that has worked really well historically.",
+    "episode_id": "special-invest-like-the-best-on-acquired",
+    "episode_title": "Patrick O'Shaughnessy on O'Shaughnessy Asset Management and Invest Like the Best",
+    "guest": "Patrick O'Shaughnessy"
+  },
+  {
+    "claim": "The podcast was never intended as a marketing tool for the business",
+    "context": "Never. I don't believe intentional marketing almost ever works. I feel like the best marketing is like a, how did this happen sort of question after the fact. And the podcast remains a critical marketing asset for everything I and we do, but it's never with the mind towards that.",
+    "episode_id": "special-invest-like-the-best-on-acquired",
+    "episode_title": "Patrick O'Shaughnessy on O'Shaughnessy Asset Management and Invest Like the Best",
+    "guest": "Patrick O'Shaughnessy"
+  },
+  {
+    "claim": "A philosophy education provided better preparation for a finance career than formal business or finance training",
+    "context": "I think the best thing that can come out of any early education is just the feeling of what it's like to enjoy learning in whatever, whatever area that happens to be, it opens the door for you to be a high slope learner and other stuff. Like if you're, if you're curious and let that be the, the pull mechanism versus some sort of push mechanism...",
+    "episode_id": "special-invest-like-the-best-on-acquired",
+    "episode_title": "Patrick O'Shaughnessy on O'Shaughnessy Asset Management and Invest Like the Best",
+    "guest": "Patrick O'Shaughnessy"
+  },
+  {
+    "claim": "Startups benefit from entering less obvious markets with some 'air cover' rather than heading straight into highly competitive obvious markets",
+    "context": "While many investors see competition as market validation, Alfred argues that startups should avoid head-on competition with established players initially by targeting non-obvious markets where they can establish a position before expanding",
+    "episode_id": "special-sequoia-capitals-investment-playbook-with-alfred-lin",
+    "episode_title": "Sequoia's Prepared Mind: Investment Playbook and Lessons from 49 Years",
+    "guest": "Alfred Lin"
+  },
+  {
+    "claim": "High gross margin percentage is less important than large gross margin dollars, challenging the conventional VC focus on high-margin SaaS businesses",
+    "context": "Traditional VC wisdom prioritizes businesses with 80%+ gross margins (like SaaS), but Alfred argues that for marketplace models, large absolute margin dollars matter more than percentage, enabling different paths to profitability",
+    "episode_id": "special-sequoia-capitals-investment-playbook-with-alfred-lin",
+    "episode_title": "Sequoia's Prepared Mind: Investment Playbook and Lessons from 49 Years",
+    "guest": "Alfred Lin"
+  },
+  {
+    "claim": "Solana does not aim to compete with Bitcoin as digital gold or store of value",
+    "context": "While many blockchain projects position themselves as potential replacements for Bitcoin, Solana explicitly states its goal is to build the fastest censorship-resistant messaging network, not a sovereign money alternative",
+    "episode_id": "special-solana-with-ceo-anatoly-yakovenko",
+    "episode_title": "Solana: Building the World's Highest Performance Blockchain",
+    "guest": "Anatoly Yakovenko"
+  },
+  {
+    "claim": "The SOL token's primary function is spam prevention in a super-connected world, not value transfer",
+    "context": "Most cryptocurrencies emphasize their use as money or store of value, but Anatoly states: 'The token itself is just there to prevent spam in this super connected world.'",
+    "episode_id": "special-solana-with-ceo-anatoly-yakovenko",
+    "episode_title": "Solana: Building the World's Highest Performance Blockchain",
+    "guest": "Anatoly Yakovenko"
+  },
+  {
+    "claim": "Gamification (points, badges, levels) often decreases user motivation",
+    "context": "Contrary to popular belief that game mechanics boost engagement, extrinsic rewards can undermine intrinsic motivation, as shown in Stanford studies where rewarded children drew less than unrewarded ones.",
+    "episode_id": "special-superhuman-part-ii-designing-software-to-feel-like-a-game-with-rahul-vohra",
+    "episode_title": "Designing Software Like It Is A Game",
+    "guest": "Rahul Vora"
+  },
+  {
+    "claim": "Foods marketed as 'heart healthy' like oatmeal may actually be detrimental to metabolic health for many individuals",
+    "context": "This contradicts widespread nutritional advice, as 70%+ of Levels users exceeded prediabetes thresholds after eating oatmeal despite its healthy reputation",
+    "episode_id": "special-why-now-for-digital-health-with-levels-founder-josh-clemente",
+    "episode_title": "Levels and the Dynamic Digital Health Ecosystem",
+    "guest": "Josh Clemente"
+  },
+  {
+    "claim": "Psychological stress alone can elevate blood glucose to dangerous levels without any food consumption",
+    "context": "Challenges the assumption that blood sugar only rises from carbohydrate intake, showing stress can trigger pre-diabetic levels through cortisol release",
+    "episode_id": "special-why-now-for-digital-health-with-levels-founder-josh-clemente",
+    "episode_title": "Levels and the Dynamic Digital Health Ecosystem",
+    "guest": "Josh Clemente"
+  },
+  {
+    "claim": "Continuous glucose monitoring has greater preventive value than therapeutic use for diabetes management",
+    "context": "While CGMs are currently used mainly by diabetics, Josh argues they're more powerful for preventing metabolic dysfunction in healthy people",
+    "episode_id": "special-why-now-for-digital-health-with-levels-founder-josh-clemente",
+    "episode_title": "Levels and the Dynamic Digital Health Ecosystem",
+    "guest": "Josh Clemente"
+  },
+  {
+    "claim": "Putting podcasts in the same app as music was obvious despite industry belief that they needed separate apps",
+    "context": "The common wisdom at the time was that podcasting had to be a distinct own thing, but Spotify saw user behavior in Germany showing people wanted all audio in one place.",
+    "episode_id": "spotify-ceo-daniel-ek",
+    "episode_title": "Spotify's Evolution into Podcasting and Audio Content",
+    "guest": "Daniel Ek"
+  },
+  {
+    "claim": "The business model (ad-supported vs paid) is the real differentiator between podcasts and audiobooks, not format or content type",
+    "context": "Audio, whether music, talk radio, sports, or podcasts, has historically been on the same devices; the format differences are superficial compared to business model differences.",
+    "episode_id": "spotify-ceo-daniel-ek",
+    "episode_title": "Spotify's Evolution into Podcasting and Audio Content",
+    "guest": "Daniel Ek"
+  },
+  {
+    "claim": "Rockefeller feared that philanthropy would be perceived as an attempt to buy public favor rather than genuine altruism.",
+    "context": "This contradicts the common view that wealthy philanthropists donate to improve their image; Rockefeller wanted to avoid that perception.",
+    "episode_id": "standard-oil-part-ii",
+    "episode_title": "Standard Oil Part II: The Breakup and Legacy",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "The Standard Oil trust deliberately allowed competitors like Pure Oil to exist to maintain the appearance of competition, despite controlling over 90% of the market.",
+    "context": "This challenges the notion that monopolies always eliminate all rivals; Standard Oil used a facade of competition to avoid antitrust scrutiny.",
+    "episode_id": "standard-oil-part-ii",
+    "episode_title": "Standard Oil Part II: The Breakup and Legacy",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Belief that Italian-style espresso bars would succeed in America despite universal skepticism",
+    "context": "Italians and Americans told Schultz 'no one is going to buy Italian espresso in Seattle or in America,' but he proved them wrong",
+    "episode_id": "starbucks-with-howard-schultz",
+    "episode_title": "Howard Schultz: Building Starbucks into a Global Brand",
+    "guest": "Howard Schultz"
+  },
+  {
+    "claim": "Pushing for stock options for all employees when VCs resisted the idea",
+    "context": "Venture capitalists on Schultz's board said 'We're not doing that' when he proposed equity for every employee",
+    "episode_id": "starbucks-with-howard-schultz",
+    "episode_title": "Howard Schultz: Building Starbucks into a Global Brand",
+    "guest": "Howard Schultz"
+  },
+  {
+    "claim": "Pursuing aggressive expansion to Los Angeles despite concerns about readiness",
+    "context": "Schultz's co-leader Howard resisted LA expansion saying 'we're not ready for LA,' but Schultz trusted his conviction to enter the market",
+    "episode_id": "starbucks-with-howard-schultz",
+    "episode_title": "Howard Schultz: Building Starbucks into a Global Brand",
+    "guest": "Howard Schultz"
+  },
+  {
+    "claim": "Subscription models can work effectively for niche content creators at scale",
+    "context": "Most believed advertising was the only viable model for blogs in 2014, but Ben saw strategic advantages in subscriptions for differentiated content despite conventional wisdom",
+    "episode_id": "stratechery-with-ben-thompson",
+    "episode_title": "Season 11, Episode 8",
+    "guest": "Ben Thompson"
+  },
+  {
+    "claim": "Microtransactions are fundamentally flawed for content monetization",
+    "context": "While many advocated micropayments as a solution for content, Ben argued the timing mismatch between creation effort and payment makes them unsustainable compared to upfront subscription funding",
+    "episode_id": "stratechery-with-ben-thompson",
+    "episode_title": "Season 11, Episode 8",
+    "guest": "Ben Thompson"
+  },
+  {
+    "claim": "Web3 has real merit beyond hype and scams",
+    "context": "Joe Gordon-Levitt initially only saw Web3 as hype and scams but changed his mind after listening to an Ethereum episode, suggesting the technology has substantive value that's overlooked due to negative publicity",
+    "episode_id": "super-pumped-with-brian-koppelman-and-joseph-gordon-levitt",
+    "episode_title": "Super Pumped: The Making of the Uber Story",
+    "guest": "Joseph Gordon-Levitt, Brian Koppelman"
+  },
+  {
+    "claim": "The ruthless, win-at-all-costs mentality is part of human nature",
+    "context": "The discussion suggests that Travis Kalanick's behavior isn't anomalous but reflects a universal human trait ('certain beast or animal that just wants to take what you want and fuck everybody else and win at all costs') that most people suppress due to social consequences rather than absence of the impulse",
+    "episode_id": "super-pumped-with-brian-koppelman-and-joseph-gordon-levitt",
+    "episode_title": "Super Pumped: The Making of the Uber Story",
+    "guest": "Joseph Gordon-Levitt, Brian Koppelman"
+  },
+  {
+    "claim": "Charging $30/month for an email client when competitors like Gmail are free",
+    "context": "Most email clients are free, but Superhuman positioned itself as a premium product worth paying for by targeting high-value users who value time savings",
+    "episode_id": "superhuman-with-ceo-rahul-vohra",
+    "episode_title": "Superhuman: The Fastest Email Experience Ever Made",
+    "guest": "Rahul Vora"
+  },
+  {
+    "claim": "Spending significant early resources on domain name acquisition and design agency",
+    "context": "While most startups minimize early expenses, Rahul viewed these as signaling seriousness to attract co-founders and investors, creating momentum",
+    "episode_id": "superhuman-with-ceo-rahul-vohra",
+    "episode_title": "Superhuman: The Fastest Email Experience Ever Made",
+    "guest": "Rahul Vora"
+  },
+  {
+    "claim": "Not launching for years despite pressure to ship early versions",
+    "context": "Contradicts Reid Hoffman's 'if you're not embarrassed by your first version, you've launched too late' philosophy; Superhuman waited until product was exceptional before launching",
+    "episode_id": "superhuman-with-ceo-rahul-vohra",
+    "episode_title": "Superhuman: The Fastest Email Experience Ever Made",
+    "guest": "Rahul Vora"
+  },
+  {
+    "claim": "The infamous Kanye West VMA interruption was ultimately beneficial for Taylor Swift's career trajectory.",
+    "context": "While publicly humiliating at the time, this incident became a motivational catalyst that fueled her artistic output and business acumen, leading to greater long-term success than if it hadn't occurred.",
+    "episode_id": "taylor-swift-acquireds-version",
+    "episode_title": "The Business of Taylor Swift",
+    "guest": "Taylor Swift"
+  },
+  {
+    "claim": "Teenagers' disinterest in country music in the 2000s was more about identity perception than the music itself.",
+    "context": "RCA wanted Taylor to make more teen-oriented music, but the issue wasn't that country couldn't appeal to teens\u2014it was that teens didn't identify with the perceived audience of country music, suggesting the solution was cultural repositioning rather than musical alteration.",
+    "episode_id": "taylor-swift-acquireds-version",
+    "episode_title": "The Business of Taylor Swift",
+    "guest": "Taylor Swift"
+  },
+  {
+    "claim": "Taylor's songwriting ability was more critical to her success than her vocal talent, contrary to industry focus on performance.",
+    "context": "In an industry that often prioritizes vocal ability and stage presence, Taylor identified her songwriting as her unique strength and built her career around it, which proved more sustainable and differentiating.",
+    "episode_id": "taylor-swift-acquireds-version",
+    "episode_title": "The Business of Taylor Swift",
+    "guest": "Taylor Swift"
+  },
+  {
+    "claim": "Privacy-focused browsers can provide better value for advertisers than tracking-based systems",
+    "context": "While conventional wisdom holds that individual user tracking is necessary for effective advertising, Brendan argues that browser-based segmentation and machine learning can deliver relevant ads without compromising privacy",
+    "episode_id": "the-browser-with-brendan-eich-chief-architect-of-netscape-mozilla-and-ceo-of-brave",
+    "episode_title": "Brendan Eich on JavaScript, Brave Browser, and the Future of Privacy-Focused Web",
+    "guest": "Brendan Eich"
+  },
+  {
+    "claim": "The web browser remains the central platform for digital activity despite the rise of native apps",
+    "context": "Many believe native apps have superseded the web, but Brendan contends that most digital activity still originates from user-browser interaction, making the browser the fundamental platform",
+    "episode_id": "the-browser-with-brendan-eich-chief-architect-of-netscape-mozilla-and-ceo-of-brave",
+    "episode_title": "Brendan Eich on JavaScript, Brave Browser, and the Future of Privacy-Focused Web",
+    "guest": "Brendan Eich"
+  },
+  {
+    "claim": "EA's success was built on a portfolio of singles rather than relying on home run hits, contrary to the hit-driven mindset prevalent in the gaming industry.",
+    "context": "And I was always jealous of that company because they always had some big monster hit game that was like half the revenue. And we never had that for like the first 10 years. We were like more of a portfolio of, we had all these singles and they always had a home run with the bases loaded.",
+    "episode_id": "the-electronic-arts-ipo-with-trip-hawkins",
+    "episode_title": "The Founding of Electronic Arts with Trip Hawkins",
+    "guest": "TripHawkins"
+  },
+  {
+    "claim": "Software development is an art form requiring creative management approaches, not just engineering, contrary to how most tech companies viewed it at the time.",
+    "context": "And it just finally occurred to me that these guys are not engineers. They're creative people. They're artists. In fact, their personalities, it's almost like they're divas... And that's when I realized that, yeah, you may think of this as engineering, but this is actually an art form.",
+    "episode_id": "the-electronic-arts-ipo-with-trip-hawkins",
+    "episode_title": "The Founding of Electronic Arts with Trip Hawkins",
+    "guest": "TripHawkins"
+  },
+  {
+    "claim": "Accepting lower short\u2011term profitability to build a Fortress Balance Sheet leads to better long\u2011term outcomes.",
+    "context": "Most banks pursue high returns through leverage; Dimon argues that durability and survival trump short\u2011term gains, even if it means lower profits in good years.",
+    "episode_id": "the-jamie-dimon-interview",
+    "episode_title": "Jamie Dimon",
+    "guest": "Jamie Dimon"
+  },
+  {
+    "claim": "I would not trust the government again after being bailed out and then sued.",
+    "context": "Despite helping stabilize the financial system during the 2008 crisis, the government later pursued legal actions against JPMorgan, making reliance on future government forbearance unwise.",
+    "episode_id": "the-jamie-dimon-interview",
+    "episode_title": "Jamie Dimon",
+    "guest": "Jamie Dimon"
+  },
+  {
+    "claim": "The idea for LTSE was initially considered so damaging to Eric Ries' credibility that early readers urged him to remove it from 'The Lean Startup'",
+    "context": "This is contrarian because the LTSE has since been approved by the SEC and raised significant funding, showing the idea had merit despite initial negative reactions",
+    "episode_id": "the-lean-startup-and-the-long-term-stock-exchange-with-eric-ries",
+    "episode_title": "The Long-Term Stock Exchange (LTSE)",
+    "guest": "Eric Ries"
+  },
+  {
+    "claim": "Short-termism in public markets is treated as an unchangeable fact like gravity, when it's actually a human-created system that can be changed",
+    "context": "This challenges the widespread acceptance of short-termism as inevitable, proposing instead that market structures are designed choices that can be reformed",
+    "episode_id": "the-lean-startup-and-the-long-term-stock-exchange-with-eric-ries",
+    "episode_title": "The Long-Term Stock Exchange (LTSE)",
+    "guest": "Eric Ries"
+  },
+  {
+    "claim": "Quantitative traders who hold stocks for minutes don't care about company governance because they see no connection between their trades and operational impact",
+    "context": "This is surprising because it reveals a fundamental disconnect in modern markets where traders profit from price movements without considering the real-world consequences of those movements on companies",
+    "episode_id": "the-lean-startup-and-the-long-term-stock-exchange-with-eric-ries",
+    "episode_title": "The Long-Term Stock Exchange (LTSE)",
+    "guest": "Eric Ries"
+  },
+  {
+    "claim": "Political miscalculation regarding Meta's societal role was a 20-year strategic mistake",
+    "context": "Most leaders frame political challenges as external factors rather than admitting decades-long strategic errors they caused",
+    "episode_id": "the-mark-zuckerberg-interview",
+    "episode_title": "Acquired Live at Chase Center with Mark Zuckerberg",
+    "guest": "Mark Zuckerberg"
+  },
+  {
+    "claim": "Valuing shipping and feedback over perfection and accolades is more important than waiting to release polished products",
+    "context": "Contrary to traditional business wisdom that emphasizes only releasing flawless products to protect brand reputation",
+    "episode_id": "the-mark-zuckerberg-interview",
+    "episode_title": "Acquired Live at Chase Center with Mark Zuckerberg",
+    "guest": "Mark Zuckerberg"
+  },
+  {
+    "claim": "Underestimating the pain of entrepreneurship is necessary to get started and do good things",
+    "context": "Goes against advice that entrepreneurs should fully understand risks and challenges before beginning",
+    "episode_id": "the-mark-zuckerberg-interview",
+    "episode_title": "Acquired Live at Chase Center with Mark Zuckerberg",
+    "guest": "Mark Zuckerberg"
+  },
+  {
+    "claim": "Dropping the newspaper price to 1 cent (while competitors charged 3+ cents) would attract quality readers away from trashy tabloids, contrary to belief that cheap papers only appealed to lowbrow audiences.",
+    "context": "Conventional wisdom held that one-cent newspapers were inherently sensationalist and low-quality, but Ochs bet that price-sensitive readers would switch to his quality-focused paper at the lower price point, which proved correct as circulation grew 3x in the first year.",
+    "episode_id": "the-new-york-times-company",
+    "episode_title": "The New York Times: From Penny Paper to Digital Dominance",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "The insight that 'half of advertising spend is wasted' originated with Adolph Ochs in 1916, not John Wanamaker who later popularized it as his own quote.",
+    "context": "During the early 20th century, advertising was generally viewed as largely effective, but Ochs publicly asserted most ad spending was wasted\u2014a contrarian view that Wanamaker later adapted and claimed as his own insight without crediting Ochs.",
+    "episode_id": "the-new-york-times-company",
+    "episode_title": "The New York Times: From Penny Paper to Digital Dominance",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "The early NFL (1920s) had significant racial diversity including Black players and coaches, which was later eliminated by owner-driven segregation",
+    "context": "Fritz Pollard was a Black player-coach who led the Akron Pros to the first NFL championship in 1920, but owners instituted a color barrier in the 1930s following MLB's example",
+    "episode_id": "the-nfl-2026-update",
+    "episode_title": "Remastered NFL Episode",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Early television broadcasts actually decreased live game attendance for NFL teams, contrary to expectations",
+    "context": "When the LA Rams televised games in 1950, attendance dropped 50% as fans preferred watching at home, leading broadcasters to guarantee revenue against losses",
+    "episode_id": "the-nfl-2026-update",
+    "episode_title": "Remastered NFL Episode",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "The forward pass reduced football's inherent violence while simultaneously increasing its strategic beauty and mass appeal",
+    "context": "Legalizing the forward pass in 1905 introduced a 'counterbalancing force to the incredible violence of football' creating moments where 'you hold your breath' and 'the world seems to move slowly'",
+    "episode_id": "the-nfl-2026-update",
+    "episode_title": "Remastered NFL Episode",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Video games like StarCraft provide better business education than traditional business books",
+    "context": "Contradicts conventional wisdom that formal business education is essential for entrepreneurship",
+    "episode_id": "the-shopify-ipo",
+    "episode_title": "Shopify IPO",
+    "guest": "Tobias Lutke"
+  },
+  {
+    "claim": "A successful e-commerce platform should remain a small lifestyle business rather than pursue venture capital growth",
+    "context": "Toby initially resisted VC funding believing Shopify should stay small, contrary to typical startup scaling advice",
+    "episode_id": "the-shopify-ipo",
+    "episode_title": "Shopify IPO",
+    "guest": "Tobias Lutke"
+  },
+  {
+    "claim": "Shopify's high revenue multiple valuation is justified despite current losses because of clear path to profitability",
+    "context": "Contrasts with bear case arguing valuation is too high given losses and Amazon competition",
+    "episode_id": "the-shopify-ipo",
+    "episode_title": "Shopify IPO",
+    "guest": "Tobias Lutke"
+  },
+  {
+    "claim": "Selling Flickr for $22-25 million was the correct decision despite seeming early by today's standards",
+    "context": "In 2004, there was no venture capital for consumer dreams like Flickr, making acquisition the only viable path",
+    "episode_id": "the-slack-dpo",
+    "episode_title": "The History of Slack: From Flickr to Enterprise Communication",
+    "guest": "Stuart Butterfield"
+  },
+  {
+    "claim": "Building a non-violent MMO (Glitch) was a worthwhile pursuit despite its commercial failure",
+    "context": "The team believed in creating positive online experiences, and the attempt led to Slack's creation",
+    "episode_id": "the-slack-dpo",
+    "episode_title": "The History of Slack: From Flickr to Enterprise Communication",
+    "guest": "Stuart Butterfield"
+  },
+  {
+    "claim": "Microsoft's enterprise success was not accidental but required deliberate effort to overcome initial perceptions",
+    "context": "Many view Microsoft as naturally an enterprise company, but Ballmer explains they had to work hard to be seen as enterprise-ready, especially in the late 2000s when customers still didn't consider them enterprise grade",
+    "episode_id": "the-steve-ballmer-interview",
+    "episode_title": "Summer 2025 Season Premiere: Steve Ballmer on Microsoft's History, IBM Deal, and Enterprise Strategy",
+    "guest": "Steve Ballmer"
+  },
+  {
+    "claim": "The IBM divorce from OS/2 was ultimately beneficial despite initial fear",
+    "context": "At the time, losing IBM's partnership seemed catastrophic, but it freed Microsoft to fully pursue Windows which became more valuable than the OS/2 collaboration would have been",
+    "episode_id": "the-steve-ballmer-interview",
+    "episode_title": "Summer 2025 Season Premiere: Steve Ballmer on Microsoft's History, IBM Deal, and Enterprise Strategy",
+    "guest": "Steve Ballmer"
+  },
+  {
+    "claim": "Travis Kalanick's notoriously aggressive, confrontational personality was actually an asset for Uber's early survival and growth.",
+    "context": "While most would view such traits as detrimental to leadership, the transcript frames it as necessary to overcome industry resistance, investor skepticism, and operational chaos in Uber's formative years.",
+    "episode_id": "the-uber-ipo",
+    "episode_title": "Uber IPO",
+    "guest": "Brian Tolkien"
+  },
+  {
+    "claim": "The black car industry was more ripe for disruption than the taxi industry despite being less obvious to entrepreneurs.",
+    "context": "Conventional wisdom focused on disrupting the visible taxi market, but Uber succeeded by first targeting the black car sector which had lower regulatory barriers, less labor unrest, and more flexible operations.",
+    "episode_id": "the-uber-ipo",
+    "episode_title": "Uber IPO",
+    "guest": "Brian Tolkien"
+  },
+  {
+    "claim": "WeWork's business model is more akin to an airline operator than to Airbnb.",
+    "context": "Most observers compared WeWork to Airbnb, but the hosts argue the financial dynamics resemble squeezing users into a fixed asset like airline seats.",
+    "episode_id": "the-wework-acquisition-with-dan-primack",
+    "episode_title": "WeWork: The Rise and Fall",
+    "guest": "Dan Primack"
+  },
+  {
+    "claim": "SoftBank's massive investment enabled and encouraged founder Adam Neumann's risky behavior rather than imposing discipline.",
+    "context": "Typically large investors exert governance control, but SoftBank's founder Masayoshi Son embraced Neumann's 'crazy guy' persona, providing capital without checks.",
+    "episode_id": "the-wework-acquisition-with-dan-primack",
+    "episode_title": "WeWork: The Rise and Fall",
+    "guest": "Dan Primack"
+  },
+  {
+    "claim": "Video conferencing technology was not commoditized as many believed; legacy architectures couldn't adapt to new usage patterns requiring a complete rebuild",
+    "context": "Most industry observers assumed video conferencing was a solved problem where incremental improvements would suffice, but Zoom succeeded by rebuilding the entire software stack to handle mobile, Wi-Fi, and shifting network conditions that legacy systems like WebEx couldn't adapt to",
+    "episode_id": "the-zoom-ipo-with-santi-subotovsky",
+    "episode_title": "Season 4, Episode 8: Zoom",
+    "guest": "Santi Subotovsky"
+  },
+  {
+    "claim": "The most valuable early customers for enterprise software aren't always the largest or most prestigious organizations, but those experiencing acute pain points that mainstream solutions ignore",
+    "context": "While many would target Fortune 500 companies first, Zoom found early traction with educational institutions and SMBs who were desperate for better solutions, creating a beachhead that later enabled enterprise adoption through proven effectiveness and word-of-mouth",
+    "episode_id": "the-zoom-ipo-with-santi-subotovsky",
+    "episode_title": "Season 4, Episode 8: Zoom",
+    "guest": "Santi Subotovsky"
+  },
+  {
+    "claim": "Education-focused short-form video apps fail because human nature resists lengthy educational content, contrary to the MOOC trend.",
+    "context": "While peers pursued long-form online education (MOOCs), Alex realized completion rates were near zero for videos over 5 minutes, making short-form education fundamentally misaligned with user behavior.",
+    "episode_id": "tiktok",
+    "episode_title": "The Story of ByteDance",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "A Chinese-built social app could achieve viral success in the US market before gaining traction domestically, which was unconventional at the time.",
+    "context": "Most Chinese tech companies focused exclusively on domestic markets; Musical.ly's US-first approach defied expectations that Western social apps would not embrace Chinese-origin products.",
+    "episode_id": "tiktok",
+    "episode_title": "The Story of ByteDance",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Algorithmic content discovery based on predicted interest outperforms social graph-based feeds for engagement and creator opportunity.",
+    "context": "This contradicted the prevailing wisdom that social networks required friend/follower connections to work, proving that interest-based recommendations could create more engaging and equitable distribution.",
+    "episode_id": "tiktok",
+    "episode_title": "The Story of ByteDance",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Trader Joe's is not the best grocery store, but it might be your favorite store.",
+    "context": "This challenges the conventional goal of being 'best' on objective metrics like price or selection, suggesting emotional resonance and brand loyalty can outweigh traditional performance measures.",
+    "episode_id": "trader-joes",
+    "episode_title": "Trader Joe's",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Supermarkets have essentially become real estate companies, not merchandisers.",
+    "context": "Contrary to the idea that grocery stores compete on product curation, the transcript argues that supermarkets outsource merchandising to brands and focus on real estate leverage, making their core competency property management.",
+    "episode_id": "trader-joes",
+    "episode_title": "Trader Joe's",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Paying employees 40-150% above market is not overpaying; it's a strategic investment that improves product quality and customer satisfaction.",
+    "context": "Goes against the typical cost-cutting mindset in retail, asserting that higher wages attract better talent who enhance the customer experience and justify the expense.",
+    "episode_id": "trader-joes",
+    "episode_title": "Trader Joe's",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "TSMC did not need to pursue adjacent businesses like solar and LED because semiconductor manufacturing was already the optimal market",
+    "context": "Contrarian because most technology companies diversify during downturns, but Chang believed staying focused on core semiconductor manufacturing was superior to chasing seemingly promising adjacent markets",
+    "episode_id": "tsmc-founder-morris-chang",
+    "episode_title": "Morris Chang on TSMC's History: NVIDIA, Apple, and Semiconductor Strategy",
+    "guest": "Morris Chang"
+  },
+  {
+    "claim": "Maintaining a fixed R&D budget percentage during recessions is better than cutting R&D investments",
+    "context": "Contrarian because most companies reduce R&D during economic downturns, but Chang argued for consistent 8% investment regardless of market conditions to maintain technological leadership",
+    "episode_id": "tsmc-founder-morris-chang",
+    "episode_title": "Morris Chang on TSMC's History: NVIDIA, Apple, and Semiconductor Strategy",
+    "guest": "Morris Chang"
+  },
+  {
+    "claim": "Pipe smoking prolongs life and benefits mental longevity, contrary to the widespread belief that smoking is harmful.",
+    "context": "Morris Chang states he still smokes a pipe, believes it is beneficial for his mental life, and claims it has prolonged his life despite common health warnings.",
+    "episode_id": "tsmc-remastered",
+    "episode_title": "TSMC",
+    "guest": "Morris Chang"
+  },
+  {
+    "claim": "A contract manufacturer like TSMC can achieve 40% operating margins, which is counterintuitive given the typical low margins in manufacturing and foundry services.",
+    "context": "Most contract manufacturers operate with low margins due to commoditization, yet TSMC's technological leadership, scale, and pricing strategy enable exceptionally high profitability.",
+    "episode_id": "tsmc-remastered",
+    "episode_title": "TSMC",
+    "guest": "Morris Chang"
+  },
+  {
+    "claim": "A pure play foundry could become a dominant and highly profitable semiconductor company.",
+    "context": "At the time, industry leaders believed owning fabs was essential ('real men have fabs'), making the idea of a contract-only manufacturer seem unconventional.",
+    "episode_id": "tsmc",
+    "episode_title": "TSMC or the Taiwan Semiconductor Company",
+    "guest": "Morris Chang"
+  },
+  {
+    "claim": "Taiwan's low-margin manufacturing base could support a high-margin semiconductor foundry.",
+    "context": "Typical Taiwanese manufacturing had gross margins of only 4-5%, yet TSMC achieved 40% operating margins as a contract manufacturer, defying local industry norms.",
+    "episode_id": "tsmc",
+    "episode_title": "TSMC or the Taiwan Semiconductor Company",
+    "guest": "Morris Chang"
+  },
+  {
+    "claim": "Building an ad business was the right strategic choice for Twitter, contrary to the belief that Twitter should have pursued a platform strategy like WeChat.",
+    "context": "Many thought Twitter should evolve into a platform where developers build experiences, but Dick argues this was misguided because 95% of API usage was for building clients that took data out of Twitter rather than building into it, making a platform strategy infeasible.",
+    "episode_id": "twitter-with-dick-costolo",
+    "episode_title": "Twitter's Business Model and Missed Opportunities",
+    "guest": "Dick Costolo"
+  },
+  {
+    "claim": "Starting with fixed-term data deals with Google and Microsoft was the correct first step before building a full ad platform, despite these deals not being scalable long-term.",
+    "context": "Most would assume companies should go straight to building an ad platform, but Dick explains they needed immediate revenue to survive while developing a more scalable advertising strategy, making the data deals a necessary bridge.",
+    "episode_id": "twitter-with-dick-costolo",
+    "episode_title": "Twitter's Business Model and Missed Opportunities",
+    "guest": "Dick Costolo"
+  },
+  {
+    "claim": "Uber doesn't control or set ride prices; prices are determined entirely by marketplace supply and demand dynamics",
+    "context": "This contradicts public perception that Uber sets prices, revealing that the company functions as a marketplace facilitator rather than a price setter",
+    "episode_id": "uber-ceo-dara-khosrowshahi",
+    "episode_title": "Interview with Uber CEO Dara Khosrowshahi",
+    "guest": "Dara Khosrowshahi"
+  },
+  {
+    "claim": "The pandemic's severe disruption ultimately benefited Uber by forcing operational discipline and focus on core business",
+    "context": "While most viewed the pandemic as purely detrimental to Uber, Dara argues it created beneficial focus that strengthened the company long-term by eliminating non-core distractions",
+    "episode_id": "uber-ceo-dara-khosrowshahi",
+    "episode_title": "Interview with Uber CEO Dara Khosrowshahi",
+    "guest": "Dara Khosrowshahi"
+  },
+  {
+    "claim": "Virgin Galactic achieved the first human spaceflight from American soil after the Space Shuttle retirement, before SpaceX",
+    "context": "Contrary to popular belief that SpaceX led the post-Shuttle era, Virgin Galactic's VSS Unity flight in 2018 reached space per NASA's 50-mile definition prior to SpaceX's first crewed mission to the ISS",
+    "episode_id": "virgin-galactic",
+    "episode_title": "Virgin Galactic and the Swirling Cocktail of Billionaires",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "The $10 million Ansari XPRIZE was never fully funded but relied on a hole-in-one insurance bet",
+    "context": "Despite appearing as a fully funded prize, the XPRIZE used an insurance policy where First USA bet against any team winning, making the funding contingent on failure rather than guaranteed capital",
+    "episode_id": "virgin-galactic",
+    "episode_title": "Virgin Galactic and the Swirling Cocktail of Billionaires",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Reusability economics were proven decades before SpaceX through the Orteg Prize",
+    "context": "The $25,000 Orteg Prize for transatlantic flight in 1919 spurred $400,000 in R&D investment\u2014a 16x return\u2014demonstrating prize leverage long before modern space prizes",
+    "episode_id": "virgin-galactic",
+    "episode_title": "Virgin Galactic and the Swirling Cocktail of Billionaires",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Visa is not a bank, does not issue cards, extend credit, or bear any financial risk - it is purely a network connecting banks.",
+    "context": "Most consumers believe Visa issues credit cards, but it merely facilitates transactions between issuing and acquiring banks without assuming loan loss risk.",
+    "episode_id": "visa",
+    "episode_title": "The History of Visa: From BankAmericard to Global Network",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Consumer debt was fundamental to building America's economy, contrary to modern debt-aversion narratives.",
+    "context": "A Bank of America executive stated 'consumer credit built this country,' reflecting historical optimism that borrowing fuels growth when future prosperity is expected.",
+    "episode_id": "visa",
+    "episode_title": "The History of Visa: From BankAmericard to Global Network",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "The world's most valuable financial company (Visa) is worth more than any bank despite taking zero credit risk on transactions.",
+    "context": "Visa's $500B+ valuation exceeds major banks like JPMorgan while assuming no loan losses, challenging traditional assumptions about where financial value accrues.",
+    "episode_id": "visa",
+    "episode_title": "The History of Visa: From BankAmericard to Global Network",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Retail success requires competitor obsession over customer obsession",
+    "context": "While modern retail emphasizes customer focus, Walton explicitly stated 'We are absolutely competitor focused' as Walmart's core strategy, believing in adopting competitors' best practices rather than purely customer-driven innovation.",
+    "episode_id": "walmart",
+    "episode_title": "Walmart and Sam Walton: The Made in America Story",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Selling items at break-even or loss can increase total store profit",
+    "context": "Contrary to standard profit-per-item thinking, Walton demonstrated through his 80c\u2192$1\u21923x volume example that lower margins with higher volume yield greater total profit, forming the basis of everyday low pricing.",
+    "episode_id": "walmart",
+    "episode_title": "Walmart and Sam Walton: The Made in America Story",
+    "guest": "Acquired"
+  },
+  {
+    "claim": "Charging users for a messaging app in 2009 was strategically advantageous despite industry trends toward free",
+    "context": "While competitors relied on venture capital subsidies, WhatsApp's $1 fee created early profitability and user commitment signaling",
+    "episode_id": "whatsapp",
+    "episode_title": "WhatsApp: The $22 Billion Acquisition",
+    "guest": "Jan Koum, Brian Acton"
+  },
+  {
+    "claim": "Avoiding Silicon Valley hype and press attention accelerated product-market fit",
+    "context": "Most startups sought media validation, but WhatsApp's silence allowed founders to focus purely on product iteration and user feedback",
+    "episode_id": "whatsapp",
+    "episode_title": "WhatsApp: The $22 Billion Acquisition",
+    "guest": "Jan Koum, Brian Acton"
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "guest_name": "Bob Gaskins",
+  "expertise_area": "Creation of PowerPoint and early graphical user interface applications",
+  "episode_title": "Microsoft's 1987 Acquisition of Forethought Incorporated (PowerPoint)",
+  "key_insights": [
+    {
+      "insight": "PowerPoint was Microsoft's first acquisition and Apple's first strategic investment in another company.",
+      "quote": "This was Microsoft's first acquisition and Apple's first investment in another company, first strategic investment.",
+      "importance": "high"
+    },
+    {
+      "insight": "The original vision for PowerPoint was to bring graphical user interface to IBM PC clones, not just Mac computers.",
+      "quote": "They think the future is bringing the graphical user interface to the massive numbers of IBM PC clones that are out there already and shipping in the enterprise.",
+      "importance": "high"
+    },
+    {
+      "insight": "Microsoft's hands-off approach after acquiring PowerPoint allowed it to thrive as an independent business unit.",
+      "quote": "Microsoft really does leave PowerPoint alone... It's the original Facebook-style acquisition.",
+      "importance": "high"
+    },
+    {
+      "insight": "Bundling Word, Excel, and PowerPoint into Microsoft Office created enormous value by solving the 'all-or-nothing' problem for business users.",
+      "quote": "when they did it, each of those products was selling separately for $500. So you would have had to pay $1,500 to buy all three... when microsoft bundled all three of them they sold the three of them together for a thousand dollars",
+      "importance": "high"
+    },
+    {
+      "insight": "PowerPoint succeeded because it solved a real, painful business problem: replacing physical slides for presentations.",
+      "quote": "up until this point when you made a business presentation you would do it using slides, literally photo slides, like overhead projector, put the slides in.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Graphical user interface applications for business",
+    "Early venture capital in software startups",
+    "Microsoft Office product bundling strategy",
+    "Presentation software evolution",
+    "Acquisition integration and independence"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Allow acquired companies to operate independently to preserve their innovative culture.",
+      "how_to": "After acquisition, provide resources and strategic guidance without imposing integration that could destroy the acquired product's unique value."
+    },
+    {
+      "advice": "Time product launches to coincide with platform stability rather than rushing to market.",
+      "how_to": "Wait for underlying platforms (like Windows 3.0) to reach stability before releasing dependent products, even if it means delaying launch."
+    },
+    {
+      "advice": "Solve specific, painful business problems rather than building features that could be incorporated into existing products.",
+      "how_to": "Identify workflows that cause significant frustration (like creating presentations with physical slides) and build dedicated solutions instead of trying to extend existing tools."
+    },
+    {
+      "advice": "Bundle complementary products to create greater customer value than the sum of individual parts.",
+      "how_to": "When products are frequently used together and customers would need all of them, create a bundled offering at a price point that makes purchasing separately irrational."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Bill Gates initially believed presentation software should be a feature of Microsoft Word, not a standalone product.",
+      "context": "This was contrarian because Jeff Rakes had to convince Gates that presentations represented a distinct market need requiring a dedicated product, challenging Gates' initial vision of simply adding outline printing to Word."
+    }
+  ],
+  "episode_id": "season-2-episode-7-powerpoint",
+  "episode_url": "https://podscripts.co/podcasts/acquired/season-2-episode-7-powerpoint",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T07:03:02.631092"
+}

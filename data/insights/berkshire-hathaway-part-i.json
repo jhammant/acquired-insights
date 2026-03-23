@@ -1,0 +1,71 @@
+{
+  "guest_name": "Warren Buffett",
+  "expertise_area": "Value investing",
+  "episode_title": "The Story of Warren Buffett, the Learning Machine",
+  "key_insights": [
+    {
+      "insight": "Money can create more money through compounding, a realization that drove Warren Buffett's lifelong focus on wealth accumulation",
+      "quote": "Money can create more money.",
+      "importance": "high"
+    },
+    {
+      "insight": "Early investment lessons: don't fixate on purchase price and avoid rushing for small profits in favor of long-term value",
+      "quote": "Don't fixate on the price you paid for something. It's irrelevant. Don't rush to grab a small profit. Stay focused on the big long-term wins.",
+      "importance": "high"
+    },
+    {
+      "insight": "The discovery of insurance float at Geico revealed how insurance companies get free capital to invest through deferred claim payments",
+      "quote": "You mean you have other people's money that they're loaning you for free that you can do stuff with until you need it? Huh. And you may not even ever need it?",
+      "importance": "high"
+    },
+    {
+      "insight": "Wealth's primary value is enabling independence to pursue one's own work rather than luxury consumption",
+      "quote": "I realized wealth could make me independent. Then I could do what I wanted with my life. And the biggest thing I wanted was to work for myself.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Rejection from Harvard Business School serendipitously led Warren Buffett to Columbia where he studied under Benjamin Graham",
+      "quote": "I thought you guys were dead. I didn't realize you were alive and teaching classes.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "compound interest",
+    "value investing",
+    "insurance float",
+    "Berkshire Hathaway history",
+    "Warren Buffett's early life"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Start investing early to harness the power of compounding over time",
+      "how_to": "Begin saving and investing small amounts consistently from a young age, focusing on long-term growth"
+    },
+    {
+      "advice": "Focus on business fundamentals and intrinsic value rather than short-term market fluctuations",
+      "how_to": "Analyze a company's financial health, competitive advantages, and management quality instead of chasing price trends"
+    },
+    {
+      "advice": "Seek investments with durable competitive advantages (moats) that protect long-term profitability",
+      "how_to": "Look for companies with strong brands, network effects, cost advantages, or regulatory protections"
+    },
+    {
+      "advice": "Understand and utilize float-like mechanisms where other people's money can be used interest-free for investment",
+      "how_to": "Identify businesses with deferred liability structures (like insurance) that provide cheap or free capital for investment"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Purchasing Berkshire Hathaway was Warren Buffett's biggest investment mistake",
+      "context": "Despite Berkshire's tremendous success, Buffett believes allocating that capital to other investments would have yielded superior returns over time"
+    },
+    {
+      "claim": "Being a stockbroker is equivalent to being a 'prescriptionist' rather than a doctor",
+      "context": "Commission-based stockbroking incentivizes transaction volume over client outcomes, similar to doctors being paid per pill prescribed rather than patient health results"
+    }
+  ],
+  "episode_id": "berkshire-hathaway-part-i",
+  "episode_url": "https://podscripts.co/podcasts/acquired/berkshire-hathaway-part-i",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T17:38:47.095711"
+}

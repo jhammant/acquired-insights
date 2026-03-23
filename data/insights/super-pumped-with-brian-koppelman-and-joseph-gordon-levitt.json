@@ -1,0 +1,75 @@
+{
+  "guest_name": "Joseph Gordon-Levitt, Brian Koppelman",
+  "expertise_area": "Film/TV production and storytelling (specifically adapting real business stories to screen)",
+  "episode_title": "Super Pumped: The Making of the Uber Story",
+  "key_insights": [
+    {
+      "insight": "The show explores Travis Kalanick's ego and the need to check unchecked ambition in founders",
+      "quote": "We are kings, gods. Travis's ego is getting in the way. It needs to be checked.",
+      "importance": "high"
+    },
+    {
+      "insight": "The Uber story raises fundamental questions about disruption and its costs that the series aims to examine",
+      "quote": "the Uber story is one that raises those questions. And we hope the series raises those questions.",
+      "importance": "high"
+    },
+    {
+      "insight": "Actors must portray real people as whole humans rather than reducing them to headlines or stereotypes",
+      "quote": "I can't reduce this person to these headlines. I want to show a whole human.",
+      "importance": "high"
+    },
+    {
+      "insight": "Genuine curiosity drives the best creative work, pushing creators to understand what's behind the questions they explore",
+      "quote": "curiosity is something that makes you genuinely really curious, where you just can't look away from the question until you start to understand what's behind it.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Portraying complex characters requires making audiences both love and confront the subject's troubling actions",
+      "quote": "I want to actually make the audience love this guy, but also then be confronted with, oh no, this person who I was sort of falling in love with is doing some really seemingly terrible things.",
+      "importance": "high"
+    },
+    {
+      "insight": "Artists must tell stories with rigor and truth, focusing on questions that call to them rather than external validation",
+      "quote": "We can only be attracted to the things that call us, that ask these questions, and we have to tell those stories as rigorously and with as much truth as we can.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Super Pumped (Showtime series)",
+    "Travis Kalanick character portrayal",
+    "Silicon Valley 'growth at all costs' mentality",
+    "Acting techniques for real-life figures",
+    "TV adaptation of business books",
+    "Ethical storytelling about controversial figures",
+    "Disruption and its societal consequences",
+    "Artist vs. businessman identity tension"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Talk to people who worked closely with the subject to understand interpersonal dynamics",
+      "how_to": "Conduct interviews with colleagues and associates to get personal perspectives on how the subject interacted with others"
+    },
+    {
+      "advice": "Involve source material experts throughout the creative process",
+      "how_to": "Have the author/source expert participate daily in writer's room discussions to ensure factual accuracy while maintaining creative vision"
+    },
+    {
+      "advice": "Combine primary source reading with personal interviews",
+      "how_to": "Read the source material thoroughly, then supplement with interviews of people who knew the subject to get both factual and emotional understanding"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Web3 has real merit beyond hype and scams",
+      "context": "Joe Gordon-Levitt initially only saw Web3 as hype and scams but changed his mind after listening to an Ethereum episode, suggesting the technology has substantive value that's overlooked due to negative publicity"
+    },
+    {
+      "claim": "The ruthless, win-at-all-costs mentality is part of human nature",
+      "context": "The discussion suggests that Travis Kalanick's behavior isn't anomalous but reflects a universal human trait ('certain beast or animal that just wants to take what you want and fuck everybody else and win at all costs') that most people suppress due to social consequences rather than absence of the impulse"
+    }
+  ],
+  "episode_id": "super-pumped-with-brian-koppelman-and-joseph-gordon-levitt",
+  "episode_url": "https://podscripts.co/podcasts/acquired/super-pumped-with-brian-koppelman-and-joseph-gordon-levitt",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T02:05:22.976615"
+}

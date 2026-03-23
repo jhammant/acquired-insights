@@ -1,0 +1,55 @@
+{
+  "guest_name": "Acquired",
+  "expertise_area": "Business history and technology analysis",
+  "episode_title": "Microsoft: The PC Era",
+  "key_insights": [
+    {
+      "insight": "The vision of ubiquitous computing emerged from grasping Moore's law implications early, seeing computing as potentially free.",
+      "quote": "Bill's shaking. And he's like, what? Exponential phenomena don't just happen. That's incredibly, incredibly rare and immediately gets Bill's wheels turning on, what does this mean for the world? If that's actually true, we need to act and do something profoundly different than anyone's ever done before because this enables new things that no one ever thought could be possible.",
+      "importance": "high"
+    },
+    {
+      "insight": "Software piracy emerged as Microsoft's first major business challenge when Altair users copied BASIC without payment.",
+      "quote": "People are pirating the software. This is the discovery of software piracy.",
+      "importance": "high"
+    },
+    {
+      "insight": "The MITS contract's 'best efforts' clause was Microsoft's lifeline despite unfavorable terms, allowing termination if MITS failed to promote BASIC broadly.",
+      "quote": "And that clause is that MITS must use its best efforts to license, promote, and commercialize the basic broadly in the marketplace. And that any failure to do so by MITS would be grounds for termination of the contract by Microsoft.",
+      "importance": "high"
+    },
+    {
+      "insight": "Microsoft's founding insight was selling language interpreters for new hardware to enable programming on emerging microprocessors.",
+      "quote": "Bill has the idea for Microsoft when they're working with it. He's like, oh, this is a computer. Why don't I go off and write an interpreter for basic here and we can sell the basic interpreter for the microprocessor and build a big business.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Altair 8800 and early microcomputers",
+    "Software licensing and piracy in 1970s",
+    "Lakeside Programmers Group origins",
+    "DEC minicomputer disruption as low-end innovation",
+    "Microprocessor-based software business model"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Focus exclusively on core competency (software) rather than diversifying into hardware prematurely.",
+      "how_to": "Bill Gates insisted Microsoft stay in software despite hardware temptations, recognizing their unique strength in software development and licensing."
+    },
+    {
+      "advice": "Secure contractual protections that allow exit if partners underperform or misalign incentives.",
+      "how_to": "The 'best efforts' clause in the MITS contract enabled Microsoft to terminate when MITS wasn't promoting BASIC widely, protecting long-term interests."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Selling a functional computer for $400 was viable when industry standard minicomputers cost $120,000.",
+      "context": "This seemed impossible as the next cheapest computer was a DEC minicomputer at $120,000, making the Altair's price point revolutionary for accessibility and creating a new market."
+    }
+  ],
+  "episode_id": "microsoft-volume-i",
+  "episode_url": "https://podscripts.co/podcasts/acquired/microsoft-volume-i",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T23:03:48.174541",
+  "_name_source": "metadata"
+}

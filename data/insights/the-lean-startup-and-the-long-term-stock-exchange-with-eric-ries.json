@@ -1,0 +1,81 @@
+{
+  "guest_name": "Eric Ries",
+  "expertise_area": "Entrepreneurship, Lean Startup methodology, Long-term stock exchange, Public market reform",
+  "episode_title": "The Long-Term Stock Exchange (LTSE)",
+  "key_insights": [
+    {
+      "insight": "The concept for the Long-Term Stock Exchange originated as an idea at the end of Eric Ries' book 'The Lean Startup'",
+      "quote": "Right at the end, the very last idea in the book, practically.",
+      "importance": "high"
+    },
+    {
+      "insight": "Early test readers of 'The Lean Startup' strongly advised removing the LTSE concept, believing it would destroy the book's credibility",
+      "quote": "the book is fine, except that there's one thing you have to take out. There's this idea at the end of the book about this stock exchange thing. And listen, you basically piss away the credibility you've carefully built up over 299 preceding pages. You just, you flush it all away in one, in one page. It's that bad. You must take it out of the manuscript.",
+      "importance": "high"
+    },
+    {
+      "insight": "LTSE allows companies to create binding pledges to operationalize long-term principles, with real enforcement penalties for non-compliance",
+      "quote": "So the idea of LTSE is companies should commit to these principles by making a binding pledge to operationalize each one. And the flexibility that we have created is so that it doesn't have to be one size fits all... So you make it by sort of registering the implementation of such a pledge with you. It then becomes like a securities violation to break it.",
+      "importance": "high"
+    },
+    {
+      "insight": "LTSE enables progressive voting rights and economic benefits for long-term shareholders",
+      "quote": "So for example, one of my favorites is public companies today, generally speaking, don't know who their owners are... So we believe that every company has the right to know who its long-term investors are, but in exchange for that transparency should reward them, should give them additional voting rights, should give them additional economics, additional superior capital raising opportunities...",
+      "importance": "high"
+    },
+    {
+      "insight": "Short-termism in public markets is widely recognized as a problem but treated as an unchangeable fact like gravity",
+      "quote": "Like everyone's like short-termism. We're living quarter to quarter. We can't make the right investments. We're not really focused on the long-term... And yet, if you ask people, what are we going to do about it? It's like asking, what are we going to do about gravity? You're not going to do anything about it. It's just a fact of life.",
+      "importance": "high"
+    },
+    {
+      "insight": "LTSE provides a framework for companies to resist short-term market pressures by aligning with long-term investors",
+      "quote": "And so like we've attributed, especially in Silicon Valley, we treat the facts of our capital markets and the infrastructure of our financial reality as facts of nature when they are in fact human creations and they're changeable. And for whatever reason, this always struck me as wrong. So LTSE is our attempt to fix that problem by aligning ourselves with the next generation of leaders of companies who have a very different value system than what's come before.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Long-Term Stock Exchange (LTSE)",
+    "Lean Startup methodology",
+    "Public market reform",
+    "Shareholder voting rights",
+    "Progressive dividend structures",
+    "Short-termism in public markets",
+    "Founder-led companies vs. professional management",
+    "Algorithmic trading impact on markets",
+    "Index fund proliferation",
+    "Dual-class share structures"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Companies should make binding pledges to operationalize long-term principles rather than just stating aspirations",
+      "how_to": "Register the implementation of such pledges with LTSE as a certifying body, making violations securities violations"
+    },
+    {
+      "advice": "Long-term investors should seek opportunities to earn enhanced voting rights through demonstrated commitment",
+      "how_to": "Participate in LTSE-listed companies' programs that reward long-term holding with increased voting power and economic benefits"
+    },
+    {
+      "advice": "Founders should consider LTSE as an alternative to dual-class share structures for maintaining long-term vision",
+      "how_to": "List on LTSE where long-term investors can earn their way into privileged classes rather than founders retaining perpetual control"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "The idea for LTSE was initially considered so damaging to Eric Ries' credibility that early readers urged him to remove it from 'The Lean Startup'",
+      "context": "This is contrarian because the LTSE has since been approved by the SEC and raised significant funding, showing the idea had merit despite initial negative reactions"
+    },
+    {
+      "claim": "Short-termism in public markets is treated as an unchangeable fact like gravity, when it's actually a human-created system that can be changed",
+      "context": "This challenges the widespread acceptance of short-termism as inevitable, proposing instead that market structures are designed choices that can be reformed"
+    },
+    {
+      "claim": "Quantitative traders who hold stocks for minutes don't care about company governance because they see no connection between their trades and operational impact",
+      "context": "This is surprising because it reveals a fundamental disconnect in modern markets where traders profit from price movements without considering the real-world consequences of those movements on companies"
+    }
+  ],
+  "episode_id": "the-lean-startup-and-the-long-term-stock-exchange-with-eric-ries",
+  "episode_url": "https://podscripts.co/podcasts/acquired/the-lean-startup-and-the-long-term-stock-exchange-with-eric-ries",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T02:18:48.139663"
+}

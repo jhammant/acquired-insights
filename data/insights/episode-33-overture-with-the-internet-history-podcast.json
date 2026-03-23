@@ -1,0 +1,74 @@
+{
+  "guest_name": "Brian McCullough",
+  "expertise_area": "Internet history, technology acquisitions",
+  "episode_title": "Yahoo's Acquisition of Overture (2003)",
+  "key_insights": [
+    {
+      "insight": "Overture pioneered the pay-per-click (PPC) advertising model which became foundational for modern search advertising",
+      "quote": "One thing that we haven't pointed out is that Overture has pioneered paying per click, CPC, which advertisers love because it's much easier to measure results versus measuring on a CPM basis.",
+      "importance": "high"
+    },
+    {
+      "insight": "Google improved upon Overture's model by introducing quality score (factoring click-through rates) and automated ad approval, making the system more efficient and relevant",
+      "quote": "And Google said, hey, if you've got a credit card, I don't care who you are, throw $50 at us and you can run some ads and see if this works for you.",
+      "importance": "high"
+    },
+    {
+      "insight": "Yahoo acquired Overture to compete with Google but failed due to cultural and integration challenges, ultimately losing the search war",
+      "quote": "It turns out that that was the problem of the acquisition, that it was a huge, on some level, technical headache to integrate the Overture business into Yahoo. But more than anything else, it was a cultural headache, a cultural clash of trying to change Yahoo's business model basically midstream.",
+      "importance": "high"
+    },
+    {
+      "insight": "Yahoo's acquisition of Overture yielded unexpected value through litigation settlement with Google, resulting in nearly $1 billion from selling pre-IPO Google stock",
+      "quote": "Yahoo sells 4.2 million shares of Google, pocketing nearly a billion dollars, which very much boosted its bottom line in that year.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Overture's B2B model was inherently limited because it didn't own the traffic-generating properties, making it dependent on partners like Yahoo",
+      "quote": "They were making everybody tons of money, but they don't own any of the properties that are getting the traffic themselves. So they're operating a business that is incredibly reliant on their partners.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Yahoo failed to recognize that search was becoming more valuable than their traditional display/banner ad business, clinging to a media company identity",
+      "quote": "We're going to be a media organization. And even though they included search, they were like, well, search is sort of just a way to get people to the site. But really, we're a media company that, you know, sells these banner ad impressions.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Pay-per-click (PPC) advertising model",
+    "Quality score in search advertising",
+    "Cultural integration in tech acquisitions",
+    "Patent litigation settlements",
+    "B2B vs B2C business models in search",
+    "Project Panama (Yahoo's failed ad platform)",
+    "Hadoop and open source data technologies"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "When acquiring a company for its technology/business model, prioritize cultural integration to avoid killing the acquired business's effectiveness",
+      "how_to": "You really slow down the fuel into the ecosystem and the machine stops working. So you can't just tell all your customers like, hey, bear with us for two years while we build a better widget here for you guys."
+    },
+    {
+      "advice": "For platform businesses, owning the end-user relationship is critical for long-term sustainability rather than being purely a B2B provider",
+      "how_to": "Without a platform of its own, it was never sustainable in the end. I mean, I see what you're saying. There's got to be some sort of a world where you supply the ammunition to all sides and you're just a neutral arbiter in the middle."
+    },
+    {
+      "advice": "When competing with engineering-driven companies, match their technical capabilities rather than relying solely on acquisitions",
+      "how_to": "Had maybe not the overture acquisition specifically, but had Yahoo not gone down this path with trying to build Panama and compete directly with Google, we would not have seen any, or at least they would have looked very different."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Yahoo's acquisition of Overture was actually beneficial despite failing to beat Google in search",
+      "context": "Yahoo sells 4.2 million shares of Google, pocketing nearly a billion dollars, which very much boosted its bottom line in that year."
+    },
+    {
+      "claim": "Overture's patent weakness was strategic rather than accidental, as they prioritized other innovations over core patent protection",
+      "context": "I don't know why they hadn't done this before. And the quote is, we patented everything else we could think of, a bunch of obscure things like the way we could accept the bids. But these were silly patents. The real patents would have been worth billions."
+    }
+  ],
+  "episode_id": "episode-33-overture-with-the-internet-history-podcast",
+  "episode_url": "https://podscripts.co/podcasts/acquired/episode-33-overture-with-the-internet-history-podcast",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T20:21:44.437338"
+}

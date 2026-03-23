@@ -1,0 +1,83 @@
+{
+  "guest_name": "Mark Zuckerberg",
+  "expertise_area": "Technology entrepreneurship and social connection",
+  "episode_title": "Acquired Live at Chase Center with Mark Zuckerberg",
+  "key_insights": [
+    {
+      "insight": "Learning what matters comes through repeatedly facing challenges and 'hitting your head against different problems'",
+      "quote": "Well, I think you learn what matters to you and what's important and kind of your place in the world through repeatedly hitting your head against different challenges.",
+      "importance": "high"
+    },
+    {
+      "insight": "Meta's identity as a technology company focused on human connection, not specific apps, enables long-term adaptation",
+      "quote": "I think it's that we're a technology company that is focused on human connection, not a specific type of app. So we never thought about ourselves as a website or a social network or anything like that.",
+      "importance": "high"
+    },
+    {
+      "insight": "Valuing shipping and feedback over perfection is crucial for product development",
+      "quote": "But I do think that you want to really have a culture that values shipping and getting things out and getting feedback more than needing always to get great positive accolades from people when you put stuff out.",
+      "importance": "high"
+    },
+    {
+      "insight": "The future of social connection lies in AR glasses that enable presence without looking down at phones",
+      "quote": "So I think what you would like to have is not a phone that you look down at that kind of takes your attention away from the things and the people around you, not just a small screen. I think what you ideally have is glasses.",
+      "importance": "high"
+    },
+    {
+      "insight": "Political misjudgment regarding Meta's role in society was a 20-year strategic mistake",
+      "quote": "I think that the political miscalculation was a 20-year mistake.",
+      "importance": "high"
+    },
+    {
+      "insight": "Open source was fundamental to Meta's ability to build and scale its technology infrastructure",
+      "quote": "I think almost all of the major technology companies at this point are primarily using open source stacks. So yeah, I mean, I don't know. We wouldn't have been able to get built without open source.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "AR holographic displays for social presence",
+    "Open source technology strategy",
+    "Product iteration and feedback loops",
+    "Learning through entrepreneurial challenges",
+    "Technology company organizational structure",
+    "Political responsibility in tech",
+    "AI integration in wearable devices",
+    "Reality Labs investment strategy"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Maintain organizational flexibility by keeping teams lean early to avoid ego investment in single directions",
+      "how_to": "Avoid hiring too many people too early so teams can pivot direction without pride or ego barriers"
+    },
+    {
+      "advice": "Ship products early to test hypotheses and gather feedback rather than waiting for perfection",
+      "how_to": "Release reasonable versions of products to get real-world usage data and improve based on actual user behavior"
+    },
+    {
+      "advice": "Leverage open source to create industry standards that reduce costs and improve supply chains",
+      "how_to": "Build internal technology solutions, then open source them to encourage widespread adoption and standardization"
+    },
+    {
+      "advice": "Embrace challenges as opportunities to learn what truly matters to you and your mission",
+      "how_to": "Reflect on difficult experiences to clarify your values and priorities rather than avoiding discomfort"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Political miscalculation regarding Meta's societal role was a 20-year strategic mistake",
+      "context": "Most leaders frame political challenges as external factors rather than admitting decades-long strategic errors they caused"
+    },
+    {
+      "claim": "Valuing shipping and feedback over perfection and accolades is more important than waiting to release polished products",
+      "context": "Contrary to traditional business wisdom that emphasizes only releasing flawless products to protect brand reputation"
+    },
+    {
+      "claim": "Underestimating the pain of entrepreneurship is necessary to get started and do good things",
+      "context": "Goes against advice that entrepreneurs should fully understand risks and challenges before beginning"
+    }
+  ],
+  "episode_id": "the-mark-zuckerberg-interview",
+  "episode_url": "https://podscripts.co/podcasts/acquired/the-mark-zuckerberg-interview",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T02:29:06.129771"
+}

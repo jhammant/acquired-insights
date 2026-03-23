@@ -1,0 +1,67 @@
+{
+  "guest_name": "Judith Faulkner",
+  "expertise_area": "Healthcare software and electronic health records (EHR) systems",
+  "episode_title": "Epic Systems: The Quiet Giant of Healthcare IT",
+  "key_insights": [
+    {
+      "insight": "Epic's single database architecture (Chronicles) enables perfect integration between clinical and billing systems",
+      "quote": "It all pulls from one single database in Chronicles. And that's what Judy writes here in the 1970s.",
+      "importance": "high"
+    },
+    {
+      "insight": "Epic's near-perfect customer retention is unprecedented in enterprise software",
+      "quote": "they have never lost a single one. Actually we found out that's not totally true they lost one customer once for six months and then that customer came back six months later.",
+      "importance": "high"
+    },
+    {
+      "insight": "Judith Faulkner's entrepreneurial drive stems from her family's unique background in peace activism and small business",
+      "quote": "Judy's mom won a share of the Nobel Peace Prize in 1985.Incredible.So cool.All right, so you've got entrepreneurial DNA.You've got sort of peace-oriented, divergent thinking DNA.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Epic's bootstrapped growth defies conventional venture capital wisdom",
+      "quote": "They never raised any venture capital and they've never done any acquisitions in their 47 years of existence.They dominate an industry... and in total, they raise 70,000 of equity capital and 70,000 of bank debt.Yes. And that's it.",
+      "importance": "high"
+    },
+    {
+      "insight": "The Chronicles database originated from a sudden epiphany about integrated patient care",
+      "quote": "the sun was shining, I was disattentive, I was just sitting there, and suddenly it all came to me. Here's how you build it, the integrated system.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Electronic Health Records (EHR) systems",
+    "Healthcare revenue cycle management",
+    "Healthcare software interoperability",
+    "Enterprise healthcare IT architecture",
+    "Medical database design"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Prioritize solving payment/billing needs before clinical features when selling to healthcare providers",
+      "how_to": "Build billing capabilities first as hospitals adopt software primarily to ensure they get paid, not for clinical improvements"
+    },
+    {
+      "advice": "Use a single unified database for all applications to ensure data consistency and reliability",
+      "how_to": "Design a core database that all modules (clinical, billing, population health) directly access rather than integrating separate systems"
+    },
+    {
+      "advice": "Hire for technical aptitude and train in domain knowledge rather than requiring industry experience",
+      "how_to": "Recruit smart graduates from technical fields (math, computer science) and teach them healthcare specifics on the job"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Avoiding sales, marketing, and discounts creates stronger customer demand in healthcare software",
+      "context": "While competitors aggressively sell and discount, Epic's refusal to engage in traditional sales tactics actually increases demand through product excellence and scarcity"
+    },
+    {
+      "claim": "Permanently staying private enables better long-term product decisions in healthcare technology",
+      "context": "Most software companies face pressure to go public or get acquired, but Epic's independence allows them to avoid short-term investor pressures and maintain control over their mission"
+    }
+  ],
+  "episode_id": "epic-systems-mychart",
+  "episode_url": "https://podscripts.co/podcasts/acquired/epic-systems-mychart",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T18:51:31.375923"
+}

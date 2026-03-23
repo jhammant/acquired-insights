@@ -1,0 +1,77 @@
+{
+  "guest_name": "David Senra",
+  "expertise_area": "Business history and founder biographies",
+  "episode_title": "Acquired Sessions with David Senra",
+  "key_insights": [
+    {
+      "insight": "Charlie Munger's approach to learning through decades of focused reading creates enormous leverage by allowing him to act on single ideas with massive impact",
+      "quote": "I read Barron's all the time for 50 years. I found one idea that I can act on. I made $50 million on that deal. And then I took that 50 million and I gave it to Lee Liu. Lee Liu turned it into $400 million.",
+      "importance": "high"
+    },
+    {
+      "insight": "Studying historical founders provides leverage by compressing decades of wisdom into actionable insights that can be applied immediately",
+      "quote": "It's like human nature has never changed. It will never change. This time is not different. You're just experiencing, the difference is if you don't study the history of the people that came before you, you're just ignorant and making mistakes that people already saw in the past.",
+      "importance": "high"
+    },
+    {
+      "insight": "Podcasting democratizes access to specialized knowledge that wasn't available through traditional broadcast media due to niche content limitations",
+      "quote": "And like the only way to do that before was books. Like there wasn't an audio way to, there wasn't content. There wasn't niche audio content broadly available. And there aren't like several million authors out there. Right. But there's several million podcasters.",
+      "importance": "medium"
+    },
+    {
+      "insight": "When studying historical figures, focus on extracting actionable ideas rather than verifying every factual detail, as clean narratives often graft onto complex fact patterns",
+      "quote": "Not, oh, I'm going to verify for every single word in this book. That's ridiculous. Right. And the truth is always, it is always the case that a clean narrative is grafted onto a fact pattern. And it's like, okay, well, what I care about is the lessons I can learn from the clean narrative, not does the fact pattern, if you had all the facts in totality did it necessarily mean that it you know this was premeditated...",
+      "importance": "medium"
+    },
+    {
+      "insight": "Building a 'mental board of directors' from historical figures allows you to ask 'what would they do?' when facing challenges",
+      "quote": "And so with Charlie, I have like a little Charlie Mungeron my shoulder. I have a little Steve Jobs, a little Edwin Land, a little David Ogilvie, Estee Lauder, Coco Chanel, all these people that have been heroes of mine. James Dyson. And so now I'm presented with a situation like, what would they do?",
+      "importance": "high"
+    },
+    {
+      "insight": "Optimizing for durability rather than growth creates more sustainable businesses because the vast majority of profits come years in the future",
+      "quote": "one thing that we do in Silicon Valley is we overrate, overvalue growth rates and undervalue durability. And he's like, that doesn't make sense for a technology company because all your profits, the vast majority of profits are 20 years in the future. And so if you're trying to optimize for growth and that over-optimization can cause your company to go out of business, you're never going to collect that. You optimize for durability first, dummy.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Charlie Munger's decision-making and learning process",
+    "Historical entrepreneur biography analysis",
+    "Podcasting as educational medium",
+    "Narrative vs. fact-based historical study",
+    "Mental models from historical figures",
+    "Business durability vs. growth optimization"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Study founder biographies to extract actionable ideas rather than getting bogged down in factual verification",
+      "how_to": "Read biographies of great founders and focus on identifying one or two actionable ideas you can apply to your own work or business"
+    },
+    {
+      "advice": "Optimize for long-term durability rather than short-term growth in your business decisions",
+      "how_to": "Ask whether a decision will contribute to profits 10-20 years in the future, not just immediate growth metrics"
+    },
+    {
+      "advice": "Develop a personal 'mental board of directors' from historical figures you admire",
+      "how_to": "Study the lives and decisions of 3-5 historical figures deeply so you can ask 'what would they do?' when facing challenges"
+    },
+    {
+      "advice": "Cultivate a lifelong reading habit as an intellectual foundation",
+      "how_to": "Make reading a daily habit, even if it means visiting libraries or bookstores regularly when you can't afford to buy books"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "You don't have to be the smartest person to succeed; collecting and applying information matters more than raw intelligence",
+      "context": "This contradicts the common belief that intelligence is the primary determinant of success, suggesting instead that information gathering and application can compensate for or exceed cognitive advantages"
+    },
+    {
+      "claim": "When studying historical figures, extracting ideas is more valuable than verifying every factual detail",
+      "context": "This opposes traditional historical research which emphasizes factual accuracy, arguing that for practical application, the lessons from a 'clean narrative' matter more than exhaustive fact-checking"
+    }
+  ],
+  "episode_id": "sessions-david-senra-founders-podcast",
+  "episode_url": "https://podscripts.co/podcasts/acquired/sessions-david-senra-founders-podcast",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T01:13:26.026601"
+}

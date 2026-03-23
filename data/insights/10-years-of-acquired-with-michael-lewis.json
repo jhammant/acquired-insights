@@ -1,0 +1,87 @@
+{
+  "guest_name": "Michael Lewis",
+  "expertise_area": "Author, journalist, and storyteller specializing in business and finance narratives",
+  "episode_title": "Acquired 10-Year Anniversary Holiday Special",
+  "key_insights": [
+    {
+      "insight": "Scarcity creates value in content - releasing fewer, high-quality episodes (8/year) makes each an event rather than commodity",
+      "quote": "We release for the last three years, we've released 12 episodes. The next year we're going to do eight. Eight episodes for the whole year.",
+      "importance": "high"
+    },
+    {
+      "insight": "Having a 'too hard pile' is essential for focus - it's okay to say no to opportunities that exceed your capacity",
+      "quote": "there's a bunch of things that like I'm not intelligently saying no to we used to say this all the time would be like two hard pile",
+      "importance": "high"
+    },
+    {
+      "insight": "Durability comes from weathering crises without losing investor money, as demonstrated by Sequoia post-dot-com crash",
+      "quote": "we looked at each other and you could burn cigarettes on our arms and we wouldn't flinch",
+      "importance": "high"
+    },
+    {
+      "insight": "Research methodology evolved to prioritize expert interviews only after exhausting all public sources",
+      "quote": "Zero ever until about 2023. And now that is the most important way that we research.",
+      "importance": "high"
+    },
+    {
+      "insight": "Maintaining listener trust is paramount - each episode represents a potential churn opportunity if expectations aren't met",
+      "quote": "In the What is Acquired Work Framework, there's a strong element of terror of why it works. We're constantly terrified every time we make an episode.",
+      "importance": "high"
+    },
+    {
+      "insight": "Their successful partnership relies on complementary skills (Ben as builder/storyteller, David as analyst) without status competition",
+      "quote": "It's different, though, than a difference in status. I don't feel that you or I have ever felt we had a difference in status.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Podcast scarcity strategy (NFL analogy)",
+    "Berkshire Hathaway's 'too hard pile' concept",
+    "Sequoia Capital's post-dot-com crash discipline",
+    "Business research methodology evolution",
+    "Listener trust and audience retention",
+    "Founder dynamics in long-term business partnerships",
+    "Creating timeless content",
+    "Evolution from acquisition narratives to broader company stories"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Apply scarcity principle to content creation: Release fewer, higher-quality episodes to increase perceived value",
+      "how_to": "Target 8-12 premium episodes per year instead of frequent low-effort output, treating each as a major event"
+    },
+    {
+      "advice": "Implement a 'too hard pile' for opportunities: Systematically say no to distractions exceeding your capacity",
+      "how_to": "Evaluate opportunities against core mission and competencies, declining those requiring excessive opportunity cost"
+    },
+    {
+      "advice": "Build trust through consistent quality: Treat each content piece as a trust test where failure means audience loss",
+      "how_to": "Before publishing, ask whether the content would make your audience question your expertise or commitment"
+    },
+    {
+      "advice": "Develop complementary partnerships: Find collaborators whose skills fill your gaps without creating status hierarchies",
+      "how_to": "Identify your weaknesses and seek partners who excel in those areas while maintaining equal decision-making authority"
+    },
+    {
+      "advice": "Research methodology: Exhaust all public sources before seeking private insights",
+      "how_to": "Complete thorough review of books, articles, videos and public data before conducting targeted expert interviews for deeper insights"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Releasing only 8 podcast episodes per year is optimal for audience growth and retention",
+      "context": "Contradicts standard podcasting advice requiring constant content output (weekly/daily) to maintain algorithmic favor and audience engagement"
+    },
+    {
+      "claim": "Audiences follow the hosts' genuine interest in topics rather than the topics themselves",
+      "context": "Contrary to niche-content strategy where audiences come for specific subjects; here listeners trust the hosts' curiosity and will follow them to new topics"
+    },
+    {
+      "claim": "Celebrity interview episodes underperform their standard storytelling format despite bigger names",
+      "context": "Goes against expectation that big-name guests (CEOs, celebrities) would boost episode performance; their deep research storytelling format creates more lasting value"
+    }
+  ],
+  "episode_id": "10-years-of-acquired-with-michael-lewis",
+  "episode_url": "https://podscripts.co/podcasts/acquired/10-years-of-acquired-with-michael-lewis",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T16:00:15.205005"
+}

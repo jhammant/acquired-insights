@@ -1,0 +1,72 @@
+{
+  "guest_name": "Acquired - Episode 49",
+  "expertise_area": "Technology acquisitions and IPO analysis",
+  "episode_title": "Stitch Fix IPO",
+  "key_insights": [
+    {
+      "insight": "Stitch Fix's business model combines data science algorithms with human stylist judgment to deliver personalized fashion recommendations",
+      "quote": "Eric had been the VP of data science at Netflix and the chief algorithms officer. So he was the guy at Netflix or it was his team that was responsible for the Netflix recommendation... they really saw retention rates go up. They saw people keeping the packages after they shipped it and not returning as many items.",
+      "importance": "high"
+    },
+    {
+      "insight": "The assisted commerce model works because Amazon's thin margins prevent them from offering similar human styling services at scale",
+      "quote": "This basically assisted commerce niche where it costs some of their margin in order to match you with a stylist and have that stylist do work for you... that amount that they're spending on a stylist is something Amazon really just can't do because their margins are so thin.",
+      "importance": "high"
+    },
+    {
+      "insight": "Stitch Fix customers exhibit declining spending over time, requiring constant new customer acquisition to maintain revenue growth",
+      "quote": "stitch fix is the opposite of that because clients, as they call them, end up spending kind of on average less than half, uh, in the second year of what they spent in the first year. And then it continues to decline from there.",
+      "importance": "high"
+    },
+    {
+      "insight": "The company maintained positive unit economics from the first customer order, making each initial transaction profitable",
+      "quote": "is that their contribution margin positive and profitable on the first first time that somebody orders a fix to pay for, you know, all of the all the variable costs, so responsible here that I'm not only am I not losing money on customers the first time, but I'm actually making money the first time.",
+      "importance": "high"
+    },
+    {
+      "insight": "Early growth was fueled by highly efficient word-of-mouth in a narrow customer segment, making customer acquisition unusually cheap initially",
+      "quote": "In 2016, fiscal 2016, where they do $730 million in revenue, they spend $25 million in advertising... compared to that amount of revenue, that's minuscule.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Assisted commerce",
+    "Netflix-style recommendation engine for fashion",
+    "Customer cohort analysis and declining LTV",
+    "Unit economics positivity",
+    "IPO pricing and market reception disconnect"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "For e-commerce businesses, focus on achieving positive unit economics from the first customer order before scaling",
+      "how_to": "Measure and optimize contribution margin per initial transaction, ensuring variable costs are covered by first purchase revenue"
+    },
+    {
+      "advice": "Balance data science algorithms with human judgment in personalized services",
+      "how_to": "Use data to narrow options and provide stylists with curated choices, but retain human final selection for nuanced preferences"
+    },
+    {
+      "advice": "Monitor customer cohort behavior over time to detect early signs of declining engagement",
+      "how_to": "Track year-over-year spending per customer cohort rather than just aggregate revenue growth"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Stitch Fix's slowing growth rate isn't necessarily a warning sign if unit economics remain strong",
+      "context": "Unlike typical VC-backed companies prioritizing growth at all costs, Stitch Fix maintained profitability focus, making slower growth acceptable to investors who valued sustainable economics over rapid expansion"
+    },
+    {
+      "claim": "The company might benefit from vertical integration by manufacturing its own apparel",
+      "context": "Contrary to relying solely on third-party vendors, Stitch Fix experimented with purchasing manufacturing assets to test making small quantities of apparel, suggesting potential future shift toward owning more of the supply chain"
+    },
+    {
+      "claim": "Word-of-mouth growth in a niche segment can be more scalable than broad marketing campaigns initially",
+      "context": "Stitch Fix achieved $730M revenue with only $25M ad spend, challenging the assumption that e-commerce requires heavy customer acquisition costs and demonstrating efficient growth through product-market fit in a specific customer segment"
+    }
+  ],
+  "episode_id": "episode-49-the-stitch-fix-ipo",
+  "episode_url": "https://podscripts.co/podcasts/acquired/episode-49-the-stitch-fix-ipo",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T21:14:24.634411",
+  "_name_source": "metadata"
+}

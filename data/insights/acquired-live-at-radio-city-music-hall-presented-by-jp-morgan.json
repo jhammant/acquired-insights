@@ -1,0 +1,63 @@
+{
+  "guest_name": "Jamie Dimon, Meredith Kopit Levien, Barry Diller, Andrew Ross Sorkin",
+  "expertise_area": "Business leadership and media",
+  "episode_title": "Acquired Live at Radio City Music Hall",
+  "key_insights": [
+    {
+      "insight": "The Acquired team produced a video special to match the grandeur of Radio City Music Hall, moving beyond a standard podcast episode.",
+      "quote": "We thought that the grandeur of Radio City Music Hall as a venue deserved more than just a standard podcast episode.",
+      "importance": "high"
+    },
+    {
+      "insight": "The special features high-profile CEOs and media figures, including Jamie Dimon, Meredith Kopit Levien, Barry Diller, and Andrew Ross Sorkin.",
+      "quote": "In addition to our conversation with Jamie Diamond, this video special also has the CEO of the New York Times, Meredith Cobit Levian, it's got Barry Diller, it has Andrew Ross Sorkin...",
+      "importance": "high"
+    },
+    {
+      "insight": "The video is released on Spotify alongside regular podcast episodes, leveraging the platform's new video capabilities.",
+      "quote": "Head on over to Spotify. They now have the capability to release full video to our podcast listeners, so we've put it there for you all to watch on any device that you like.",
+      "importance": "medium"
+    },
+    {
+      "insight": "The production aims to create a cinematic universe feel, describing it as the physical embodiment of the Acquired Cinematic Universe in New York City.",
+      "quote": "It is the physical embodiment of the Acquired Cinematic Universe in New York City with the most iconic companies and CEOs.",
+      "importance": "medium"
+    },
+    {
+      "insight": "The special includes fun cameos from recognizable audience faces, adding an entertaining, live-event atmosphere.",
+      "quote": "and some fun cameos with faces that you may recognize in the audience.",
+      "importance": "low"
+    },
+    {
+      "insight": "Months of preparation were required to dial in the production quality for the live show.",
+      "quote": "Well, after months of getting it all dialed in just right, we are finally releasing the full version of our big Radio City live show from this summer in full video for all of you to see.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "video podcast production",
+    "live event streaming",
+    "celebrity CEO interviews",
+    "media industry trends",
+    "Spotify video rollout"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Consider producing video specials for live events to elevate audience engagement beyond audio-only formats.",
+      "how_to": "Invest in multi-camera filming and editing to create a concert-film style experience, then host the video on platforms that support video podcasts."
+    },
+    {
+      "advice": "Leverage platform capabilities (e.g., Spotify's video support) to distribute video content alongside existing podcast episodes.",
+      "how_to": "Check the platform's upload specifications, encode video appropriately, and publish it as a companion to your regular audio feed."
+    },
+    {
+      "advice": "Feature high-profile guests from relevant industries to attract broader audiences and add credibility to special productions.",
+      "how_to": "Reach out to CEOs, leaders, or notable figures whose expertise aligns with the event's theme, and secure their participation well in advance."
+    }
+  ],
+  "contrarian_claims": [],
+  "episode_id": "acquired-live-at-radio-city-music-hall-presented-by-jp-morgan",
+  "episode_url": "https://podscripts.co/podcasts/acquired/acquired-live-at-radio-city-music-hall-presented-by-jp-morgan",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T16:30:04.569073"
+}

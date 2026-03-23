@@ -1,0 +1,71 @@
+{
+  "guest_name": "Nolan Bushnell",
+  "expertise_area": "Video game industry entrepreneurship",
+  "episode_title": "Atari",
+  "key_insights": [
+    {
+      "insight": "Early entrepreneurial validation through small-scale testing proves market demand before scaling",
+      "quote": "At the end of the day, I mean, this is an hour and a half's work, at the end of the day, I had five bucks. This is in a world in which my allowance was 15 cents a week.",
+      "importance": "high"
+    },
+    {
+      "insight": "The most valuable board members expose your knowledge gaps through probing questions",
+      "quote": "He had this ability to ask me a question about my own company that I didn't know. But the minute he asked it, I knew I should have known then.",
+      "importance": "high"
+    },
+    {
+      "insight": "Exceptional unit economics can validate a product concept rapidly even with rudimentary prototypes",
+      "quote": "The game was making over $300 a week. And that's like 3X what a normal game would make, right? Oh, yeah. And the bill of materials on the machine was $325.",
+      "importance": "high"
+    },
+    {
+      "insight": "Revolutionary inventory management enables hardware startups to scale without significant capital",
+      "quote": "So we were turning inventory 28 times a year. Oh, wow. That's like Amazon levels.",
+      "importance": "high"
+    },
+    {
+      "insight": "Deliberate culture design creates meritocratic advantages in early-stage companies",
+      "quote": "And so we encapsulated equal pay for equal work, very first one in Silicon Valley.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Coin-operated arcade game economics",
+    "Early semiconductor cost reduction impact",
+    "Inventory turnover optimization in hardware startups",
+    "Merit-based company culture design",
+    "Video game prototyping and market testing"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Set hard deadlines for prototypes by committing to sales conversations first",
+      "how_to": "Tell potential customers you'll deliver a working prototype in X weeks to force timely completion and market validation"
+    },
+    {
+      "advice": "Validate your business model by operating it yourself before seeking external scale",
+      "how_to": "Start by delivering your product/service directly to customers to understand unit economics and operational realities"
+    },
+    {
+      "advice": "Explicitly define company values around fairness and meritocracy from day one",
+      "how_to": "Create a written constitution or manifesto stating core principles like equal pay for equal work"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Early video games like Pong were analog, not digital",
+      "context": "Most historical accounts emphasize digital origins, but Pong used analog RC time constants for gameplay mechanics, challenging the assumption that early video games were purely digital"
+    },
+    {
+      "claim": "Atari implemented equal pay for equal work in the 1970s, ahead of Silicon Valley norms",
+      "context": "1970s Silicon Valley wasn't known for gender pay equality, but Atari's company manifesto predated widespread adoption of such practices in the tech industry"
+    },
+    {
+      "claim": "Achieving 28 inventory turns per year in a 1970s hardware startup was exceptional (comparable to modern Amazon)",
+      "context": "Such inventory efficiency is rare even today for physical products, let alone 1970s semiconductor-based goods, defying expectations for hardware startups of that era"
+    }
+  ],
+  "episode_id": "season-5-episode-5-atari-with-nolan-bushnell",
+  "episode_url": "https://podscripts.co/podcasts/acquired/season-5-episode-5-atari-with-nolan-bushnell",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T01:03:49.089749"
+}

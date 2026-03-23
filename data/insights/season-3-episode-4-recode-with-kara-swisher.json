@@ -1,0 +1,79 @@
+{
+  "guest_name": "Kara Swisher",
+  "expertise_area": "Technology journalism and media entrepreneurship",
+  "episode_title": "The Acquisition of Recode by Vox Media",
+  "key_insights": [
+    {
+      "insight": "Kara Swisher immediately recognized the transformative potential of the internet when she first encountered it, seeing it as obvious while others dismissed it.",
+      "quote": "Yeah, I got it right away. It's sort of like seeing a movie and going, oh, like, you know, I think I just saw it.",
+      "importance": "high"
+    },
+    {
+      "insight": "Doing excellent work provides professional protection regardless of workplace politics or biases.",
+      "quote": "Like if you do the work, nobody can hurt you ever. Like a lot of people that come to me with political issues at the company, I'm like, do the work.",
+      "importance": "high"
+    },
+    {
+      "insight": "The All Things Digital conference was initially conceived as a way to prove the value of internet coverage to Wall Street Journal management by generating significant profits.",
+      "quote": "Yes, yes, 100%. Like, here's some money, here's some millions for you, you know, and profits and what reporter brings millions and profits in and you know, they don't bring $10.",
+      "importance": "high"
+    },
+    {
+      "insight": "Traditional media companies like News Corp didn't understand or value internet businesses because they viewed them as adjuncts that would go away, not as core to their future.",
+      "quote": "They saw it as something to beat. They thought it was going to go away. This was not uncommon at newspapers.",
+      "importance": "high"
+    },
+    {
+      "insight": "Kara Swisher pushed for selling Recode to Vox because she saw the dangers of VC-funded media companies engaging in a 'race to the bottom' that would hurt quality journalism.",
+      "quote": "And so I thought we got to sell. I was pushing hard, pushing Walt hard. And how far into the business was this? Six months. I was like, no, no, no. This could go very wrong for us with the money we have.",
+      "importance": "high"
+    },
+    {
+      "insight": "Recode's approach was to maintain independence by not cultivating access-dependent journalism, yet still getting scoops through thorough reporting.",
+      "quote": "But at the same time, and we got the scoops whether we had access or not. Like they gave us access. Great. If they didn't, fuck you. Like, you know what I mean? Like, that's the kind of thing we feel like. Don't give a great. I'm good without you.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Social media platforms like Facebook primarily benefit the platforms themselves rather than journalists, who don't see meaningful financial returns from engagement.",
+      "quote": "Like, I don't need it. I have 700,000. They're not making me money. Those also aren't your users. I'm like, I don't need it. I have 700,000. They're not making me money. Those also aren't your users. They're Facebook users.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Technology journalism",
+    "Media entrepreneurship",
+    "Internet business models",
+    "Conference-based media businesses",
+    "VC funding in media",
+    "Journalistic independence",
+    "Social media limitations for journalists"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Focus on doing excellent work as your primary professional protection",
+      "how_to": "Consistently produce high-quality reporting and content that provides clear value, making your contributions undeniable regardless of workplace politics"
+    },
+    {
+      "advice": "Create profitable side ventures to gain independence from traditional media employers",
+      "how_to": "Develop money-making projects (like conferences) that demonstrate your value and give you leverage to negotiate autonomy"
+    },
+    {
+      "advice": "Be skeptical of VC funding models for journalism",
+      "how_to": "Recognize that VC-driven media often prioritizes growth over quality, and consider alternative funding or acquisition paths that preserve journalistic integrity"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Social media engagement doesn't translate to financial benefit for journalists",
+      "context": "Contrary to the belief that building large followings on platforms like Twitter or Facebook helps journalists monetize their work, Kara found these platforms primarily benefited themselves without providing meaningful revenue to creators"
+    },
+    {
+      "claim": "Traditional media companies misunderstood the internet as a passing fad",
+      "context": "While many assumed established media would naturally adapt to and benefit from the internet, companies like News Corp viewed it as something temporary that would 'go away' rather than a fundamental shift requiring integration"
+    }
+  ],
+  "episode_id": "season-3-episode-4-recode-with-kara-swisher",
+  "episode_url": "https://podscripts.co/podcasts/acquired/season-3-episode-4-recode-with-kara-swisher",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T00:33:17.842421"
+}

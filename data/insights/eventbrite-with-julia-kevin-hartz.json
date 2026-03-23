@@ -1,0 +1,69 @@
+{
+  "guest_name": "Julia Hartz, Kevin Hartz",
+  "expertise_area": "Event ticketing platform and entrepreneurship",
+  "episode_title": "Season 7, Episode 2: The Story of Eventbrite",
+  "key_insights": [
+    {
+      "insight": "They deliberately bootstrapped for two years to polish product-market fit before seeking external funding",
+      "quote": "We really wanted to polish the product. It didn't require a lot of infrastructure. It was just the three of us. So for a long time, I mean, I think close to two years, we just wanted to get product market fit, build this business.",
+      "importance": "high"
+    },
+    {
+      "insight": "Initial investors dismissed their vision as serving only niche offline event markets",
+      "quote": "Nobody wanted to invest in us. They were thinking, what is this strange business of these not large concert events, but everything under the sun that our creators, our event holders and merchants were publishing.",
+      "importance": "high"
+    },
+    {
+      "insight": "Their core hypothesis was tapping into the 'fatty middle' of global event creators overlooked by traditional sizing",
+      "quote": "Our hypothesis was that there were far more people trying to sell tickets to events than, you know, anybody had ever sized because it was offline. And that the, you know, kind of fatty middle between, you know, the top of the pyramid being large arenas and the bottom being backyard barbecues and birthday parties, that there would be this really rich, interesting middle layer that was global.",
+      "importance": "high"
+    },
+    {
+      "insight": "Their IPO strategy centered customer stories to help investors understand their unique business model",
+      "quote": "One was making sure that our public debut was rooted in the, the creators,, and their stories, that we put them front and center, and that we actually used them to get investors really on board and understanding our business.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Staying private longer provided beneficial market scrutiny they viewed as a 'great antiseptic' for business discipline",
+      "quote": "I think, yes, we stayed private pretty long, but I think that we always had an idea of Eventbrite being a public company. I think that being in the public markets sheds light on your business. Light is a great antiseptic and a great way to be a lean and thoughtful and high-performing company.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Event ticketing for micro-events and long-tail creators",
+    "Bootstrapping vs. venture funding strategies",
+    "Product-market fit through organic adoption",
+    "IPO process and direct listing considerations",
+    "SPACs as alternative to traditional IPO",
+    "Building two-sided marketplaces",
+    "Organic growth through SEO and word-of-mouth"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Focus on achieving product-market fit before seeking significant external funding",
+      "how_to": "Spend time building and refining your product with early users through bootstrapping to understand real customer needs before taking dilution"
+    },
+    {
+      "advice": "Use customer stories to help investors understand your business during an IPO",
+      "how_to": "Feature real creators and their experiences prominently in your roadshow presentations to demonstrate market validation"
+    },
+    {
+      "advice": "Design your platform to convert attendees into creators",
+      "how_to": "Create seamless experiences where event attendees naturally discover and start using your platform to create their own events"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Traditional TAM analysis is not helpful for platform businesses enabling human experiences",
+      "context": "Julia argues that for businesses like Eventbrite that enable human experiences (referencing Vemp), traditional TAM calculations are fruitless exercises because the value comes from the platform's network effects and real-time data, not top-down market sizing."
+    },
+    {
+      "claim": "Staying private longer can be strategically advantageous despite market pressure to go public",
+      "context": "While many companies felt pressure to go public during the 2014-2019 period, Eventbrite deliberately stayed private until hitting specific revenue and profitability thresholds, believing public market scrutiny would provide beneficial 'antiseptic' effects for business discipline."
+    }
+  ],
+  "episode_id": "eventbrite-with-julia-kevin-hartz",
+  "episode_url": "https://podscripts.co/podcasts/acquired/eventbrite-with-julia-kevin-hartz",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T21:50:13.285915"
+}

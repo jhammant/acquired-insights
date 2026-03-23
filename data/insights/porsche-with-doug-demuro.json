@@ -1,0 +1,59 @@
+{
+  "guest_name": "Doug DeMuro",
+  "expertise_area": "automotive journalism and Porsche history",
+  "episode_title": "The Story of Porsche",
+  "key_insights": [
+    {
+      "insight": "West Germany's postwar industrial policy gave Porsche royalties on every Beetle sold and imposed 95% tax rates to force profit reinvestment into factories and R&D as a Cold War strategy.",
+      "quote": "So West Germany does is they create one of the oddest tax incentive systems I've ever seen... we are going to create all the incentives such that you will plow all of the money, all these royalties we're giving you from the Beetles, etc. into building up your production capabilities and investing in R&D and new models and etc.",
+      "importance": "high"
+    },
+    {
+      "insight": "The Porsche 911 got its name because Peugeot held a French trademark on any car model with a zero in the middle (like 205), forcing Porsche to change 901 to 911 by using existing badges.",
+      "quote": "Peugeot, of all companies, had a trademark in France for any car with a model name of any number, any Roman number, with a zero in the middle and then any other number. So X, zero, X... Now, the story that I hear, have heard about this, is that they said, well, we got these badges that say 9-0-1. Why don't we do 9-1-1 because we have the 9 and the 1 already?",
+      "importance": "medium"
+    },
+    {
+      "insight": "Ferry Porsche's vision was creating cars usable in diverse settings\u2014from safaris to Le Mans to city streets\u2014unlike competitors focused solely on racing or luxury.",
+      "quote": "We have the only car that can go from an East African safari to Le Mans, then to the theater, and then to the streets of New York.",
+      "importance": "high"
+    },
+    {
+      "insight": "Porsche's early financial stability came from Beetle royalties, allowing them to invest in engineering despite being a small postwar manufacturer.",
+      "quote": "It was enough that it was very meaningful, very meaningful cash flow. And probably not even, at the time, not even clear just how amazing it would be.",
+      "importance": "high"
+    },
+    {
+      "insight": "Ferdinand Porsche was not just a Nazi party member but a close personal associate of Hitler and SS member, challenging narratives of coerced collaboration.",
+      "quote": "Ferdinand Porsche and many other folks in the family and in the early Porsche and Volkswagen, as we will see days, were also huge Nazis. And Ferdinand himself not just was a Nazi, but was a very close personal associate of Adolf Hitler. He was a member of the SS.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Volkswagen Beetle royalties and Porsche's postwar deal",
+    "Peugeot trademark conflict leading to 911 naming",
+    "West German 95% marginal tax policy for industrial reinvestment",
+    "Porsche's dual-purpose vehicle philosophy (daily driver + track car)",
+    "Ferdinand Porsche's SS membership and Nazi collaboration"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Analyze how historical government policies can create enduring competitive advantages for companies.",
+      "how_to": "Research postwar industrial policies in your industry's home country to identify latent advantages from past programs like tax incentives or royalty structures."
+    },
+    {
+      "advice": "Design products that bridge practical utility and aspirational performance to broaden market appeal.",
+      "how_to": "Identify core user needs that combine daily usability with enthusiast appeal in your product category, similar to Porsche's daily driver/sports car balance."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "The Porsche 911's naming resulted from trademark avoidance rather than internal engineering project sequencing.",
+      "context": "Contrary to the belief that Porsche model numbers reflect sequential projects, the 911 name came specifically to circumvent Peugeot's French trademark on 'X0X' naming patterns, not from an engineering project count."
+    }
+  ],
+  "episode_id": "porsche-with-doug-demuro",
+  "episode_url": "https://podscripts.co/podcasts/acquired/porsche-with-doug-demuro",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T23:30:08.215360"
+}

@@ -1,0 +1,81 @@
+{
+  "guest_name": "Michael Ovitz",
+  "expertise_area": "Talent agency and entertainment industry deal-making",
+  "episode_title": "Season 9, Episode 8",
+  "key_insights": [
+    {
+      "insight": "Ovitz helped Michael Crichton overcome writer's block by developing the Jurassic Park concept through weekly lunches and connecting him with Steven Spielberg.",
+      "quote": "I looked at him and I said, wow, my young son likes dinosaurs, I like dinosaurs, and my dad likes dinosaurs. This is really an extraordinarily interesting idea.",
+      "importance": "high"
+    },
+    {
+      "insight": "CAA's packaging model controlled all deal elements (script, director, stars) to dictate terms with studios, eliminating their ability to negotiate piecemeal.",
+      "quote": "By controlled all the elements, you mean the script, the director, the stars? Everything. Everything. It was in our client's best interest for us to go with a package to negotiate because the counterparty, they had no choice.",
+      "importance": "high"
+    },
+    {
+      "insight": "CAA shifted talent compensation from flat fees to gross participation deals, exemplified by keeping 50% of Jurassic Park's billion-dollar gross.",
+      "quote": "Jurassic Park went on to gross a billion dollars... And your team, the creative team and CAA kept 50% of that billion plus.",
+      "importance": "high"
+    },
+    {
+      "insight": "CAA's Coca-Cola campaign used 35-40 demographic-specific commercials (including polar bears) for the same budget as 7 generic ads, leveraging agency talent.",
+      "quote": "We said, look, for the same money you're spending, we're going to do 30 to 40 commercials a year... We're going to do a mascot for you. Polar bears.",
+      "importance": "medium"
+    },
+    {
+      "insight": "CAA assigned multiple agents per client via team-based service to prevent relationship burnout and achieve near-zero client churn over 25 years.",
+      "quote": "We went ahead and put teams on people. We had some clients that burned through three, four, five agents, but they never left us.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Lou Wasserman's MCA-Universal monopoly exemplified the conflict where agents became studio bosses to capture 90% economics instead of 10% agency fees.",
+      "quote": "He made a decision. First, he bought the pre-1948 Paramount Library for Universal, and he made a decision, basically, that it was better economics on the other side of the deal. Why take 10% when you can have 90?",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Talent packaging in Hollywood",
+    "Jurassic Park deal structure",
+    "Gross participation deals",
+    "Coca-Cola polar bear advertising campaign",
+    "Talent agency team structure",
+    "Studio-agency conflicts of interest"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Package talent deals by controlling all elements (script, director, stars) before approaching studios",
+      "how_to": "Assemble complete creative packages including attached talent, script, and director to eliminate studio negotiation leverage"
+    },
+    {
+      "advice": "Implement team-based client service with multiple agents per client",
+      "how_to": "Create agent teams that collaborate on client strategy and coverage to prevent relationship burnout and increase retention"
+    },
+    {
+      "advice": "Negotiate gross participation deals for talent instead of flat fees",
+      "how_to": "Structure compensation as percentage of gross profits rather than relying solely on upfront payments"
+    },
+    {
+      "advice": "Develop cross-demographic marketing campaigns using agency talent",
+      "how_to": "Create multiple tailored advertisements for different audience segments instead of generic one-size-fits-all approaches"
+    },
+    {
+      "advice": "Read widely across publications to anticipate cultural trends",
+      "how_to": "Assign staff to monitor diverse magazines (e.g., Golf Digest, Vogue) for emerging cultural insights six months ahead of mainstream awareness"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Hollywood agents are fiercely loyal to clients, contrary to the money-grubbing stereotype",
+      "context": "Ovitz states that agents he knew and competed against were 'vigorously and ferociously loyal' to clients, challenging the industry's perception of agents as disloyal and short-sighted"
+    },
+    {
+      "claim": "CAA's talent sharing model created positive-sum games where competitors saw zero-sum",
+      "context": "While others believed sharing talent reduced individual value (zero-sum), Ovitz argued that packaging talent together increased the overall pie, making it positive-sum for all parties"
+    }
+  ],
+  "episode_id": "caa-with-michael-ovitz",
+  "episode_url": "https://podscripts.co/podcasts/acquired/caa-with-michael-ovitz",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T04:20:16.422207"
+}

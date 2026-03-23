@@ -1,0 +1,68 @@
+{
+  "guest_name": "Stuart Butterfield",
+  "expertise_area": "Technology entrepreneurship and consumer internet products",
+  "episode_title": "The History of Slack: From Flickr to Enterprise Communication",
+  "key_insights": [
+    {
+      "insight": "The pivot from failed game Glitch to Slack happened rapidly after recognizing their internal tool Line Feed had product potential.",
+      "quote": "By the end of the week, we're like, yeah, we're doing this.",
+      "importance": "high"
+    },
+    {
+      "insight": "Slack's name originated as an internal code name that stuck, with a meaningful but unused acronym.",
+      "quote": "Slack. I love the word Slack. And the acronym is searchable Log of All Conversation and Knowledge, S-L-A-C-K.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Early Slack was extremely basic - just IRC with minimal UI improvements before Metalab's involvement.",
+      "quote": "It was like IRC. Metalab had not been involved yet... it was just text.",
+      "importance": "high"
+    },
+    {
+      "insight": "Stuart's reflection on selling Flickr early shows how fundraising context has changed dramatically since 2004.",
+      "quote": "Nobody would ever do that. Like never, ever, ever would somebody do that.",
+      "importance": "high"
+    },
+    {
+      "insight": "The team's shared trauma from Glitch's failure created strong bonds that drove Slack's success.",
+      "quote": "When you go through a trauma together with a group of people, you get bound together and you just want to keep working.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Flickr Yahoo acquisition",
+    "Glitch/TinySpec failure and pivot",
+    "Slack naming and acronym",
+    "Line Feed internal tool",
+    "Metalab UI redesign",
+    "Enterprise adoption through word-of-mouth"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Use creative constraints to spark innovation (like the 5k website competition)",
+      "how_to": "Implement artificial limitations in projects to force creative solutions"
+    },
+    {
+      "advice": "Handle layoffs with extreme humanity to preserve team loyalty and future rehiring potential",
+      "how_to": "Provide job placement support and maintain positive relationships with laid-off employees"
+    },
+    {
+      "advice": "Prioritize frictionless onboarding for enterprise products to drive viral adoption",
+      "how_to": "Make signup and initial use so easy that teams adopt without IT involvement"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Selling Flickr for $22-25 million was the correct decision despite seeming early by today's standards",
+      "context": "In 2004, there was no venture capital for consumer dreams like Flickr, making acquisition the only viable path"
+    },
+    {
+      "claim": "Building a non-violent MMO (Glitch) was a worthwhile pursuit despite its commercial failure",
+      "context": "The team believed in creating positive online experiences, and the attempt led to Slack's creation"
+    }
+  ],
+  "episode_id": "the-slack-dpo",
+  "episode_url": "https://podscripts.co/podcasts/acquired/the-slack-dpo",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T02:48:59.481847"
+}

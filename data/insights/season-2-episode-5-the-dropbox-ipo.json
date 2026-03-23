@@ -1,0 +1,79 @@
+{
+  "guest_name": "Acquired - Season 2, Episode 5",
+  "expertise_area": "Technology acquisitions and IPO analysis",
+  "episode_title": "Episode Two, Season Five: Dropbox IPO Analysis",
+  "key_insights": [
+    {
+      "insight": "Dropbox was founded after Drew Houston forgot his thumb drive on a bus, prompting him to code a file sync solution.",
+      "quote": "Drew gets on it in Boston. He's intending to do a bunch of work on Accolade on the bus. He opens up his laptop and he realizes he's forgotten his thumb drive.",
+      "importance": "high"
+    },
+    {
+      "insight": "The initial Dropbox demo video went viral on Hacker News, Reddit, and Digg, driving early user acquisition.",
+      "quote": "They make the video and then they post the video on Hacker News on Reddit, which Reddit had been in the first batch of Y Combinator. And Digg, which was Digg was huge at the time. The video goes viral.",
+      "importance": "high"
+    },
+    {
+      "insight": "Steve Jobs attempted to acquire Dropbox for about $1 billion, dismissing it as merely a feature that Apple would crush with iCloud.",
+      "quote": "You're a feature. You're not a product. You're not a company.",
+      "importance": "high"
+    },
+    {
+      "insight": "Despite raising massive later rounds, Dropbox founders retained high ownership through low dilution, with Drew owning ~25% at IPO.",
+      "quote": "you know, drew still owns 25% of the company. That's incredible.",
+      "importance": "medium"
+    },
+    {
+      "insight": "After a failed platform expansion (2013-2016), Dropbox refocused on its core file sync product under COO Dennis Woodside, returning to profitability.",
+      "quote": "They kill mailbox, they kill carousel, they kill the developer platform. They way scale back the, um, the, uh, sort of enterprise aspect of Dropbox for business. And they refocus on the core customer base.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Dropbox founding story",
+    "Y Combinator summer program",
+    "Freemium business model",
+    "Steve Jobs acquisition attempt",
+    "Platform pivot and retreat",
+    "Data center migration",
+    "Referral viral growth",
+    "Hacker News launch"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Solve a personal pain point to ensure authentic product-market fit.",
+      "how_to": "Build a solution for your own frustration, as Drew did with the forgotten thumb drive."
+    },
+    {
+      "advice": "Use viral referral programs to drive low-cost user acquisition.",
+      "how_to": "Offer incremental storage rewards for each friend who signs up, as Dropbox did with 250MB per referral."
+    },
+    {
+      "advice": "Maintain a lean, engineer-focused team in early stages to preserve cash flow and focus.",
+      "how_to": "Hire primarily engineers and avoid adding non-essential business roles until product-market fit is proven."
+    },
+    {
+      "advice": "When diversifying, ruthlessly kill non-core projects that distract from the main value proposition.",
+      "how_to": "Follow Dropbox's 2016 refocus: shut down Carousel, Mailbox, and the developer platform to return to core file sync."
+    },
+    {
+      "advice": "Invest in proprietary infrastructure to reduce long-term cost of goods sold.",
+      "how_to": "Build your own data centers instead of relying on public cloud, as Dropbox did to lower COGS while scaling."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Raising fewer funding rounds with minimal dilution can lead to better founder outcomes than following standard VC advice.",
+      "context": "While typical startups sell 20-30% per round, Dropbox sold only 6% in its Series B and retained 25% founder ownership at IPO, contrary to conventional dilution expectations."
+    },
+    {
+      "claim": "Being cash-flow positive early allowed Dropbox to resist pressure to aggressively monetize consumers and avoid missteps.",
+      "context": "Despite massive funding, Dropbox remained lean and profitable, enabling them to wait for the right moment to expand rather than forcing premature monetization."
+    }
+  ],
+  "episode_id": "season-2-episode-5-the-dropbox-ipo",
+  "episode_url": "https://podscripts.co/podcasts/acquired/season-2-episode-5-the-dropbox-ipo",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T23:59:31.859263",
+  "_name_source": "metadata"
+}

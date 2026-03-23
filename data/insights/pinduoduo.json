@@ -1,0 +1,78 @@
+{
+  "guest_name": "Acquired",
+  "expertise_area": "",
+  "episode_title": "Season 7, Episode 1 of Acquired",
+  "key_insights": [
+    {
+      "insight": "Pinduoduo's core mechanic is team buying, showing two prices per item with a team price ~40% lower that requires recruiting friends via WeChat to unlock the discount.",
+      "quote": "You see two prices for every item. One price is the individual price... right next to it though is a big bright saturated bold red color of the team buying button which also happens to be at a price that is typically about 40 percent lower than the individual buying button.",
+      "importance": "high"
+    },
+    {
+      "insight": "The company charges an ultra-low marketplace take rate of about 0.6%, far below competitors like Amazon (30%+), Alibaba/JD (10-30%), and Tmall/Taobao (~5%).",
+      "quote": "We'll make it super, super small, like less than 1% of the transaction we'll take as a cut for our marketplace fee... Amazon takes... 30 plus percent... Alibaba and JD are taking... 10 to 30%... Tmall and Taobao are like 5%... So they settle here on like 0.6 percent.",
+      "importance": "high"
+    },
+    {
+      "insight": "Pinduoduo leverages WeChat mini programs, with 233 million users primarily accessing the service through the mini program, giving it massive reach without a standalone app.",
+      "quote": "PDD is the only one. They have 233 million users that interact primarily through the WeChat mini program, which is a fully featured Pinduoduo app. All the same features are in there as in the native app.",
+      "importance": "high"
+    },
+    {
+      "insight": "The platform successfully targets tier 3/4 cities and a predominantly female audience (mostly 25-35 year olds), bringing first-time e-commerce users into the ecosystem via low-cost essentials.",
+      "quote": "They were able to effectively reach people in tier three and tier four cities. And they were able to also reach a dramatically female audience. I think it's something like mostly 25 to 35 year old females in these tier three and four cities.",
+      "importance": "high"
+    },
+    {
+      "insight": "Pinduoduo's browse-centric, algorithmic feed (not search-driven) enables longer shipping times because users discover needs rather than search for immediate purchases.",
+      "quote": "Pinduoduo's insight is you know're going to feature stuff that people need, but we're not going to make it an intent-based system. We're just going to show people... things we think their friends are buying and thus might influence them to buy. And it's basically a newsfeed of stuff that you can purchase.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Team buying (social commerce)",
+    "WeChat mini programs",
+    "Ultra-low marketplace take rate (0.6%)",
+    "Tier 3/4 city e-commerce",
+    "Browse-centric feed",
+    "Network effects",
+    "Tencent strategic investment"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Leverage existing social platforms (e.g., WeChat) for distribution and payments instead of building a standalone app.",
+      "how_to": "Integrate with the platform's mini-program ecosystem and use its payment and social graph for viral growth and reduced friction."
+    },
+    {
+      "advice": "Implement a dual-pricing model with a steep discount for group purchases to incentivize user recruitment.",
+      "how_to": "Show individual and team prices; set the team price ~40% lower; require a small group (e.g., 2-5) to unlock discount via social sharing on the platform."
+    },
+    {
+      "advice": "Target underserved demographics with low-cost, high-frequency essentials to build habit and trust.",
+      "how_to": "Focus on tier 3/4 cities and female shoppers; offer staples like groceries, tissues at low price points to drive repeat usage."
+    },
+    {
+      "advice": "Adopt an ultra-low take rate to attract sellers and enable network effects.",
+      "how_to": "Charge <1% marketplace fee, significantly below competitors, to incentivize seller onboarding and increase gross merchandise volume."
+    },
+    {
+      "advice": "Use a browse-centric, algorithmic feed rather than search to accommodate longer shipping times.",
+      "how_to": "Curate a personalized feed of needed items; rely on discovery rather than intent, allowing slower, cheaper logistics to be acceptable to users."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Long shipping times can be acceptable in e-commerce when the experience is browse-driven and social.",
+      "context": "This contradicts the widespread belief that fast shipping (e.g., Amazon Prime) is essential for e-commerce success."
+    },
+    {
+      "claim": "A marketplace can thrive with a 0.6% take rate, far below industry norms, by relying on volume and network effects.",
+      "context": "Most marketplaces assume they need 10-30% take rates to be profitable; Pinduoduo's ultra-low rate challenges that assumption."
+    }
+  ],
+  "episode_id": "pinduoduo",
+  "episode_url": "https://podscripts.co/podcasts/acquired/pinduoduo",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T23:24:44.786831",
+  "_name_source": "metadata"
+}

@@ -1,0 +1,79 @@
+{
+  "guest_name": "Todd Bishop",
+  "expertise_area": "Technology journalism and publishing industry, specifically Facebook's acquisition of Push Pop Press and Instant Articles",
+  "episode_title": "Facebook's acquisition of Push Pop Press",
+  "key_insights": [
+    {
+      "insight": "The acquisition of Push Pop Press was primarily a talent acquisition (people) secondarily a technology acquisition.",
+      "quote": "All right.So even before you read their press release, I said that it's primarily a people acquisition, secondarily a technology acquisition.And it sure sounds like we're in agreement there.",
+      "importance": "high"
+    },
+    {
+      "insight": "Push Pop Press created immersive, beautiful interactive book experiences, exemplified by their work with Al Gore's 'Our Choice' app.",
+      "quote": "And it was an attempt to reimagine the book.What does the book look like on a mobile computer,both tablets and phones, smartphones?And the first book that they launched was in conjunction with Al Gore, um, who interestingly was an Apple board member.And also, um, uh, at the time, I believe still affiliated with, uh, venture capital from KleinerPerkins, which was an investor in nest. Um, and, uh, they worked with him to launch his book called our choice, uh,which was about the environment. Um, and it was an incredibly beautiful app.",
+      "importance": "high"
+    },
+    {
+      "insight": "Facebook Instant Articles load 10x faster than regular web articles (8 seconds vs instant load), significantly reducing bounce rates on mobile.",
+      "quote": "Yeah.And to put some numbers behind how much faster it is, they say an average web page article takes about eight seconds to load.And people just bounce off that a tremendous amount.Especially on mobile.Yeah.And they say it's 10 times faster in an instant article.",
+      "importance": "high"
+    },
+    {
+      "insight": "Instant Articles represent a publishing mindset shift where creators leverage platforms where users already are, rather than insisting users come to their own sites.",
+      "quote": "But when you start talking about the monetization,that's when it starts to go, okay, well, to go back to your dog park analogy,maybe I'll let Facebook, I don't know.I don't want to say.Lick my face, yeah.Exactly.That's much better than what I was going to say.Thank you.So, yeah, I mean, that is the thing.We've actually experimented with instant articles a little bit.",
+      "importance": "high"
+    },
+    {
+      "insight": "In Instant Articles, publishers keep 100% of ad revenue if they sell ads themselves, but Facebook takes 30% if Facebook sells the ads within the article.",
+      "quote": "Now publishers can too,but, and if publishers sell the ads in the article, they keep a hundred percent of the revenue,but Facebook can also sell in and then they keep 30% of the revenue.Yeah.And to put some numbers behind how much faster it is, they say an average web page article takes about eight seconds to load.And people just bounce off that a tremendous amount.Especially on mobile.Yeah.And they say it's 10 times faster in an instant article.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Facebook's strategy with Instant Articles aligns with Aggregation Theory - they aggregate users first, then producers (publishers) come to them.",
+      "quote": "Yeah, that's great. I had never thought about it that way. And it's true. It's completely true. And that's why Facebook has so much power. I mean, if you watch just the casual person pick up their phone,the chances that they're going to open the Facebook app first are so high. Incredible.They, they decide what you're going to be entertained by and that, that is a tremendoussword to yield.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Facebook Instant Articles",
+    "Push Pop Press acquisition",
+    "Interactive book apps (Al Gore's 'Our Choice')",
+    "Facebook Paper app",
+    "News Feed advertising evolution",
+    "Publisher-platform relationships",
+    "Aggregation Theory in media",
+    "Mobile publishing experience"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Publishers should focus on where their audience already is (like Facebook) rather than insisting they come to your own site.",
+      "how_to": "Experiment with platform-native formats like Instant Articles, AMP, or Apple News while measuring actual engagement and ROI before investing heavily."
+    },
+    {
+      "advice": "When evaluating platform partnerships, consider both user experience benefits (like faster load times) and monetization trade-offs (revenue share models).",
+      "how_to": "Test different platforms (Facebook Instant Articles vs Google AMP vs Apple News) to see which offers the best balance of user experience and revenue for your specific content and audience."
+    },
+    {
+      "advice": "Focus on core competencies (creating quality content) and partner with others for distribution/technology rather than building everything in-house.",
+      "how_to": "Identify what makes your publishing unique (e.g., investigative journalism, niche expertise) and leverage platform partners for distribution, analytics, and ad serving while maintaining editorial control."
+    },
+    {
+      "advice": "Overcome the mental hurdle of thinking you need users on your own site; recognize where your audience already is and meet them there.",
+      "how_to": "Shift metrics from 'time on our site' to 'engagement with our content wherever it appears' and adjust success criteria accordingly."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Facebook's acquisition of Push Pop Press was primarily for talent (people) rather than technology.",
+      "context": "While Ben argued it was primarily a people acquisition, David initially thought it was primarily technology acquisition, showing debate about the true motivation behind the deal."
+    },
+    {
+      "claim": "Facebook wasn't interested in starting a digital publishing business with the acquisition, despite Push Pop Press being a book/app company.",
+      "context": "The Push Pop Press founders stated 'Facebook isn't planning to start publishing digital books,' but some observers were skeptical given the nature of what Push Pop Press had built and the subsequent development of Instant Articles for publishers."
+    }
+  ],
+  "episode_id": "episode-13-push-pop-press-facebook-instant-articles-with-todd-bishop",
+  "episode_url": "https://podscripts.co/podcasts/acquired/episode-13-push-pop-press-facebook-instant-articles-with-todd-bishop",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T19:12:03.574435"
+}

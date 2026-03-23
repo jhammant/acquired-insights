@@ -1,0 +1,67 @@
+{
+  "guest_name": "Joshua Robinson and Jonathan Clegg",
+  "expertise_area": "Formula One business history",
+  "episode_title": "Formula One",
+  "key_insights": [
+    {
+      "insight": "Colin Chapman revolutionized F1 by proving weight reduction matters more than horsepower for overall performance.",
+      "quote": "adding power makes you faster in the streets. Subtracting weight makes you faster everywhere.",
+      "importance": "high"
+    },
+    {
+      "insight": "Bernie Eccleston transformed F1's economics by centralizing negotiations with race promoters, increasing team payments from $10,000 to $200,000 per race.",
+      "quote": "centralize these negotiations is going to be the way to extract the most value",
+      "importance": "high"
+    },
+    {
+      "insight": "Colin Chapman pioneered sponsor logos on F1 cars, starting the tobacco sponsorship model that funded teams for decades.",
+      "quote": "Chapman, when he goes out in the 60s and finds a sponsor to finance his building activities, he paints his lotuses red and white in the corporate colors of his new sponsor, gold leaf tobacco.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Bernie's initial TV rights strategy involved selling access cheaply to public broadcasters to grow the audience before monetizing.",
+      "quote": "I'll sell them to you for super, super, super cheap? A couple million a year for all 92 countries, so like amortized in aggregate, basically nothing for any individual broadcaster to take these rights.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Colin Chapman's lightweight design philosophy",
+    "Bernie Eccleston's centralized negotiation model",
+    "Tobacco sponsorship innovation in F1",
+    "TV rights monetization strategy",
+    "Constructors Association formation",
+    "Concord Agreement revenue sharing"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "For sports organizations, centralize negotiations with venues to increase collective revenue and stability.",
+      "how_to": "Create a single entity to negotiate all venue agreements, guaranteeing minimum payments to teams in exchange for centralized control."
+    },
+    {
+      "advice": "Entrepreneurs should leverage legitimizing heritage (like motorsport) to sell luxury products to wealthy customers.",
+      "how_to": "Use racing success to build brand prestige, then sell road versions of race-inspired products to affluent consumers."
+    },
+    {
+      "advice": "When entering a fragmented industry, start by solving a critical pain point (like logistics) to gain influence before expanding to higher-value areas.",
+      "how_to": "Begin with coordinating travel/logistics for teams, then use that position to negotiate media rights and sponsorships."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Bernie Eccleston's 8% fee for managing F1 negotiations was reasonable and beneficial to teams despite seeming high.",
+      "context": "Teams were earning only $10,000 per race before his involvement; he increased it to $200,000, making 8% of a larger pie better than 100% of a tiny pie."
+    },
+    {
+      "claim": "Tobacco sponsorship, while later banned, was essential for F1's survival in its early decades by providing critical funding.",
+      "context": "Without cigarette money, most teams would have gone bankrupt as manufacturer support was limited and racing was extremely expensive."
+    },
+    {
+      "claim": "Ferrari's participation in F1 legitimized the sport more than F1 legitimized Ferrari, contrary to typical sports-league dynamics.",
+      "context": "Enzo Ferrari's road car business relied on F1 racing heritage for luxury brand credibility, making F1 essential to Ferrari's business model."
+    }
+  ],
+  "episode_id": "formula-1",
+  "episode_url": "https://podscripts.co/podcasts/acquired/formula-1",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T21:51:11.310855"
+}

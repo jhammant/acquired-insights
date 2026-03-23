@@ -1,0 +1,70 @@
+{
+  "guest_name": "Acquired - Episode 47",
+  "expertise_area": "Technology acquisitions and IPOs",
+  "episode_title": "Atlassian IPO",
+  "key_insights": [
+    {
+      "insight": "Atlassian achieved $11B market cap without ever taking venture capital funding.",
+      "quote": "Atlassian, which is now an almost $11 billion public company, one of the most successful tech IPOs of the last couple of years, and never raised a dollar.",
+      "importance": "high"
+    },
+    {
+      "insight": "Their product-led growth model eliminates need for traditional sales force, requiring product to sell itself.",
+      "quote": "There are no humans that sell this product.",
+      "importance": "high"
+    },
+    {
+      "insight": "Atlassian spends only 20% of revenue on sales and marketing, far below industry average of 50-100%.",
+      "quote": "they're only spending about 20% of revenue on sales and marketing to grow that fast.",
+      "importance": "high"
+    },
+    {
+      "insight": "The founders initially aimed to earn $48,500/year each but only paid themselves $15,000/year for first two years.",
+      "quote": "They only paid themselves apparently $15,000 a year for the first two years versus versus 48.",
+      "importance": "medium"
+    },
+    {
+      "insight": "High R&D spend (37% of revenue) is necessitated by their product-led model where product must drive adoption.",
+      "quote": "their R&D as a percentage of revenue is like head and shoulders above a bunch of their competitors. So they're, they're at 37%.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Atlassian IPO",
+    "Jira software",
+    "Confluence collaboration tool",
+    "Bitbucket code hosting",
+    "product-led growth model",
+    "bootstrapped company",
+    "enterprise software"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Build products so exceptional they sell themselves without sales teams.",
+      "how_to": "Focus resources on product quality, user experience, and organic growth mechanisms rather than hiring sales force."
+    },
+    {
+      "advice": "Use IPO proceeds strategically for acquisitions while maintaining financial discipline.",
+      "how_to": "Allocate IPO funds to targeted acquisitions that complement core products, as Atlassian did with Trello."
+    },
+    {
+      "advice": "Target end-users directly in enterprise sales by coupling buyer and user roles.",
+      "how_to": "Design self-serve products that individual employees can adopt and expense, bypassing traditional procurement."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Atlassian does not consider itself a SaaS company.",
+      "context": "Despite operating as a SaaS business, Atlassian avoids referring to itself as SaaS in investor communications like their S-1 filing."
+    },
+    {
+      "claim": "Public markets provide beneficial discipline for strong tech companies rather than short-term pressure.",
+      "context": "Contrary to common Silicon Valley belief that public markets are short-term focused, the hosts argue that companies with solid fundamentals like Atlassian benefit from market accountability."
+    }
+  ],
+  "episode_id": "episode-47-the-atlassian-ipo",
+  "episode_url": "https://podscripts.co/podcasts/acquired/episode-47-the-atlassian-ipo",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T21:05:24.241029",
+  "_name_source": "metadata"
+}

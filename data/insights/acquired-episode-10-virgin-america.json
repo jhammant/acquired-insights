@@ -1,0 +1,72 @@
+{
+  "guest_name": "Acquired - Acquired Episode 10",
+  "expertise_area": "N/A",
+  "episode_title": "Alaska Airlines Acquires Virgin America",
+  "key_insights": [
+    {
+      "insight": "The acquisition price was significantly inflated due to a bidding war with JetBlue, with Alaska paying a 47% premium to Virgin's closing price and approximately 80% premium to pre-rumor levels.",
+      "quote": "Alaska announces that they have agreed to acquire Virgin for $2.6 billion, which was a 47% premium to the stock's closing, the Virgin stock's closing price the previous Friday, and about an 80% premium to where the stock was before rumors came out that a bidding war was happening.",
+      "importance": "high"
+    },
+    {
+      "insight": "Despite paying $2.6 billion in cash, Alaska assumed Virgin's $1.4 billion in aircraft leases and debt, bringing the total enterprise value to approximately $4 billion.",
+      "quote": "This was an all cash $2.6 billion purchase plus taking on that $1.4 billion of leases on airplanes and debt. And what a ridiculous capital intensive high fixed cost industry air travel is that's four instagrams ben wild",
+      "importance": "high"
+    },
+    {
+      "insight": "Alaska's Boeing-only fleet and Virgin's Airbus-only fleet are completely incompatible, preventing pilot sharing and creating significant operational complexity in maintenance and parts.",
+      "quote": "Alaska only flies Boeing and Virgin only flies Airbus planes. Exclusively Airbus. Their entire fleet. Alaska only flies Boeing and Virgin only flies Airbus... So it's not like they're going to be able to share pilots at all between these fleets.",
+      "importance": "high"
+    },
+    {
+      "insight": "Alaska planned to phase out the Virgin brand by 2018, raising questions about why they paid a premium for brand value they intended to eliminate.",
+      "quote": "Alaska announced that by 2018, they hope to be fully rebranded as Alaska... if they obliterate that brand, what was the point of paying a markup on a markup for capacity?",
+      "importance": "medium"
+    },
+    {
+      "insight": "The airline industry has historically destroyed value, losing $52 billion from 1977-2009, challenging the economic rationale for large acquisitions in this sector.",
+      "quote": "From 77 to 2009, the industry lost $52 billion... a profit and loss statement for an aggregate of every single airline it's it's lost value... a huge amount of capital has been destroyed in this industry.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Airline fleet commonality (Boeing vs Airbus)",
+    "Aircraft lease assumptions in acquisitions",
+    "West Coast airline market competition",
+    "Airline industry historical profitability",
+    "Bidding war dynamics in airline M&A"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "For airlines considering acquisitions, prioritize fleet commonality to avoid operational complexity.",
+      "how_to": "Conduct a detailed fleet compatibility analysis including pilot training requirements, maintenance procedures, and parts interchangeability before pursuing an acquisition."
+    },
+    {
+      "advice": "When evaluating acquisition targets in cyclical industries, normalize financials for temporary market conditions like fuel prices.",
+      "how_to": "Adjust the target company's historical earnings to remove the impact of transitory factors such as unusually low fuel prices to assess true sustainable profitability."
+    },
+    {
+      "advice": "For companies acquiring brands they plan to phase out, question whether the premium paid for brand value is justified.",
+      "how_to": "Clearly define post-merger brand strategy during due diligence and avoid paying premiums for brand attributes that will be eliminated after acquisition."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "The airline industry has destroyed more economic value than it has created over its history.",
+      "context": "This is contrarian because most capital-intensive industries eventually create net positive value, but airlines have consistently lost money since inception, with $52 billion lost from 1977-2009 alone."
+    },
+    {
+      "claim": "Trying to be both a low-cost and premium airline is an inherently unsustainable business model.",
+      "context": "This is contrarian because many airlines attempt to hybridize these models, but the discussion suggests it creates conflicting operational requirements and brand positioning that cannot be maintained long-term."
+    },
+    {
+      "claim": "Network effects in travel actually reduce airline loyalty rather than increase it.",
+      "context": "This is contrarian because loyalty programs are designed to increase retention, but aggregator sites like Kayak and Hipmunk make it easy to compare prices across airlines, weakening loyalty and encouraging consumers to shop solely on price."
+    }
+  ],
+  "episode_id": "acquired-episode-10-virgin-america",
+  "episode_url": "https://podscripts.co/podcasts/acquired/acquired-episode-10-virgin-america",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T16:10:23.560110",
+  "_name_source": "metadata"
+}

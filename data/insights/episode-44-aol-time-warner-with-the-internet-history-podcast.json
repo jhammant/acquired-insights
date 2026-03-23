@@ -1,0 +1,63 @@
+{
+  "guest_name": "Brian McCullough",
+  "expertise_area": "Internet history",
+  "episode_title": "AOL-Time Warner Merger",
+  "key_insights": [
+    {
+      "insight": "AOL's stock appreciated 80,000% from its 1992 IPO to New Year's Day 2000, reaching a $150 billion market cap that exceeded GM and Boeing combined.",
+      "quote": "At its height, its market cap was about $150 billion, which was worth more than General Motors and Boeing combined... if you were able to buy at its 1992 IPO and sell New Year's Day in the year 2000, your stock would have appreciated 80,000%.",
+      "importance": "high"
+    },
+    {
+      "insight": "AOL's profitability in the late 1990s came primarily from advertising deals with dot-com companies, not subscription revenue.",
+      "quote": "By 98, 99, they're making tons of money on advertising... AOL's in this position to just start banking money.",
+      "importance": "high"
+    },
+    {
+      "insight": "The dot-com bubble functioned with portals like AOL as the 'eaters' while startups were the 'tail' funding the cycle.",
+      "quote": "The whole dot com bubble can be thought of as like just a snake eating its own tail... If you happen to be one of the portals, though, you're just you're the one doing the eating.",
+      "importance": "medium"
+    },
+    {
+      "insight": "AOL pursued the Time Warner merger anticipating the bubble burst, seeking companies with 'profound impact on how people get information' beyond pure internet plays.",
+      "quote": "They're seeing the bubble bursting... identify companies that have a profound impact on how people get information, communicate with others, which is our core business, buy products, are entertained, etc.",
+      "importance": "high"
+    },
+    {
+      "insight": "The merger's failure was caused by evaporated dot-com advertising revenue, not dial-up decline, as AOL's B2B deals vanished immediately post-merger.",
+      "quote": "As soon as it happens, all of those deals that AOL did with the dot-com companies disappear, evaporate... that insane growth in advertising... goes away almost from the moment that the deal happens.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "AOL-Time Warner merger",
+    "dot-com bubble mechanics",
+    "walled garden business model",
+    "advertising revenue dependence",
+    "post-merger cultural integration"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "In new technology paradigms, prioritize enabling user-to-user communication as the foundational feature for success.",
+      "how_to": "Focus product development on communication tools when entering emerging tech spaces, as seen with AIM's success predating social networks."
+    },
+    {
+      "advice": "During market peaks, diversify by acquiring businesses with sustainable models rather than bubble-dependent ventures.",
+      "how_to": "Evaluate acquisition targets based on resilience to market downturns (e.g., eBay's survival) instead of current hype, as AOL should have done with eBay over Time Warner."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "AOL's success stemmed from bundling and walled garden strategy, not pioneering open internet technology.",
+      "context": "Contrasts the perception of AOL as an innovative tech pioneer; reveals their profitable model was controlling access and content (e.g., charging for headlines) rather than enabling open web innovation."
+    },
+    {
+      "claim": "The AOL-Time Warner merger failed due to lost advertising revenue from dot-com deals, not broadband adoption killing dial-up.",
+      "context": "Challenges the common narrative that broadband made AOL obsolete; shows the real issue was evaporated B2B advertising contracts (e.g., Dr. Koop deal) immediately after the merger, not consumer shift to broadband."
+    }
+  ],
+  "episode_id": "episode-44-aol-time-warner-with-the-internet-history-podcast",
+  "episode_url": "https://podscripts.co/podcasts/acquired/episode-44-aol-time-warner-with-the-internet-history-podcast",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T20:51:06.066540"
+}

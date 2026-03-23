@@ -1,0 +1,68 @@
+{
+  "guest_name": "Acquired",
+  "expertise_area": "",
+  "episode_title": "Season 12 Episode 3",
+  "key_insights": [
+    {
+      "insight": "Nintendo leveraged Disney IP to enter the legitimate toy market and gain distribution power.",
+      "quote": "So Nintendo licenses Walt Disney characters and puts them on playing cards and they sell playing cards to kids in Japan.",
+      "importance": "high"
+    },
+    {
+      "insight": "The 1983 video game crash was caused by oversupply and low-quality shovelware, leading to a 97% market collapse.",
+      "quote": "By 1985 would be worth 100 million dollars a reduction of 32x in the market size because the entire category just went away.",
+      "importance": "high"
+    },
+    {
+      "insight": "Atari's profitable model relied on selling consoles at low margin to drive game sales, a strategy still used today.",
+      "quote": "You sell a console, whatever, you lose money on the console, who cares? You sell games into homes across america and across the world at 50 bucks a pop that even with all the manufacturing costs you're still making 80 gross margin on this stuff.",
+      "importance": "high"
+    },
+    {
+      "insight": "Early video games succeeded by using familiar real-world themes (like Pong's table tennis) rather than abstract sci-fi.",
+      "quote": "You don't have to make the leap that you're a pilot of a spaceship out in space. Everybody knows what table tennis is.",
+      "importance": "medium"
+    },
+    {
+      "insight": "The Magnavox Odyssey, the first home console, was marketed as a TV accessory, not a standalone gaming product.",
+      "quote": "They thought this thing was a gee whiz device that they could have their sales reps in their stores around the country demonstrate to consumers to help them sell TVs.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Nintendo early history",
+    "Atari founding and Pong",
+    "Video game crash of 1983",
+    "Home console business model",
+    "Magnavox Odyssey"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Focus on high-margin software sales rather than hardware profits.",
+      "how_to": "Design consoles to be sold at low cost to drive install base, then monetize via game sales and licensing."
+    },
+    {
+      "advice": "Leverage established IP to enter new markets and gain distribution power.",
+      "how_to": "Partner with popular brands (e.g., Disney) to create co-branded products that open retail channels."
+    },
+    {
+      "advice": "Avoid market oversaturation by ensuring quality control and limiting shovelware.",
+      "how_to": "Implement strict licensing and quality seals for third-party developers."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "The video game industry surpassed Hollywood and music in revenue as early as the late 1970s, contradicting the belief that this is a recent phenomenon.",
+      "context": "Most people think gaming's cultural dominance is new, but arcade revenue alone exceeded movies and music combined by the end of the 70s."
+    },
+    {
+      "claim": "Nintendo's early success was deeply tied to the Yakuza through playing card sales for illegal gambling parlors.",
+      "context": "While Nintendo is now seen as family-friendly, its origins relied on supplying cards to Yakuza-run casinos."
+    }
+  ],
+  "episode_id": "nintendos-origins",
+  "episode_url": "https://podscripts.co/podcasts/acquired/nintendos-origins",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T23:07:55.684961",
+  "_name_source": "metadata"
+}

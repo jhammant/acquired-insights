@@ -1,0 +1,75 @@
+{
+  "guest_name": "Jason Calacanis",
+  "expertise_area": "Angel investing and startup ecosystem building",
+  "episode_title": "Jason Calacanis: Building an Empire Across Media, Investing, and Startups",
+  "key_insights": [
+    {
+      "insight": "Early exposure to commerce in his father's bar sparked Jason's lifelong fascination with power and money",
+      "quote": "I basically got exposed to commerce at a very young age, and I became very interested in power and money, perhaps too interested in it.",
+      "importance": "high"
+    },
+    {
+      "insight": "The realization that editorial oversight dilutes authentic voice led to his blogging model",
+      "quote": "It dawned on me, the right writer and editor is a hindrance. They're taking out what's special about what the person said.",
+      "importance": "high"
+    },
+    {
+      "insight": "Failure and anger after missing a $20M acquisition offer fueled his comeback drive",
+      "quote": "And it made me really angry. I remember vividly, I just felt very angry at the world and at myself for not taking that 20 million... And I said to myself, I am coming back and I'm going to come back and I'm going to dunk on everybody.",
+      "importance": "high"
+    },
+    {
+      "insight": "Healthy competition with rivals like Nick Denton drove mutual growth and innovation",
+      "quote": "And when we were head to head, we always had three, four, five times the traffic as him. But it created this rivalry that everybody followed. It became Coke, Pepsi.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Physically separating from past achievements enables forward-focused entrepreneurship",
+      "quote": "I put all that press in boxes. I taped it up and it's literally in my brother's garage in new york still i don't want to ever look at those clips don't look back only forward next brand next brand next brand",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Angel investing as Sequoia scout",
+    "Blogging disruption of traditional media",
+    "Media entrepreneurship in Silicon Alley",
+    "Startup resilience after failure",
+    "Venture capital signaling and scout programs"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Store past achievements physically away to avoid living in past glory",
+      "how_to": "Box up old press clippings and awards, store them out of sight, and focus exclusively on next project"
+    },
+    {
+      "advice": "Build minimal teams around core creator and salesperson roles",
+      "how_to": "Eliminate middle management; operate with just one great content creator and one great salesperson to maximize authenticity and efficiency"
+    },
+    {
+      "advice": "Channel frustration from failure into motivation for comeback",
+      "how_to": "Use feelings of being underestimated or past mistakes as fuel to work harder and prove critics wrong"
+    },
+    {
+      "advice": "Attract top talent by offering equity and resources competitors won't",
+      "how_to": "Provide early equity stakes, meaningful resources (like equipment), and partnership status to key contributors instead of just salary"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Editorial oversight hinders authentic content creation",
+      "context": "Contrary to traditional journalism values, he argued blogs succeed by removing editors to preserve raw, authentic voice that audiences prefer"
+    },
+    {
+      "claim": "Blogging is the 'MTV Unplugged' of journalism",
+      "context": "Challenged notion that professional media requires heavy production; argued raw, unfiltered content (like acoustic music) resonates more than over-produced studio content"
+    },
+    {
+      "claim": "Winning reduces entrepreneurial drive rather than increasing it",
+      "context": "Counterintuitive view that success takes the 'edge off' ambition, suggesting hunger from failure is a stronger motivator than past victories"
+    }
+  ],
+  "episode_id": "special-episode-jason-calacanis",
+  "episode_url": "https://podscripts.co/podcasts/acquired/special-episode-jason-calacanis",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T07:35:16.424489"
+}

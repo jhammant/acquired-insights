@@ -1,0 +1,81 @@
+{
+  "guest_name": "Emily White",
+  "expertise_area": "Business model building and advertising for social media platforms",
+  "episode_title": "Building Instagram's Business Model After Facebook's Acquisition",
+  "key_insights": [
+    {
+      "insight": "Maintaining Instagram's separate identity was crucial for its success within Facebook",
+      "quote": "We really understood what Instagram's voice was and the importance of maintaining a separate identity.",
+      "importance": "high"
+    },
+    {
+      "insight": "They started with hand-curated ads to preserve user experience and learn what worked",
+      "quote": "We were going to do so in a way with brands that were already really elegantly playing on the platform and had good user interactions. And we were also going to do it in a very sort of one-off way, meaning every single piece of content that came in was approved by us and Kevin.",
+      "importance": "high"
+    },
+    {
+      "insight": "Large companies struggle to disrupt themselves without executive sponsorship for internal whispers",
+      "quote": "It is amazing here with the billion dollar bet, you having these whispers and realizing, you know, this is something that not only should we kind of bet the company on, but I'm going to bet a lot of my career and reputation on, but you had Mark Zuckerberg supporting the idea that the company should do that.",
+      "importance": "high"
+    },
+    {
+      "insight": "They prioritized user experience over immediate monetization pressure after acquisition",
+      "quote": "We knew, by the way, just looking at what happened with the terms of service, that pissing off our user base was not the way to go. And that we had something pretty precious and we were going to treat it that way.",
+      "importance": "high"
+    },
+    {
+      "insight": "Initial ad strategy used broad targeting rather than micro-targeting for brand advertising",
+      "quote": "This was not a world, this was not about micro-targeting. This was about getting your audience in pretty broad swaths.",
+      "importance": "medium"
+    },
+    {
+      "insight": "They used a hybrid approach for ad sales, leveraging Facebook relationships while building their own team",
+      "quote": "We decided to do a, take a hybrid approach. We, um, leaned on the sales teams really heavily because they had all these relationships that we didn't have to go recreate, but we actually started a little ad sales team within our group",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Instagram feed advertising strategy",
+    "Product identity preservation in acquisitions",
+    "Hybrid ad sales team approaches",
+    "Broad targeting for brand advertising",
+    "Internal innovation whisper framework",
+    "Hand-curated ad partnership model"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Map out the acquired company's mission, vision, and values early to preserve its identity",
+      "how_to": "Kevin and I like locked ourselves in a room and we mapped out Instagram's mission, vision, and values specifically because we knew that it was important that this thing was, it was big already, but it was going to be much bigger."
+    },
+    {
+      "advice": "Start monetization with hand-curated, high-quality brand partnerships to learn what resonates",
+      "how_to": "We were going to do so in a way with brands that were already really elegantly playing on the platform and had good user interactions. And we were also going to do it in a very sort of one-off way, meaning every single piece of content that came in was approved by us and Kevin."
+    },
+    {
+      "advice": "Listen to internal whispers about disruptive ideas and seek executive sponsorship to act on them",
+      "how_to": "She said, listen to your whispers, because if you don't listen to your whispers, they become screams. And I was like, what am I doing? All I want to do is go work on Instagram."
+    },
+    {
+      "advice": "Use broad targeting for brand-focused ad products before implementing micro-targeting for performance marketing",
+      "how_to": "This was not a world, this was not about micro-targeting. This was about getting your audience in pretty broad swaths."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Instagram didn't need to make money immediately after acquisition, contrary to typical post-acquisition pressure",
+      "context": "Most acquisitions pressure startups to monetize quickly, but they had the luxury to wait and be thoughtful: 'We were in the advantageous position, as I mentioned earlier, of not having to make money, meaning we didn't have to pay the bills. So we could take our time and move slowly and be really thoughtful.'"
+    },
+    {
+      "claim": "Broad targeting was more effective than micro-targeting for their initial Instagram ad strategy",
+      "context": "Conventional wisdom in digital advertising favors micro-targeting, but they found broad targeting worked better for brand advertising: 'Targeting tends to be really important in direct response advertising and less important in brand advertising because you're going for the bigger, broader base.'"
+    },
+    {
+      "claim": "Maintaining a separate identity was more important than full integration post-acquisition",
+      "context": "Most acquisitions push for full integration to realize synergies, but they prioritized preserving Instagram's unique culture: 'We really understood what Instagram's voice was and the importance of maintaining a separate identity.'"
+    }
+  ],
+  "episode_id": "season-4-episode-3-instagram-revisited-with-emily-white",
+  "episode_url": "https://podscripts.co/podcasts/acquired/season-4-episode-3-instagram-revisited-with-emily-white",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T01:00:35.028579"
+}

@@ -1,0 +1,67 @@
+{
+  "guest_name": "Morris Chang",
+  "expertise_area": "Semiconductor manufacturing and foundry business",
+  "episode_title": "TSMC or the Taiwan Semiconductor Company",
+  "key_insights": [
+    {
+      "insight": "Morris Chang identified Taiwan's comparative advantage in wafer manufacturing despite lacking R&D, design, sales, and IP, leading to the pure play foundry model.",
+      "quote": "We had no strength in research and development or very little anyway. We had no strength in circuit design. I see product design. We had little strength in research and development, or very little anyway. We had no strength in circuit design, IC product design. We had little strength in sales and marketing, and this is of course referring to Taiwan as a nation, and we had almost no strength in intellectual property. The only possible strength in Taiwan that we had, and even that was just a potential one, not an obvious one, was semiconductor manufacturing, wafer manufacturing.",
+      "importance": "high"
+    },
+    {
+      "insight": "Morris Chang's learning curve pricing strategy at TI involved starting with low prices to drive volume and improve yields, which eventually gave TI market share and profitability.",
+      "quote": "this was in the late 60s and Boston Consulting Group was a very small outfit when we did this. And we used loads of data, a lot of theory, and a lot of effort. The result was so-called learning curve pricing. We would automatically reduce, so start low, and then continually automatically reduce the price every quarter, even when the market did not demand it.",
+      "importance": "high"
+    },
+    {
+      "insight": "The offer to lead Taiwan's Industrial Technology Research Institute (ITRI) and subsequently start TSMC was framed by Morris Chang as an offer he couldn't refuse, akin to The Godfather.",
+      "quote": "it was like in the movie The Godfather. It was an offer I couldn't refuse.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Despite being passed over for CEO at TI and facing setbacks at General Instruments, Morris Chang's persistence led him to found TSMC, which became the world's leading contract manufacturer.",
+      "quote": "after these two setbacks at TI and GI, I did not think that my aspiration to be the CEO of a major US company was in the cards.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Morris Chang concluded that the only viable semiconductor company for Taiwan was a pure play foundry, focusing solely on manufacturing.",
+      "quote": "The answer was a pure play foundry.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "TSMC founding",
+    "pure play foundry model",
+    "learning curve pricing",
+    "Taiwan semiconductor industry",
+    "Morris Chang career at Texas Instruments"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Identify and leverage regional comparative advantages to build a business model.",
+      "how_to": "Conduct a SWOT analysis focused on local strengths and weaknesses, then design a strategy that maximizes those strengths while avoiding areas of weakness."
+    },
+    {
+      "advice": "Implement learning curve pricing to drive volume and improve yields.",
+      "how_to": "Set initial prices low to encourage adoption, then systematically reduce prices over time based on production volume and yield improvements, regardless of short-term market demand."
+    },
+    {
+      "advice": "Pivot career setbacks into opportunities aligned with core expertise.",
+      "how_to": "Assess your skills and market needs, then seek roles or ventures where you can apply your strengths, even if they represent a perceived step down."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "A pure play foundry could become a dominant and highly profitable semiconductor company.",
+      "context": "At the time, industry leaders believed owning fabs was essential ('real men have fabs'), making the idea of a contract-only manufacturer seem unconventional."
+    },
+    {
+      "claim": "Taiwan's low-margin manufacturing base could support a high-margin semiconductor foundry.",
+      "context": "Typical Taiwanese manufacturing had gross margins of only 4-5%, yet TSMC achieved 40% operating margins as a contract manufacturer, defying local industry norms."
+    }
+  ],
+  "episode_id": "tsmc",
+  "episode_url": "https://podscripts.co/podcasts/acquired/tsmc",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T08:11:18.281724"
+}

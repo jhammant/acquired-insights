@@ -1,0 +1,58 @@
+{
+  "guest_name": "Scott Dorsey",
+  "expertise_area": "Email marketing and digital marketing platform entrepreneurship",
+  "episode_title": "The 2013 Salesforce acquisition of ExactTarget",
+  "key_insights": [
+    {
+      "insight": "Early sales team built through equity-only commissions to friends seeking new career opportunities",
+      "quote": "We actually built this really kind of seasoned sales team early, just on the back of the fact that we had a lot of really good friends that were kind of looking for something that was next in their career. And we gave them equity in the company, and they would sell for us really as an independent contractor, no salary, commission only",
+      "importance": "high"
+    },
+    {
+      "insight": "Channel partner strategy enabled early enterprise access through digital agencies lacking email tools",
+      "quote": "We realized that digital agencies could be great partners of ours. They were building websites, they were writing copy and content, but they really didn't have tools for email marketing specifically. And we built a big channel program that allowed these agencies to leverage our tech platform, rebrand it or white label it where they needed to, and build these recurring revenue streams",
+      "importance": "high"
+    },
+    {
+      "insight": "Deliberate platform flexibility to serve both SMB and enterprise with same codebase",
+      "quote": "We had a, you know, an on-off button where we could deploy the software and package it in a really flexible way that was very simple for the small business, or we could turn on all the advanced capabilities for the more sophisticated enterprise",
+      "importance": "high"
+    },
+    {
+      "insight": "Staying private during 2008 crisis enabled strategic pivot to enterprise market",
+      "quote": "It was much easier to do that as a private company... we actually stayed on file all of 08 and ultimately decided to pull the IPO in early 09. And that's a whole nother story I'd be happy to jump into. But I would say it was that timeframe where we started reaching up into the enterprise and the nature of our business was shifting.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Email marketing automation for SMBs",
+    "Channel partner strategy for enterprise sales",
+    "SMB to enterprise SaaS transition",
+    "Flexible product architecture with feature toggles",
+    "Bootstrapped sales team building via equity commissions"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Founders should personally engage in early sales to directly shape product development",
+      "how_to": "Spend time with customers to understand their problems and incorporate feedback into product iterations"
+    },
+    {
+      "advice": "Use channel partners to access enterprise clients when lacking direct sales capacity",
+      "how_to": "Identify complementary service providers (like agencies) serving your target market and offer them white-label solutions with revenue sharing"
+    },
+    {
+      "advice": "Design product architecture with configurable complexity tiers",
+      "how_to": "Build core platform with feature toggles so basic version serves SMB needs while advanced features can be enabled for enterprise clients"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "International expansion via acquiring local resellers is lower risk than direct market entry",
+      "context": "We found a partner in the UK and they spun up essentially an exact target reseller... it was kind of a low cost, low risk way for us to expand internationally before we would have been able to do otherwise"
+    }
+  ],
+  "episode_id": "acquired-episode-15-exacttarget-acquired-by-salesforce-with-scott-dorsey",
+  "episode_url": "https://podscripts.co/podcasts/acquired/acquired-episode-15-exacttarget-acquired-by-salesforce-with-scott-dorsey",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T16:11:30.400086"
+}

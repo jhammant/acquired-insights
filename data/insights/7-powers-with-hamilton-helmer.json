@@ -1,0 +1,79 @@
+{
+  "guest_name": "Hamilton Helmer",
+  "expertise_area": "Strategy consultant and author of the Seven Powers framework",
+  "episode_title": "Seven Powers Framework Interview with Hamilton Helmer",
+  "key_insights": [
+    {
+      "insight": "Counter-positioning occurs when a challenger adopts a new business model that incumbent competitors cannot easily mimic without suffering significant financial damage.",
+      "quote": "A counter-positioning occurs if a company comes up with a new business model and challenges often a powerful incumbent with it. But for the incumbent to mimic this model, they would incur or at least think they would incur so much immediate financial damage that they just say, I can't go there.",
+      "importance": "high"
+    },
+    {
+      "insight": "Power requires both a benefit (better business model) and a barrier (something preventing competitors from copying it), which together create economic moats.",
+      "quote": "There are two necessary and sufficient conditions for power. There's a benefit... But that happens every day... But the thing that's rare is when you do that and it's material... but also it satisfies the second condition, which is that not just there's a benefit, but there's a barrier.",
+      "importance": "high"
+    },
+    {
+      "insight": "The intensity of network effects matters more than simply having network effects; what counts is how much participants actually care about other participants in the network.",
+      "quote": "Everybody knows what network effects are. But one of the things you talked about in the book that I think is so accurate and I've observed as an investor, you can talk about network effects till the cows come home, but it's the intensity of the network effect that really matters.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Switching costs are particularly powerful in SaaS businesses because they create expectations of repeat revenue, which affects how these businesses are financed and valued.",
+      "quote": "With SaaS, you're just constantly selling all the time. Yeah. So if a SaaS model has really good switching costs, boy, does that help. I mean, it really helps. I actually think the way that these companies are financed are predicated on switching costs as a primary source of power.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Founder talent is not a true cornered resource because its value can be arbitraged by the market through high valuations for superstar founders.",
+      "quote": "I think that actually the value of founders gets arbitraged too in Silicon Valley, because if you have a superstar founder, they're going to raise money at such a high price.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Power is often established during the 'takeoff phase' of a market when there's tremendous flux, and this window often closes as markets mature.",
+      "quote": "So there's a period when a company can establish that and that window often closes, if you will. And it's the kind of business that you are so familiar with. It's in the earlier stage. I think you called it in the book the takeoff phase of the market.",
+      "importance": "high"
+    },
+    {
+      "insight": "The fundamental assumption of the Seven Powers framework is that strategy and value are mathematically related - power only exists if it translates to economic value.",
+      "quote": "So if you said, what is the fundamental assumption of this book? It's that strategy and value are mathematically, they're duels.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Counter-positioning",
+    "Network effects intensity",
+    "Switching costs in SaaS",
+    "Cornered resources",
+    "Takeoff phase of markets",
+    "Power-value relationship",
+    "Seven Powers framework"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "For startups, focus on counter-positioning by identifying business models that incumbents cannot easily copy without financial damage.",
+      "how_to": "Analyze incumbent business models to find where adopting your approach would cannibalize their profitable existing revenue streams."
+    },
+    {
+      "advice": "When evaluating network effects, measure the actual intensity and participant engagement rather than just claiming network effects exist.",
+      "how_to": "Survey users to determine how much they value connections with other specific types of participants in the network."
+    },
+    {
+      "advice": "For SaaS companies, leverage switching costs by designing products that become embedded in customer workflows.",
+      "how_to": "Create features that require customer data or processes that would be costly to recreate or transfer to another system."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Founder talent is not a true cornered resource in Silicon Valley.",
+      "context": "This is contrarian because many VCs and founders believe that exceptional founder talent is a durable competitive advantage, but Helmer argues the market arbitrages this value through high valuations for superstar founders."
+    },
+    {
+      "claim": "Simply having network effects doesn't create meaningful power; intensity matters more than existence.",
+      "context": "Contrarian because network effects are widely touted as a key source of power in tech, but Helmer argues most network effects are too weak to translate to meaningful profitability without sufficient intensity."
+    }
+  ],
+  "episode_id": "7-powers-with-hamilton-helmer",
+  "episode_url": "https://podscripts.co/podcasts/acquired/7-powers-with-hamilton-helmer",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T16:01:05.893076"
+}

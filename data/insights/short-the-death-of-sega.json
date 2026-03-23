@@ -1,0 +1,78 @@
+{
+  "guest_name": "Acquired - Short",
+  "expertise_area": "Technology company history and business strategy",
+  "episode_title": "The Death of Sega",
+  "key_insights": [
+    {
+      "insight": "Sega's core strength and profitability came from arcades, not home consoles, creating strategic tension when entering the hardware business",
+      "quote": "They were the OGs. They literally standardized the quarter, as you say.",
+      "importance": "high"
+    },
+    {
+      "insight": "Virtua Fighter's arcade success demonstrated Sega's technological leadership and directly influenced Sony's PlayStation direction",
+      "quote": "Sega sells over 40,000 Virtua Fighter cabinets worldwide at a price of like $10,000 plus per cabinet. So that's half a billion dollars in revenue on Virtua Fighter.",
+      "importance": "high"
+    },
+    {
+      "insight": "Sony's partnership with Namco brought PlayStation technology to arcades, creating a Trojan horse that undermined Sega's arcade dominance",
+      "quote": "Further surprise, this System 11 arcade board developed with Sony is the PlayStation... Namco, and now pretty soon all the other arcade guys, they're gonna be like, oh, great! We're moving all of our development platform for the arcade industry to the PlayStation platform.",
+      "importance": "high"
+    },
+    {
+      "insight": "Sony's $299 PlayStation announcement at E3 1995 destroyed the Sega Saturn's value proposition by offering superior technology at lower price",
+      "quote": "He walks slowly up to the podium... He looks up, he looks at the audience and he says $2.99.",
+      "importance": "high"
+    },
+    {
+      "insight": "Sega's surprise Saturn launch sacrificed ecosystem readiness for first-mover advantage, triggering retailer and developer backlash",
+      "quote": "Sega of Japan tells Kalinske and Sega of America, do the surprise launch. Get up there, announce the Saturn. Just do it. Even though the ecosystem isn't ready, the hardware is ready.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Sega exited the hardware business after Dreamcast failure to become a pure software publisher leveraging existing IP",
+      "quote": "After just two and a half years on the market, Sega ends up discontinuing the Dreamcast, announcing that they're getting out of the hardware business entirely.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Sega Genesis US market share",
+    "Sega CD add-on commercial failure",
+    "32X hardware add-on disaster",
+    "Sega Saturn surprise launch at E3 1995",
+    "Dreamcast online capabilities (VMU)",
+    "Virtua Fighter arcade revenue impact",
+    "PlayStation's disruption of arcade industry",
+    "E3 1995 PlayStation $299 pricing announcement",
+    "Sega Sammy merger with pachinko manufacturer",
+    "Sonic the Hedgehog franchise limitations"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Protect your core profit center before diversifying into adjacent markets",
+      "how_to": "When entering new markets, ensure they don't cannibalize or distract from your highest-margin business where you have structural advantages"
+    },
+    {
+      "advice": "Avoid platform fragmentation that confuses developers and consumers",
+      "how_to": "Maintain clear, consistent hardware roadmap without competing add-ons that split your install base"
+    },
+    {
+      "advice": "Monitor adjacent markets for disruptive platform shifts that could undermine your core business",
+      "how_to": "Watch for competitors leveraging your strength in one domain (e.g., arcades) to attack you in another (e.g., home consoles) through strategic partnerships"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Sega Japanese management's reluctance to invest heavily in home consoles was rational, not foolish",
+      "context": "Contrasts with narrative that Sega was dumb; shows they were protecting highly profitable arcade business where they had structural advantages and questioned the wisdom of risking arcade profits for uncertain console returns"
+    },
+    {
+      "claim": "The surprise Saturn launch was a logical (if flawed) competitive response to the Sony threat",
+      "context": "Contrasts with view that it was purely idiotic panic; frames it as reasonable attempt to preempt Sony given arcade market pressures and internal belief they needed 'anything to stave off this apocalypse'"
+    }
+  ],
+  "episode_id": "short-the-death-of-sega",
+  "episode_url": "https://podscripts.co/podcasts/acquired/short-the-death-of-sega",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T01:16:37.261283",
+  "_name_source": "metadata"
+}

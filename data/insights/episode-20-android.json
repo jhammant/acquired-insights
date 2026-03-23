@@ -1,0 +1,69 @@
+{
+  "guest_name": "Acquired - Episode 20",
+  "expertise_area": "Technology acquisitions and history",
+  "episode_title": "Google's 2005 acquisition of Android",
+  "key_insights": [
+    {
+      "insight": "Android exists to prevent Apple from controlling access to Google services",
+      "quote": "the reason that android needs to exist is to prevent apple from being the front door for users to use google services like google can't afford to give up that control",
+      "importance": "high"
+    },
+    {
+      "insight": "Google considered the Android acquisition their best deal ever",
+      "quote": "best deal ever",
+      "importance": "high"
+    },
+    {
+      "insight": "Android saves Google approximately $4 billion annually in avoided search revenue sharing",
+      "quote": "Android is effectively saving them $4 billion a year just on that because Google doesn't have to pay for that traffic.",
+      "importance": "high"
+    },
+    {
+      "insight": "Android initially targeted digital cameras before pivoting to smartphones",
+      "quote": "the first target market that they're going to go after is digital cameras",
+      "importance": "medium"
+    },
+    {
+      "insight": "Android's open-source strategy was critical for developer adoption and ecosystem growth",
+      "quote": "But it's completely free. Anybody can take the Android software and do whatever they want with it.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Android operating system",
+    "Open Handset Alliance",
+    "Mobile search revenue sharing",
+    "iPhone-Android competition",
+    "Open source software strategy",
+    "Mobile patent litigation"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Win customers through superior experience rather than proprietary control",
+      "how_to": "Prioritize user experience and openness to build market dominance"
+    },
+    {
+      "advice": "Leverage open source foundations to accelerate innovation",
+      "how_to": "Build on existing open source projects instead of developing from scratch"
+    },
+    {
+      "advice": "Maintain long-term strategic vision through market volatility",
+      "how_to": "Steadfastly execute on core mission despite short-term market fluctuations"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Apple receives 34% of Google's mobile search revenue from iPhone users",
+      "context": "Surprising because Google pays its competitor to be the default search engine despite their rivalry"
+    },
+    {
+      "claim": "Android's primary value to Google is protecting search revenue, not direct profitability",
+      "context": "Contrarian to the perception that Android is a money-losing side project; it's actually a strategic defensibility move"
+    }
+  ],
+  "episode_id": "episode-20-android",
+  "episode_url": "https://podscripts.co/podcasts/acquired/episode-20-android",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T19:28:35.832018",
+  "_name_source": "metadata"
+}

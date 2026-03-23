@@ -1,0 +1,67 @@
+{
+  "guest_name": "Acquired - Episode 35",
+  "expertise_area": "Technology acquisitions and analysis",
+  "episode_title": "Facebook acquisition of Oculus",
+  "key_insights": [
+    {
+      "insight": "Oculus originated from a 17-year-old homeschooled Palmer Luckey building VR prototypes in his garage to achieve deeper video game immersion",
+      "quote": "a 17 year old homeschooled kid in Long Beach, Californianamed Palmer Lucky was taking he'd been been homeschooled for its education up till then andhe was taking some classes at at Cal State Long Beach and he had he had a problem and his problem was that he loved video games and and he loved thempc games in particular and he loved them so much that he he had created this like massive setupat home where he had six monitors and he just wanted to get like as immersed into the gameshe was playing as possible but even with with all these monitors, it still wasn'tgood enough. He wanted to get like, deeper into the game.",
+      "importance": "high"
+    },
+    {
+      "insight": "John Carmack's decision to join Oculus as CTO was a pivotal moment that legitimized the company in the gaming industry",
+      "quote": "John Carmack actually decides to leave id and join Oculus as the CTO. And this is a huge, huge moment in the gaming world for the company.",
+      "importance": "high"
+    },
+    {
+      "insight": "Facebook's acquisition of Oculus was driven by FOMO (fear of missing out) on the next computing platform wave",
+      "quote": "it's really exemplifying Facebook's FOMO. I mean, their fear of missing out, wherethey see something that they're not currently working on that is either something with anexisting strong network effect, like a WhatsApp or an Instagram that could unseat them, or apowerful new piece of technology that could become the next wave of computing.",
+      "importance": "high"
+    },
+    {
+      "insight": "The Zenimax lawsuit resulted in a $500 million judgment against Facebook and Oculus for IP violations related to John Carmack's prior work",
+      "quote": "a jury in Texas which id Software was based in Texas is based in Texas actuallyrules in favor of ZeniMax, a $500 million judgment against Facebookand Oculus.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Valve and HTC's Vive introduced key innovations (hand controllers and room-scale tracking) that made it superior to early Oculus Rift",
+      "quote": "valve unveils in collaboration with HTC, the Chinese consumer electronicscompany, they unveil the Vive, which is in many ways a superior product to Oculus and the Rift.And the Vive has two key innovations that the Rift doesn't have at that point. One are true hand touch controllers...they also have the the while it's still tethered the headset thatyou wear still has a cable coming out of itand attaches to the pc there are they're called lighthouses uh that are laser positional trackingboxes that you put in the room and that allow you to walk around the room",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Oculus Rift development",
+    "Facebook acquisition strategy",
+    "John Carmack's role in VR",
+    "Zenimax lawsuit",
+    "Valve/HTC Vive competition",
+    "Kickstarter crowdfunding for hardware",
+    "Palmer Luckey's origin story",
+    "VR as next computing platform"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Experience VR firsthand to understand its potential as a future technology platform",
+      "how_to": "Visit local venture capital firms with VR setups or find friends with VR equipment to try experiences like Tilt Brush or Job Simulator"
+    },
+    {
+      "advice": "Consider platform-level strategies (like Android) rather than pure hardware ownership when entering new technology markets",
+      "how_to": "Develop reference designs and software platforms that enable third-party hardware manufacturers to build compatible devices"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Facebook should have kept Oculus as a separate division with clear boundaries rather than integrating it deeply into the company",
+      "context": "Integration risks creating internal conflicts where Facebook features get prioritized for Oculus only, repeating mistakes like Office for iPad at Microsoft"
+    },
+    {
+      "claim": "The Oculus acquisition was primarily a technology acquisition rather than a business line acquisition",
+      "context": "Debate between hosts where Ben argues it was defensive play to own future computing platform access, while David saw it as new product line"
+    }
+  ],
+  "episode_id": "episode-35-oculus",
+  "episode_url": "https://podscripts.co/podcasts/acquired/episode-35-oculus",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T20:23:29.351714",
+  "_name_source": "metadata"
+}

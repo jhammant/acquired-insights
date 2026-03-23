@@ -1,0 +1,68 @@
+{
+  "guest_name": "Tony Fadell, Matt Rogers",
+  "expertise_area": "Consumer electronics and smart home technology",
+  "episode_title": "Google's 2014 acquisition of Nest",
+  "key_insights": [
+    {
+      "insight": "Tony Fadell's tinkering mindset was shaped by his grandfather's depression-era self-reliance ethos.",
+      "quote": "he was like, this sounds like awesome kind of depression era, like, you know, self reliant, like, like tinkerer sort of, uh, he was not an engineer. He was a school teacher and a school superintendent, but sort of proto, um, engineer.",
+      "importance": "high"
+    },
+    {
+      "insight": "The original iPod was developed in just 10 months from hard drive discovery to product launch.",
+      "quote": "it's kind of, it's pretty amazing from like, it's, it's like 10 months from when Rubenstein sees the 1.8 inch hard drives at Toshiba, uh, in Japan, uh, till they, they ship the iPod in October of 2001.",
+      "importance": "high"
+    },
+    {
+      "insight": "Nest was founded when Tony Fadell called Matt Rogers from a Paris bridge to commit to starting the company.",
+      "quote": "And he's like, I'm in. We're doing it.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Google acquired Nest with explicit terms preserving its operational independence like YouTube.",
+      "quote": "they announced they're very clear this is going to be like YouTube. Tony's going to remain CEO, the management team. Matt and Yoko and everybody else are going to stay independent, going to have their own offices.",
+      "importance": "high"
+    },
+    {
+      "insight": "After leaving Nest, Tony Fadell became vocally anti-Silicon Valley while living in Paris.",
+      "quote": "he's been very vocal that, uh, he's going to live in Paris, you know, indefinitely now he has started, um, his own, uh, venture investing practice with his own money. He hasn't raised any outside money called feature shape. Um, and he's all in on, on Paris and very, he's given a bunch of interviews, very, very anti Silicon Valley.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "iPod development timeline",
+    "Nest Learning Thermostat launch",
+    "Google-Nest acquisition independence terms",
+    "Dropcam cultural integration failure",
+    "Smart home OS vision",
+    "Tony Fadell's leadership philosophy"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Start product development with hands-on tinkering to understand core mechanics",
+      "how_to": "Take apart everyday objects to learn how they work before designing solutions"
+    },
+    {
+      "advice": "Build products that solve frustrations you personally experience in daily life",
+      "how_to": "Identify pain points in your own home or routine that technology could address"
+    },
+    {
+      "advice": "Negotiate for continued operational independence when acquiring startups",
+      "how_to": "Secure terms allowing founders to retain CEO role, separate P&L, and independent offices post-acquisition"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Thermostats could be the next major technology platform after smartphones",
+      "context": "Most observers thought thermostats were too mundane for innovation, but Nest proved home automation could become the next computing platform"
+    },
+    {
+      "claim": "Public criticism of your startup is a positive sign of traction",
+      "context": "If people are making fun of your startup, take it as a compliment - it means they care enough to notice and engage with your idea"
+    }
+  ],
+  "episode_id": "season-2-episode-3-nest",
+  "episode_url": "https://podscripts.co/podcasts/acquired/season-2-episode-3-nest",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T23:51:39.480339"
+}

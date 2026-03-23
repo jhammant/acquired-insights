@@ -1,0 +1,3064 @@
+[
+  {
+    "name": "Acquired",
+    "episode_count": 29,
+    "episodes": [
+      {
+        "id": "amazon-web-services",
+        "title": "Amazon Web Services"
+      },
+      {
+        "id": "amazoncom",
+        "title": "Amazon.com: The Everything Store"
+      },
+      {
+        "id": "bitcoin",
+        "title": "Bitcoin"
+      },
+      {
+        "id": "enron",
+        "title": "Enron"
+      },
+      {
+        "id": "google-maps",
+        "title": "Google Maps"
+      },
+      {
+        "id": "google",
+        "title": ""
+      },
+      {
+        "id": "hermes",
+        "title": "Hermes"
+      },
+      {
+        "id": "holiday-special-2023",
+        "title": "Season 13, Episode 5: The Season Finale and Holiday Special"
+      },
+      {
+        "id": "ikea",
+        "title": "IKEA"
+      },
+      {
+        "id": "indian-premier-league-cricket",
+        "title": "The Indian Premier League (IPL) Story"
+      },
+      {
+        "id": "lockheed-martin",
+        "title": "Lockheed Martin"
+      },
+      {
+        "id": "mars-inc-the-chocolate-story",
+        "title": "Fall 2024 Season Finale"
+      },
+      {
+        "id": "meta",
+        "title": "Facebook, the Mark Zuckerberg production"
+      },
+      {
+        "id": "microsoft-volume-i",
+        "title": "Microsoft: The PC Era"
+      },
+      {
+        "id": "nike",
+        "title": "Nike: The Product vs Marketing Case Study"
+      },
+      {
+        "id": "nintendos-origins",
+        "title": "Season 12 Episode 3"
+      },
+      {
+        "id": "novo-nordisk-ozempic",
+        "title": "The company behind these sensational diabetes and weight loss drugs, Ozempic and WeGoV: Novo Nordisk"
+      },
+      {
+        "id": "pinduoduo",
+        "title": "Season 7, Episode 1 of Acquired"
+      },
+      {
+        "id": "rolex",
+        "title": "Rolex"
+      },
+      {
+        "id": "sony",
+        "title": "Sony Corporation"
+      },
+      {
+        "id": "spacex",
+        "title": "SpaceX"
+      },
+      {
+        "id": "standard-oil-part-ii",
+        "title": "Standard Oil Part II: The Breakup and Legacy"
+      },
+      {
+        "id": "the-new-york-times-company",
+        "title": "The New York Times: From Penny Paper to Digital Dominance"
+      },
+      {
+        "id": "the-nfl-2026-update",
+        "title": "Remastered NFL Episode"
+      },
+      {
+        "id": "tiktok",
+        "title": "The Story of ByteDance"
+      },
+      {
+        "id": "trader-joes",
+        "title": "Trader Joe's"
+      },
+      {
+        "id": "virgin-galactic",
+        "title": "Virgin Galactic and the Swirling Cocktail of Billionaires"
+      },
+      {
+        "id": "visa",
+        "title": "The History of Visa: From BankAmericard to Global Network"
+      },
+      {
+        "id": "walmart",
+        "title": "Walmart and Sam Walton: The Made in America Story"
+      }
+    ],
+    "insights_count": 144,
+    "advice_count": 95,
+    "expertise": "business strategy and historical analysis",
+    "topics": [
+      "1993-1994 internet growth statistics",
+      "7-Eleven competitive threat",
+      "AJAX (Asynchronous JavaScript and XML)",
+      "API externalizability mandate",
+      "Adolph Ochs' turnaround playbook using other people's money",
+      "Advertising waste insight (50% rule)",
+      "Affordability-driven mass market targeting",
+      "Altair 8800 and early microcomputers",
+      "Antitrust legal challenges (Ohio vs New Jersey)",
+      "Area 51"
+    ]
+  },
+  {
+    "name": "Morris Chang",
+    "episode_count": 3,
+    "episodes": [
+      {
+        "id": "tsmc-founder-morris-chang",
+        "title": "Morris Chang on TSMC's History: NVIDIA, Apple, and Semiconductor Strategy"
+      },
+      {
+        "id": "tsmc-remastered",
+        "title": "TSMC"
+      },
+      {
+        "id": "tsmc",
+        "title": "TSMC or the Taiwan Semiconductor Company"
+      }
+    ],
+    "insights_count": 15,
+    "advice_count": 8,
+    "expertise": "Semiconductor manufacturing and foundry business",
+    "topics": [
+      "28nm as technology sweet spot",
+      "40nm yield problem resolution",
+      "Morris Chang career at Texas Instruments",
+      "Morris Chang career trajectory",
+      "R&D budget strategy at 8% of revenue",
+      "TSMC founding",
+      "TSMC manufacturing process",
+      "TSMC-Apple 20nm node negotiations",
+      "TSMC-NVIDIA partnership origins",
+      "Taiwan semiconductor industry"
+    ]
+  },
+  {
+    "name": "Brian McCullough",
+    "episode_count": 2,
+    "episodes": [
+      {
+        "id": "episode-33-overture-with-the-internet-history-podcast",
+        "title": "Yahoo's Acquisition of Overture (2003)"
+      },
+      {
+        "id": "episode-44-aol-time-warner-with-the-internet-history-podcast",
+        "title": "AOL-Time Warner Merger"
+      }
+    ],
+    "insights_count": 11,
+    "advice_count": 5,
+    "expertise": "Internet history",
+    "topics": [
+      "AOL-Time Warner merger",
+      "B2B vs B2C business models in search",
+      "Cultural integration in tech acquisitions",
+      "Hadoop and open source data technologies",
+      "Patent litigation settlements",
+      "Pay-per-click (PPC) advertising model",
+      "Project Panama (Yahoo's failed ad platform)",
+      "Quality score in search advertising",
+      "advertising revenue dependence",
+      "dot-com bubble mechanics"
+    ]
+  },
+  {
+    "name": "Jensen Huang",
+    "episode_count": 2,
+    "episodes": [
+      {
+        "id": "nvidia-ceo-jensen-huang",
+        "title": "NVIDIA's Journey: From Graphics to AI Dominance"
+      },
+      {
+        "id": "nvidia-part-i-the-gpu-company-1993-2006",
+        "title": "Season 10, Episode 5: The Wild Story of NVIDIA's Founding to Its Rise in Prominence"
+      }
+    ],
+    "insights_count": 10,
+    "advice_count": 7,
+    "expertise": "Semiconductor engineering, GPU technology, computer graphics, entrepreneurship",
+    "topics": [
+      "3D graphics standards (Direct3D/OpenGL)",
+      "Chip emulation technology",
+      "Computing/viewing device separation",
+      "Data center computing strategy",
+      "GPU architecture evolution",
+      "GPU architecture simulation and emulation",
+      "High-performance networking for AI (InfiniBand/Mellanox)",
+      "Mission-driven organizational structure",
+      "PC gaming market dynamics",
+      "Platform evolution from technology company"
+    ]
+  },
+  {
+    "name": "Alfred Lin",
+    "episode_count": 2,
+    "episodes": [
+      {
+        "id": "season-2-episode-1-zappos-with-alfred-lin",
+        "title": "Season 2, Episode 1 of Acquired - Zappos"
+      },
+      {
+        "id": "special-sequoia-capitals-investment-playbook-with-alfred-lin",
+        "title": "Sequoia's Prepared Mind: Investment Playbook and Lessons from 49 Years"
+      }
+    ],
+    "insights_count": 12,
+    "advice_count": 8,
+    "expertise": "Venture capital and early-stage investing at Sequoia Capital",
+    "topics": [
+      "10-year company vision",
+      "Competing with Amazon's Endless.com",
+      "Customer obsession in business",
+      "Founder market fit evaluation",
+      "Global market insights application",
+      "Harvard pizza business arbitrage",
+      "Kiva robotics in warehouse operations",
+      "Long-term vs short-term investment focus",
+      "Organizational decentralization and innovation",
+      "Prepared mind investment approach"
+    ]
+  },
+  {
+    "name": "Rahul Vora",
+    "episode_count": 2,
+    "episodes": [
+      {
+        "id": "special-superhuman-part-ii-designing-software-to-feel-like-a-game-with-rahul-vohra",
+        "title": "Designing Software Like It Is A Game"
+      },
+      {
+        "id": "superhuman-with-ceo-rahul-vohra",
+        "title": "Superhuman: The Fastest Email Experience Ever Made"
+      }
+    ],
+    "insights_count": 13,
+    "advice_count": 7,
+    "expertise": "Email productivity and startup founding",
+    "topics": [
+      "Applying game design to general experience design",
+      "Emotional design using nuanced emotion frameworks",
+      "Flow state engineering in applications",
+      "Game design principles applied to productivity software",
+      "Intrinsic vs extrinsic motivation in user engagement",
+      "Reportive acquisition by LinkedIn",
+      "Streak-based achievement systems",
+      "Superhuman development process",
+      "Van Westendorp pricing sensitivity meter",
+      "email productivity tools"
+    ]
+  },
+  {
+    "name": "Michael Lewis",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "10-years-of-acquired-with-michael-lewis",
+        "title": "Acquired 10-Year Anniversary Holiday Special"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 5,
+    "expertise": "Author, journalist, and storyteller specializing in business and finance narratives",
+    "topics": [
+      "Berkshire Hathaway's 'too hard pile' concept",
+      "Business research methodology evolution",
+      "Creating timeless content",
+      "Evolution from acquisition narratives to broader company stories",
+      "Founder dynamics in long-term business partnerships",
+      "Listener trust and audience retention",
+      "Podcast scarcity strategy (NFL analogy)",
+      "Sequoia Capital's post-dot-com crash discipline"
+    ]
+  },
+  {
+    "name": "Hamilton Helmer",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "7-powers-with-hamilton-helmer",
+        "title": "Seven Powers Framework Interview with Hamilton Helmer"
+      }
+    ],
+    "insights_count": 7,
+    "advice_count": 3,
+    "expertise": "Strategy consultant and author of the Seven Powers framework",
+    "topics": [
+      "Cornered resources",
+      "Counter-positioning",
+      "Network effects intensity",
+      "Power-value relationship",
+      "Seven Powers framework",
+      "Switching costs in SaaS",
+      "Takeoff phase of markets"
+    ]
+  },
+  {
+    "name": "Ben Gilbert, David Rosenthal",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "about-acquired-on-the-anchor-podcast-of-the-day",
+        "title": "Inside Acquired: How Ben and David Built Their Technology Podcast"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 3,
+    "expertise": "Technology acquisitions and IPOs analysis, business history podcasting",
+    "topics": [
+      "Business counterfactual thinking",
+      "Facebook IPO (2012) analysis",
+      "Historical business perspective",
+      "Podcast community building via Slack",
+      "Podcast production workflow",
+      "Push Pop Press acquisition by Facebook",
+      "Snapchat viral growth origins",
+      "Sound Jam acquisition by Apple",
+      "Technology acquisition analysis"
+    ]
+  },
+  {
+    "name": "Chamath Palihapitiya, David Sachs, David Friedberg",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "acq-sessions-jason-calacanis",
+        "title": "Acquired Sessions: The All In Origin Story"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 4,
+    "expertise": "Technology entrepreneurship and venture capital",
+    "topics": [
+      "Evolution from zines to blogs to podcasts as media formats",
+      "Founder education and accessibility programs",
+      "Free online education platforms (MIT OpenCourseWare, Grow with Google)",
+      "Information asymmetry in venture capital investing",
+      "Meritocracy vs. privilege debates in tech",
+      "Podcast host role engineering and character development",
+      "Political discourse and ideological diversity in media",
+      "Refundable tuition models for skill-based education"
+    ]
+  },
+  {
+    "name": "Acquired - Acquired Episode 10",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "acquired-episode-10-virgin-america",
+        "title": "Alaska Airlines Acquires Virgin America"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "N/A",
+    "topics": [
+      "Aircraft lease assumptions in acquisitions",
+      "Airline fleet commonality (Boeing vs Airbus)",
+      "Airline industry historical profitability",
+      "Bidding war dynamics in airline M&A",
+      "West Coast airline market competition"
+    ]
+  },
+  {
+    "name": "Scott Dorsey",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "acquired-episode-15-exacttarget-acquired-by-salesforce-with-scott-dorsey",
+        "title": "The 2013 Salesforce acquisition of ExactTarget"
+      }
+    ],
+    "insights_count": 4,
+    "advice_count": 3,
+    "expertise": "Email marketing and digital marketing platform entrepreneurship",
+    "topics": [
+      "Bootstrapped sales team building via equity commissions",
+      "Channel partner strategy for enterprise sales",
+      "Email marketing automation for SMBs",
+      "Flexible product architecture with feature toggles",
+      "SMB to enterprise SaaS transition"
+    ]
+  },
+  {
+    "name": "Acquired - Acquired Episode 17",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "acquired-episode-17-waze",
+        "title": "Google's acquisition of Waze"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "technology acquisitions and business history",
+    "topics": [
+      "Crowdsourced real-time traffic data collection",
+      "Defensive acquisitions to prevent competitor access to strategic assets",
+      "Free software monetized through user data and network effects",
+      "Location-based data for autonomous vehicle development",
+      "User-reported road incidents (police, accidents, speed traps)"
+    ]
+  },
+  {
+    "name": "Jeff Robin, Bill Kincaid, Dave Heller, Cable Sasser, Stephen Frank",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "acquired-episode-38-soundjam-itunes",
+        "title": "Apple's 2000 acquisition of SoundJam, which would go on to become iTunes"
+      }
+    ],
+    "insights_count": 7,
+    "advice_count": 4,
+    "expertise": "MP3 technology, digital audio software development, and early Mac music management applications",
+    "topics": [
+      "Audion vs SoundJam competition in Mac MP3 market",
+      "Brushed metal UI design evolution",
+      "Digital music revolution and MP3 adoption",
+      "MP3 technology and file format",
+      "Mac OS software development in late 1990s/early 2000s",
+      "Software acquisition strategy (people vs technology focus)",
+      "iTunes development history and features"
+    ]
+  },
+  {
+    "name": "Acquired - Acquired Episode 39",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "acquired-episode-39-whole-foods-market",
+        "title": "Episode 39"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 2,
+    "expertise": "technology acquisitions and IPOs",
+    "topics": [
+      "Amazon Fresh geographic expansion",
+      "Amazon acquisition strategy",
+      "Instacart last-mile delivery approach",
+      "Jana Partners activist investing",
+      "Kiva Systems fulfillment robotics",
+      "Retail real estate as strategic asset",
+      "Webvan business model failure",
+      "Whole Foods market position challenges"
+    ]
+  },
+  {
+    "name": "Jamie Dimon, Meredith Kopit Levien, Barry Diller, Andrew Ross Sorkin",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "acquired-live-at-radio-city-music-hall-presented-by-jp-morgan",
+        "title": "Acquired Live at Radio City Music Hall"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 3,
+    "expertise": "Business leadership and media",
+    "topics": [
+      "Spotify video rollout",
+      "celebrity CEO interviews",
+      "live event streaming",
+      "media industry trends",
+      "video podcast production"
+    ]
+  },
+  {
+    "name": "Andrew Cortina",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "acquired-season-3-episode-7-venmo-live-with-andrew-kortina",
+        "title": "Season 3, Episode 7 of Acquired - The Venmo acquisition"
+      }
+    ],
+    "insights_count": 7,
+    "advice_count": 4,
+    "expertise": "Entrepreneurship, fintech, peer-to-peer payments, company building",
+    "topics": [
+      "Braintree acquisition",
+      "Growth strategies in fintech",
+      "Lucas ad campaign",
+      "PayPal acquisition",
+      "Peer-to-peer payment evolution",
+      "Venmo business model",
+      "Venmo founding story"
+    ]
+  },
+  {
+    "name": "Mark Canlis",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "adapting-episode-1-canlis",
+        "title": "Adapting: Canlis Restaurant Adaptation"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 4,
+    "expertise": "Restaurant leadership and hospitality industry adaptation during crisis",
+    "topics": [
+      "Community-focused restaurant adaptation",
+      "Crisis-driven business model pivot",
+      "Fine dining restaurant drive-thru implementation",
+      "Military leadership applied to hospitality",
+      "Staff retention through voluntary re-engagement"
+    ]
+  },
+  {
+    "name": "Rulof Bota",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "adapting-episode-2-sequoias-black-swan-memo-with-roelof-botha",
+        "title": "The Story Behind Sequoia Capital's Black Swan Memo"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 5,
+    "expertise": "Venture capital and early-stage technology investments",
+    "topics": [
+      "Black Swan Memo",
+      "Business model adaptation",
+      "Decision matrix for scenario planning",
+      "Founder communities",
+      "Product development focus",
+      "Remote work and distributed teams",
+      "Runway management during crises",
+      "Venture capital deployment strategies"
+    ]
+  },
+  {
+    "name": "Andy Grove",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "adapting-episode-3-intel",
+        "title": "Intel and their incredible bet-the-company move on their newly emerging microprocessor business in 1985"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Business strategy and semiconductor industry leadership",
+    "topics": [
+      "386 processor",
+      "Porter's Five Forces",
+      "ingredient brand marketing",
+      "memory chips commoditization",
+      "microprocessor business",
+      "second sourcing",
+      "strategic inflection point",
+      "x86 architecture"
+    ]
+  },
+  {
+    "name": "Brad Gerstner",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "altimeter-with-brad-gerstner",
+        "title": "Altimeter Capital and the Evolution of Crossover Investing"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Crossover investing (venture capital and hedge fund hybrid model)",
+    "topics": [
+      "B2B SaaS investment thesis",
+      "Cloud database infrastructure transformation",
+      "Crossover investing (venture capital/hedge fund hybrid)",
+      "Mobile vs desktop search disruption",
+      "Online travel industry evolution"
+    ]
+  },
+  {
+    "name": "Catherine Boyle",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "american-dynamism-with-katherine-boyle",
+        "title": "American Dynamism with Catherine Boyle (Andreessen Horowitz)"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "American dynamism thesis and venture capital investing in physical world sectors",
+    "topics": [
+      "American dynamism thesis",
+      "Education technology innovation post-COVID",
+      "Housing technology innovation",
+      "Silicon Valley's evolving relationship with government",
+      "Venture capital in defense and aerospace"
+    ]
+  },
+  {
+    "name": "Mark Andreessen, Ben Horowitz",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "andreessen-horowitz-part-ii",
+        "title": "Andreessen Horowitz Part 2"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Venture Capital and Technology Investing",
+    "topics": [
+      "CAA talent agency model applied to venture capital",
+      "Management fee allocation strategies in VC",
+      "Stage-agnostic investment thesis",
+      "Technical founder development and CEO transition",
+      "Venture capital firm structure and partnership models",
+      "Venture capital marketing and public relations"
+    ]
+  },
+  {
+    "name": "Acquired - Announcement",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "announcement-acquired-live-at-radio-city-music-hall",
+        "title": ""
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Unknown",
+    "topics": [
+      "10-year anniversary",
+      "Radio City Music Hall",
+      "audience demographics",
+      "event stage design",
+      "ticket pricing strategy"
+    ]
+  },
+  {
+    "name": "Jim Weber",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "arena-show-part-ii-brooks-running-with-ceo-jim-weber",
+        "title": "The Arena Show"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 3,
+    "expertise": "Running shoe industry, brand building, business turnaround",
+    "topics": [
+      "Berkshire Hathaway subsidiary relationship with Warren Buffett",
+      "Biomechanics-focused product development",
+      "Brooks Running turnaround strategy",
+      "Building an inclusive performance brand in athletic footwear",
+      "Pandemic business adaptation through customer obsession",
+      "Running shoe economics and consumable products"
+    ]
+  },
+  {
+    "name": "Peter Fenton, Bill Gurley, Sarah Tavel, Eric Vishria, Matt Cohler, Mitch Lasky, Miles Grimshaw",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "benchmark-part-ii-the-dinner",
+        "title": "Benchmark Partner Dinner and Venture Philosophy"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Venture capital, early-stage technology investing",
+    "topics": [
+      "Early-stage vs growth-stage investment strategies",
+      "Founder-investor relationship optimization",
+      "Investment decision-making without bias",
+      "Organizational culture in venture firms",
+      "Venture capital partnership dynamics"
+    ]
+  },
+  {
+    "name": "Warren Buffett",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "berkshire-hathaway-part-i",
+        "title": "The Story of Warren Buffett, the Learning Machine"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 4,
+    "expertise": "Value investing",
+    "topics": [
+      "Berkshire Hathaway history",
+      "Warren Buffett's early life",
+      "compound interest",
+      "insurance float",
+      "value investing"
+    ]
+  },
+  {
+    "name": "Charles Thomas Munger",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "berkshire-hathaway-part-ii",
+        "title": "Empire Strikes Back"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 4,
+    "expertise": "Investing and business strategy (particularly evolution from cigar butt investing to wonderful businesses)",
+    "topics": [
+      "Charlie Munger's life philosophy",
+      "Float business model",
+      "Network effects in stamp businesses",
+      "See's Candy acquisition",
+      "Washington Post investment philosophy",
+      "Wonderful businesses vs cigar butt investing"
+    ]
+  },
+  {
+    "name": "Michael Ovitz",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "caa-with-michael-ovitz",
+        "title": "Season 9, Episode 8"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 5,
+    "expertise": "Talent agency and entertainment industry deal-making",
+    "topics": [
+      "Coca-Cola polar bear advertising campaign",
+      "Gross participation deals",
+      "Jurassic Park deal structure",
+      "Studio-agency conflicts of interest",
+      "Talent agency team structure",
+      "Talent packaging in Hollywood"
+    ]
+  },
+  {
+    "name": "EricYuan, Peter Gassner",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "capital-efficient-growth-with-zoom-ceo-eric-yuan-veeva-ceo-peter-gassner",
+        "title": "Capital Efficient Growth Lessons from Zoom and Viva CEOs at Emergence Capital CEO Summit"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 4,
+    "expertise": "Capital efficient growth and building scalable technology companies",
+    "topics": [
+      "Capital efficient growth strategies",
+      "Enterprise sales strategies without long-term lock-ins",
+      "Founder mindset and company culture",
+      "Hiring for potential vs. experience",
+      "Long-term customer value optimization",
+      "Marketing spend optimization timing",
+      "Product-market fit validation through customer emotion",
+      "Vertical-specific SaaS business models (life sciences)"
+    ]
+  },
+  {
+    "name": "Charlie Munger",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "charlie-munger",
+        "title": "Charlie Munger on Investing, Partnerships, and Business Wisdom"
+      }
+    ],
+    "insights_count": 8,
+    "advice_count": 4,
+    "expertise": "Investing and Business Strategy",
+    "topics": [
+      "Berkshire Hathaway partnership model",
+      "Bitcoin as independent store of value",
+      "Brand value and pricing power (Hermes, See's Candies)",
+      "Costco's low SKU count business model",
+      "Electric vehicle industry (BYD)",
+      "Investing vs gambling distinction",
+      "Partnership dynamics in business",
+      "Renaissance Technologies' trading strategy",
+      "Short-term trading algorithms",
+      "Venture capital fee structures"
+    ]
+  },
+  {
+    "name": "Mark Pendergrast",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "coca-cola",
+        "title": "The Coca-Cola Business Model: Syrup, Sugar, and Water"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 4,
+    "expertise": "Business history/Coca-Cola historian",
+    "topics": [
+      "Coca-Cola bottler system",
+      "Coupon marketing strategy",
+      "Emotional association in marketing",
+      "Formula consistency and branding evolution",
+      "Trademark protection and legal battles",
+      "Transition from patent medicine to beverage"
+    ]
+  },
+  {
+    "name": "Brinton Johns, John Bathgate",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "complexity-investing-semiconductors-with-nzs-capital",
+        "title": "NZS Capital Investment Philosophy Discussion"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 4,
+    "expertise": "Public equities investing applying complexity theory and semiconductor industry analysis",
+    "topics": [
+      "Ant colony optimization principles for organizational resilience",
+      "Complexity theory applied to investing",
+      "Non-ergodic systems in financial markets",
+      "Optionality in portfolio construction",
+      "Power law distributions in market outcomes",
+      "Resilient vs. hypergrowth investing strategies",
+      "Semiconductor analog/catalog chip investing",
+      "Value creation vs. extraction in business models"
+    ]
+  },
+  {
+    "name": "DanLewis",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "convoy-with-ceo-dan-lewis",
+        "title": "Convoy"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 3,
+    "expertise": "Trucking/logistics marketplace and startup founding",
+    "topics": [
+      "Amazon's leadership culture",
+      "Digital freight networking",
+      "Marketplace liquidity bootstrapping",
+      "Pre-idea team building in startups",
+      "Trucking industry fragmentation",
+      "Trust issues in trucking brokerage"
+    ]
+  },
+  {
+    "name": "Bob Iger",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "disney-plus",
+        "title": "Disney Plus and Bob Iger's Transformation Strategy"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 2,
+    "expertise": "Media and Entertainment Leadership",
+    "topics": [
+      "Disney Plus direct-to-consumer strategy",
+      "Disney's acquisition history (Capital Cities, Pixar, Marvel, Lucasfilm, Fox)",
+      "Roone Arledge's storytelling innovation at ABC Sports",
+      "Technology investment in media (BAM Tech, streaming)",
+      "The Disney flywheel business model"
+    ]
+  },
+  {
+    "name": "Tony Hsu, Evan Moore, Andy Fang, Stanley Tang",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "doordash",
+        "title": "The DoorDash Story: How Stanford Students Built a Food Delivery Giant"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "food delivery logistics and on-demand service networks",
+    "topics": [
+      "food delivery logistics network",
+      "gig economy driver utilization",
+      "mobile technology enablement (Square, Find My Friends, Google Voice)",
+      "restaurant partnership economics",
+      "suburban market entry strategy"
+    ]
+  },
+  {
+    "name": "Tim Sweeney",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "epic-games",
+        "title": "Season 7 Episode 3 - Epic Games"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 4,
+    "expertise": "Founding and scaling technology companies in the gaming industry, particularly game engines and platform business models",
+    "topics": [
+      "Console wars and cross-platform development",
+      "Game engine timing and market dynamics",
+      "Games as a service/free-to-play innovation",
+      "Platform business models in gaming",
+      "Shareware distribution model",
+      "Tencent's strategic investment in Western gaming companies",
+      "Unreal Engine licensing business model"
+    ]
+  },
+  {
+    "name": "Judith Faulkner",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "epic-systems-mychart",
+        "title": "Epic Systems: The Quiet Giant of Healthcare IT"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Healthcare software and electronic health records (EHR) systems",
+    "topics": [
+      "Electronic Health Records (EHR) systems",
+      "Enterprise healthcare IT architecture",
+      "Healthcare revenue cycle management",
+      "Healthcare software interoperability",
+      "Medical database design"
+    ]
+  },
+  {
+    "name": "Acquired - Episode 12",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-12-snapchat",
+        "title": "Facebook's Attempted Acquisition of Snapchat for $3 Billion"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 3,
+    "expertise": "Technology acquisitions and M&A strategy",
+    "topics": [
+      "Acquisition cultural integration risks",
+      "Attention economy mechanics",
+      "Brand advertising vs. direct response models",
+      "Competitive response backfire (Facebook Poke)",
+      "Founder-led product vision and company culture",
+      "Organic growth through constrained markets",
+      "Snapchat origin story"
+    ]
+  },
+  {
+    "name": "Todd Bishop",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-13-push-pop-press-facebook-instant-articles-with-todd-bishop",
+        "title": "Facebook's acquisition of Push Pop Press"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 4,
+    "expertise": "Technology journalism and publishing industry, specifically Facebook's acquisition of Push Pop Press and Instant Articles",
+    "topics": [
+      "Aggregation Theory in media",
+      "Facebook Instant Articles",
+      "Facebook Paper app",
+      "Interactive book apps (Al Gore's 'Our Choice')",
+      "Mobile publishing experience",
+      "News Feed advertising evolution",
+      "Publisher-platform relationships",
+      "Push Pop Press acquisition"
+    ]
+  },
+  {
+    "name": "Acquired - Episode 14",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-14-linkedin",
+        "title": "LinkedIn Acquisition by Microsoft"
+      }
+    ],
+    "insights_count": 4,
+    "advice_count": 3,
+    "expertise": "Technology acquisitions and analysis",
+    "topics": [
+      "Debt financing for tech acquisitions",
+      "Defensive M&A strategy against Salesforce",
+      "Enterprise identity management (Active Directory)",
+      "LinkedIn network effects and defensibility",
+      "LinkedIn's talent solutions business model",
+      "Sales Navigator and CRM integration"
+    ]
+  },
+  {
+    "name": "TaylorBarada",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-18-special-an-acquirers-view-into-ma-with-taylor-barada-head-of-corp-dev-at-adobe",
+        "title": "Episode 18 of Acquired"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Corporate development, M&A, and strategic partnerships",
+    "topics": [
+      "Culture fit in M&A decisions",
+      "Founder transition post-acquisition",
+      "LOI/term sheet negotiation process",
+      "Post-acquisition integration strategies",
+      "Relationship building in corporate development"
+    ]
+  },
+  {
+    "name": "Mark Lorre",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-19-jet",
+        "title": "Walmart Acquires Jet.com"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 3,
+    "expertise": "E-commerce and retail technology strategy",
+    "topics": [
+      "Competing with Amazon's low-margin business model",
+      "Costco-inspired business models in e-commerce",
+      "Jet.com's membership-based e-commerce model",
+      "Pre-revenue startup funding rounds in e-commerce",
+      "Urban millennial customer acquisition in retail",
+      "Walmart's acquisition strategy for digital transformation"
+    ]
+  },
+  {
+    "name": "Acquired - Episode 20",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-20-android",
+        "title": "Google's 2005 acquisition of Android"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Technology acquisitions and history",
+    "topics": [
+      "Android operating system",
+      "Mobile patent litigation",
+      "Mobile search revenue sharing",
+      "Open Handset Alliance",
+      "Open source software strategy",
+      "iPhone-Android competition"
+    ]
+  },
+  {
+    "name": "Alex Sherman",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-21-inside-the-ma-press-with-bloombergs-alex-sherman",
+        "title": "Episode 21: The press perspective of mergers and acquisitions"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 3,
+    "expertise": "M&A reporting and financial journalism at Bloomberg",
+    "topics": [
+      "Bloomberg Terminal business model",
+      "Journalist-source relationships in financial reporting",
+      "M&A news sourcing verification",
+      "Market-moving financial journalism",
+      "News delay erosion due to social media",
+      "Redheading system for market impact"
+    ]
+  },
+  {
+    "name": "Kathleen Phillips",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-22-zillow-trulia-with-zillow-group-cfo-kathleen-philips",
+        "title": "The Zillow-Trulia Acquisition Story"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Corporate development, M&A, and legal affairs",
+    "topics": [
+      "FTC antitrust review procedures for tech companies",
+      "ListHub and MLS data feed relationships",
+      "Post-merger brand integration decisions",
+      "Premier Agent app development strategy",
+      "Real estate online advertising market dynamics",
+      "Real estate transaction market share analysis",
+      "Talent retention in competitor acquisitions",
+      "Zillow-Trulia acquisition negotiation process"
+    ]
+  },
+  {
+    "name": "Brian Schultz",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-27-special-a-conversation-with-microsofts-head-of-strategic-investments-brian-schultz",
+        "title": "M&A at Microsoft with Brian Schultz"
+      }
+    ],
+    "insights_count": 7,
+    "advice_count": 3,
+    "expertise": "Strategic investments and M&A at Microsoft",
+    "topics": [
+      "Acquisition success measurement criteria",
+      "Corporate venture capital vs traditional VC",
+      "Go-to-market synergy evaluation",
+      "M&A process and target identification",
+      "Relationship building with potential acquirers",
+      "Startup founder perspective in corporate development",
+      "Strategic investments at Microsoft",
+      "Technology product integration in acquisitions"
+    ]
+  },
+  {
+    "name": "Tom Wahlberg",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-28-the-amazon-ipo-with-original-amazon-board-member-tom-alberg",
+        "title": "The Amazon IPO"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 4,
+    "expertise": "Venture capital and early-stage investing, with specific expertise in Amazon's early history as its first investor and longest-serving board member",
+    "topics": [
+      "Amazon IPO pricing and initial trading",
+      "Early venture capital investment criteria",
+      "Long-term thinking in public company management",
+      "Post-IPO financial performance analysis",
+      "Regret minimization framework in entrepreneurial decision-making"
+    ]
+  },
+  {
+    "name": "Acquired - Episode 29",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-29-special-2016-review-and-2017-predictions",
+        "title": "Year in Review and 2017 Predictions"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 3,
+    "expertise": "Unknown",
+    "topics": [
+      "Aggregation Theory",
+      "Business model disruption",
+      "Flywheel business models",
+      "Growth culture discipline",
+      "Strong-form network effects"
+    ]
+  },
+  {
+    "name": "Acquired - Episode 30",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-30-pa-semi-authentec",
+        "title": "Episode 30: Apple's Acquisition of PA Semi and Authentic"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 3,
+    "expertise": "Technology acquisitions and semiconductor industry history",
+    "topics": [
+      "ARM vs x86 chip architecture",
+      "Fingerprint authentication for mobile payments",
+      "Secure enclave technology in mobile processors",
+      "Semiconductor talent acquisitions",
+      "Vertical integration in hardware design"
+    ]
+  },
+  {
+    "name": "Brad Stone",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-31-the-uber-didi-chuxing-merger-with-brad-stone-author-of-the-upstarts-the-everything-store",
+        "title": "Episode 31: The Uber-Didi China War and Merger"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Technology journalism and history, specializing in major tech companies",
+    "topics": [
+      "Founder DNA and company culture differences",
+      "Global alliance strategy against Uber",
+      "Market evolution speed comparison (US vs China)",
+      "Regulatory impact on Chinese ride-hailing market",
+      "Self-driving car technology transition",
+      "Uber-Didi China merger and peace treaty"
+    ]
+  },
+  {
+    "name": "Dan Levitan",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-34-the-starbucks-ipo-with-dan-levitan",
+        "title": "The Starbucks IPO"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 4,
+    "expertise": "Venture capital and investment banking (consumer technology and IPOs)",
+    "topics": [
+      "Customer loyalty and frequency metrics",
+      "Employee equity programs in retail",
+      "Founder-led competitive advantages",
+      "Psychological contract in business",
+      "Social media as traffic driver for physical retail",
+      "Starbucks IPO pricing strategy",
+      "Technology integration for customer experience"
+    ]
+  },
+  {
+    "name": "Acquired - Episode 35",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-35-oculus",
+        "title": "Facebook acquisition of Oculus"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 2,
+    "expertise": "Technology acquisitions and analysis",
+    "topics": [
+      "Facebook acquisition strategy",
+      "John Carmack's role in VR",
+      "Kickstarter crowdfunding for hardware",
+      "Oculus Rift development",
+      "Palmer Luckey's origin story",
+      "VR as next computing platform",
+      "Valve/HTC Vive competition",
+      "Zenimax lawsuit"
+    ]
+  },
+  {
+    "name": "EdFries",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-4-bungie-with-xbox-co-founder-ed-fries",
+        "title": "The Bungie Acquisition by Microsoft"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Video game acquisitions, studio integration, and Xbox business development at Microsoft (1986-2004)",
+    "topics": [
+      "Bungie acquisition by Microsoft",
+      "Console industry consolidation circa 2000",
+      "Halo game development process",
+      "Video game studio culture integration",
+      "Xbox launch strategy and exclusives"
+    ]
+  },
+  {
+    "name": "Drew Patterson",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-41-bookingcom-with-jetsetter-room-77-ceo-drew-patterson",
+        "title": "Episode 41: The 2005 Booking.com Acquisition by Priceline Group"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Travel industry, specifically online travel agencies (OTAs)",
+    "topics": [
+      "Agency model vs merchant model in travel",
+      "Cultural adaptation challenges for US companies in Europe",
+      "Digital marketing spend in online travel",
+      "Long tail hotel inventory aggregation in Europe",
+      "Marketplace network effects and defensibility",
+      "Online travel agency business models",
+      "Priceline's acquisition strategy for early-stage companies"
+    ]
+  },
+  {
+    "name": "Michelle Feaster",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-42-opsware-with-special-guest-michel-feaster",
+        "title": "The 2007 Acquisition of Opsware by HP"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 3,
+    "expertise": "Enterprise software product management and acquisitions, specifically data center automation and IT infrastructure",
+    "topics": [
+      "Build vs buy decision framework for consolidating markets",
+      "Data center automation market consolidation",
+      "Enterprise software acquisition integration challenges",
+      "Enterprise technology adoption timing factors",
+      "IT operations convergence strategy",
+      "Product development as internal customer vs external customer",
+      "Server virtualization impact on IT infrastructure"
+    ]
+  },
+  {
+    "name": "Acquired - Episode 43",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-43-the-square-ipo",
+        "title": "The 2015 Square IPO"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 2,
+    "expertise": "Technology acquisitions and IPO analysis",
+    "topics": [
+      "IPO ratchet provisions",
+      "cloud point-of-sale systems",
+      "enterprise software transition",
+      "fraud prevention in payments",
+      "merchant services innovation",
+      "mobile payment systems"
+    ]
+  },
+  {
+    "name": "Acquired - Episode 46",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-46-blue-bottle-coffee",
+        "title": "Nestle's Acquisition of Blue Bottle"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 4,
+    "expertise": "Unknown",
+    "topics": [
+      "Japanese coffee influence",
+      "brand acquisition strategy",
+      "non-technical founders",
+      "physical retail differentiation",
+      "single serve coffee market",
+      "third wave coffee",
+      "venture capital in consumer brands"
+    ]
+  },
+  {
+    "name": "Acquired - Episode 47",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-47-the-atlassian-ipo",
+        "title": "Atlassian IPO"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Technology acquisitions and IPOs",
+    "topics": [
+      "Atlassian IPO",
+      "Bitbucket code hosting",
+      "Confluence collaboration tool",
+      "Jira software",
+      "bootstrapped company",
+      "enterprise software",
+      "product-led growth model"
+    ]
+  },
+  {
+    "name": "Acquired - Episode 49",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-49-the-stitch-fix-ipo",
+        "title": "Stitch Fix IPO"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Technology acquisitions and IPO analysis",
+    "topics": [
+      "Assisted commerce",
+      "Customer cohort analysis and declining LTV",
+      "IPO pricing and market reception disconnect",
+      "Netflix-style recommendation engine for fashion",
+      "Unit economics positivity"
+    ]
+  },
+  {
+    "name": "Jimmy Iovine, Andre Young (Dr. Dre)",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-50-apple-beats",
+        "title": "The Acquisition of Beats by Apple"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 4,
+    "expertise": "Music industry entrepreneurship and audio brand building",
+    "topics": [
+      "Apple's acquisition strategy",
+      "Artist-brand collaborations",
+      "Beats by Dre headphones",
+      "Celebrity endorsements in tech",
+      "Emotional design in audio products",
+      "Lifestyle branding in consumer electronics",
+      "Music streaming services"
+    ]
+  },
+  {
+    "name": "Acquired - Episode 51",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-51-2017-holiday-special",
+        "title": "Holiday Special"
+      }
+    ],
+    "insights_count": 4,
+    "advice_count": 3,
+    "expertise": "Unknown",
+    "topics": [
+      "aggregation theory",
+      "bitcoin investment predictions",
+      "founder psychology and focus",
+      "podcast seasonal format",
+      "social media gatekeeper removal"
+    ]
+  },
+  {
+    "name": "Acquired - Episode 6",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-6-lucasfilm",
+        "title": "Disney Acquisition of Lucasfilm"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "technology acquisitions analysis",
+    "topics": [
+      "Autonomous subsidiary management",
+      "Business flywheel model",
+      "Disney acquisition strategy",
+      "Distribution rights (Fox)",
+      "Earned media marketing",
+      "Lucasfilm acquisition",
+      "Star Wars franchise rights",
+      "Technology leverage (ILM)"
+    ]
+  },
+  {
+    "name": "Kurt DelBene",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "episode-8-acompli-sunrise-and-wunderlist-w-kurt-delbene",
+        "title": "Microsoft's Mobile Productivity Acquisition Strategy: Accompli, Sunrise, and Wunderlist (Episode 8)"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 3,
+    "expertise": "Corporate strategy and planning at Microsoft, with expertise in Office/Outlook product strategy and acquisitions",
+    "topics": [
+      "Acquisition integration practices",
+      "Bring Your Own Client (BYOC) trend",
+      "Corporate strategy at Microsoft",
+      "Cross-platform productivity suites",
+      "Mobile email applications",
+      "Talent retention post-acquisition"
+    ]
+  },
+  {
+    "name": "Vitalik Buterin",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "ethereum",
+        "title": "Season 8, Episode 8: Ethereum"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Cryptocurrency and blockchain technology, specifically Ethereum",
+    "topics": [
+      "Decentralized applications (DApps)",
+      "Ether cryptocurrency",
+      "Ethereum blockchain",
+      "Smart contracts",
+      "Turing completeness"
+    ]
+  },
+  {
+    "name": "Julia Hartz, Kevin Hartz",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "eventbrite-with-julia-kevin-hartz",
+        "title": "Season 7, Episode 2: The Story of Eventbrite"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Event ticketing platform and entrepreneurship",
+    "topics": [
+      "Bootstrapping vs. venture funding strategies",
+      "Building two-sided marketplaces",
+      "Event ticketing for micro-events and long-tail creators",
+      "IPO process and direct listing considerations",
+      "Organic growth through SEO and word-of-mouth",
+      "Product-market fit through organic adoption",
+      "SPACs as alternative to traditional IPO"
+    ]
+  },
+  {
+    "name": "Joshua Robinson and Jonathan Clegg",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "formula-1",
+        "title": "Formula One"
+      }
+    ],
+    "insights_count": 4,
+    "advice_count": 3,
+    "expertise": "Formula One business history",
+    "topics": [
+      "Bernie Eccleston's centralized negotiation model",
+      "Colin Chapman's lightweight design philosophy",
+      "Concord Agreement revenue sharing",
+      "Constructors Association formation",
+      "TV rights monetization strategy",
+      "Tobacco sponsorship innovation in F1"
+    ]
+  },
+  {
+    "name": "AnthonyGonzalez",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "from-nfl-to-startup-coo-to-congressman-regulating-crypto-with-rep-anthony-gonzalez",
+        "title": "Congressman Anthony Gonzalez on Crypto Regulation, NFL Career, and Public Service"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 3,
+    "expertise": "Financial services regulation with focus on cryptocurrency and Web3",
+    "topics": [
+      "Campaign finance and grassroots fundraising",
+      "Crypto/Web3 regulation",
+      "Manufacturing decline in Northeast Ohio",
+      "NFL to business school to Congress career path",
+      "Second Trump impeachment",
+      "Stablecoin legislation"
+    ]
+  },
+  {
+    "name": "Sam Bankman-Fried",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "ftx-with-sam-bankman-fried-mario-gabriele",
+        "title": "The Story of FTX"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 5,
+    "expertise": "Cryptocurrency exchange and trading",
+    "topics": [
+      "Alameda Research as internal liquidity provider",
+      "Bitcoin arbitrage spreads (5-10% in 2017)",
+      "Cryptocurrency futures market structure",
+      "Exchange business model with near-zero variable costs",
+      "Exchange risk engine and liquidation failures",
+      "Japan/Korea cryptocurrency price differentials",
+      "Power user acquisition in crypto",
+      "Regulatory compliance strategies for crypto exchanges"
+    ]
+  },
+  {
+    "name": "Acquired - Google",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "google-the-ai-company",
+        "title": "Google, the AI company"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 4,
+    "expertise": "Technology business history and analysis",
+    "topics": [
+      "AdSense and language models",
+      "Cat paper (unsupervised learning with YouTube videos)",
+      "DNN Research acquisition",
+      "Distbelief infrastructure",
+      "Google Brain",
+      "Google Translate optimization",
+      "ImageNet and AlexNet",
+      "Transformer invention (2017)"
+    ]
+  },
+  {
+    "name": "Howard Marks, Andrew Marks",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "howard-marks-andrew-marks-something-of-value",
+        "title": "Something of Value"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Value investing, growth investing, and venture capital",
+    "topics": [
+      "Amazon as a value/growth case study",
+      "High-yield bond investing",
+      "Market efficiency and inefficiencies",
+      "Newspaper industry disruption",
+      "Second-level thinking in investing",
+      "Value investing vs growth investing",
+      "Venture capital and early-stage investing"
+    ]
+  },
+  {
+    "name": "Hamilton Helmer, Chen Yixi",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "interview-hamilton-helmer-chenyi-shi-on-how-to-build-an-aws-like-second-business",
+        "title": "Understanding Transforming: How to Build a Second Multi-Billion Dollar Innovation"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 4,
+    "expertise": "Business strategy (specifically the Seven Powers framework for building durable businesses)",
+    "topics": [
+      "Business definition",
+      "Co-action (skills sharing)",
+      "Corporate vs business strategy",
+      "Network economies",
+      "Power (business strategy)",
+      "Product market fit",
+      "Scale economies",
+      "Seven Powers framework",
+      "Switching costs",
+      "Transforming (business expansion strategy)"
+    ]
+  },
+  {
+    "name": "KevinRose",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "kevin-rose-from-web-20-to-web3",
+        "title": "Kevin Rose on Web 2.0 Origins, Digg, and the Parallels to Web 3.0"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 4,
+    "expertise": "Web 2.0/3.0 entrepreneurship, early-stage investing, and crypto/blockchain",
+    "topics": [
+      "Angel investing in Twitter/Facebook/Square",
+      "Comdex computer convention",
+      "Digg Nation live events",
+      "Early Bitcoin adoption via Coinbase",
+      "Social bookmarking limitations (Slashdot)",
+      "Web 2.0 terminology emergence",
+      "Web 3.0 vs Web 2.0 comparison"
+    ]
+  },
+  {
+    "name": "MichaelMobison",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "michael-mauboussin-master-class-moats-skill-luck-decision-making-and-a-whole-lot-more",
+        "title": "Expectations Investing, Measuring Moats, and Decision-Making with Michael Mobison"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 5,
+    "expertise": "Expectations Investing and Competitive Strategy Analysis",
+    "topics": [
+      "Base Rates Analysis",
+      "Behavioral Decision-Making in Investing",
+      "Early Stage Venture as Options Thinking",
+      "Expectations Investing",
+      "Intangible vs. Tangible Investment Trends",
+      "Market Reflexivity",
+      "Measuring Moats (Competitive Advantage Analysis)"
+    ]
+  },
+  {
+    "name": "Acquired - Nintendo",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "nintendo-the-console-wars",
+        "title": "Nintendo's Part 2: From Console Wars of the 90s Forward"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 2,
+    "expertise": "Unknown",
+    "topics": [
+      "Game Boy black-and-green display",
+      "Sega Genesis four-point strategy",
+      "Sonic the Hedgehog bundling",
+      "Super Nintendo backward compatibility removal",
+      "Tetris licensing deal",
+      "lateral thinking withered technology"
+    ]
+  },
+  {
+    "name": "Packy McCormick",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "not-boring-with-packy-mccormick",
+        "title": "The Not Boring Story: How Packy McCormick Built a Media and Investment Empire"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 4,
+    "expertise": "Business strategy and media innovation",
+    "topics": [
+      "Authentic personal branding",
+      "Business strategy writing",
+      "Newsletter business models",
+      "Startup investing strategies",
+      "Subscription conversion economics"
+    ]
+  },
+  {
+    "name": "Acquired - Nvidia Part II",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "nvidia-part-ii-the-machine-learning-company-2006-2022",
+        "title": "NVIDIA: From Graphics Cards to AI Platform"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "technology business analysis and venture capital",
+    "topics": [
+      "CUDA platform",
+      "Deep learning/ImageNet",
+      "General-purpose GPU computing",
+      "Programmable shaders",
+      "Tegra mobile chip"
+    ]
+  },
+  {
+    "name": "Oprah Winfrey",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "oprah-harpo-studios",
+        "title": "Season 6, Episode 8: Oprah Winfrey and Harpo Studios"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "media entrepreneurship and television hosting",
+    "topics": [
+      "Harpo Studios",
+      "Oprah Winfrey Show",
+      "early career credential building",
+      "influencer marketing",
+      "media ownership",
+      "overcoming adversity",
+      "television syndication"
+    ]
+  },
+  {
+    "name": "Barry McCarthy",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "peloton",
+        "title": "Peloton: Engineering the Post-COVID Comeback Story"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Subscription business strategic finance",
+    "topics": [
+      "Customer churn minimization through targeting",
+      "Music licensing costs in connected fitness",
+      "On-demand content model application to fitness",
+      "Price signaling as value indicator",
+      "Wartime vs peacetime leadership frameworks"
+    ]
+  },
+  {
+    "name": "Hamilton Helmer, Chen Yi",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "platforms-and-power-with-hamilton-helmer-and-chenyi-shi",
+        "title": "Applying Seven Powers to Platform Businesses"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 4,
+    "expertise": "Business strategy and application of the Seven Powers framework to platform businesses",
+    "topics": [
+      "Competitive barriers in platform businesses",
+      "Customer perception of value",
+      "Economic value creation in platforms",
+      "Heterogeneity of preferences in platform markets",
+      "Multi-homing and platform power",
+      "Platform business models",
+      "Seven Powers framework applied to platforms",
+      "Timing of monetization for platforms"
+    ]
+  },
+  {
+    "name": "Katie",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "podapalooza-announcement-intel",
+        "title": "Intel: The Original Adaptation Pivot"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 4,
+    "expertise": "Direct cash transfers and poverty alleviation",
+    "topics": [
+      "COVID-19 fundraising",
+      "Direct cash transfers for poverty relief",
+      "Intel microprocessor transition",
+      "Podapalooza virtual charity festival",
+      "Podcast cross-promotion events"
+    ]
+  },
+  {
+    "name": "Doug DeMuro",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "porsche-with-doug-demuro",
+        "title": "The Story of Porsche"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 2,
+    "expertise": "automotive journalism and Porsche history",
+    "topics": [
+      "Ferdinand Porsche's SS membership and Nazi collaboration",
+      "Peugeot trademark conflict leading to 911 naming",
+      "Porsche's dual-purpose vehicle philosophy (daily driver + track car)",
+      "Volkswagen Beetle royalties and Porsche's postwar deal",
+      "West German 95% marginal tax policy for industrial reinvestment"
+    ]
+  },
+  {
+    "name": "Dave Mock",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "qualcomm",
+        "title": "Qualcomm: The Complete History and Strategy"
+      }
+    ],
+    "insights_count": 4,
+    "advice_count": 3,
+    "expertise": "Qualcomm history and business strategy",
+    "topics": [
+      "Code Division Multiple Access (CDMA)",
+      "Frequency hopping",
+      "Omnitracks",
+      "Player piano synchronization",
+      "Satellite communications",
+      "Spread spectrum technology",
+      "Terrestrial cellular networks",
+      "Wireless semiconductor industry"
+    ]
+  },
+  {
+    "name": "NickFite",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "rec-room-part-ii-with-ceo-nick-fajt",
+        "title": "The Rec Room Story: Part Two"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 4,
+    "expertise": "Building metaverse platforms with user-generated content and cross-platform accessibility",
+    "topics": [
+      "Community-driven product iteration",
+      "Cross-platform game development",
+      "Metaverse platform design",
+      "User-generated content platforms",
+      "Virtual economies and creator monetization"
+    ]
+  },
+  {
+    "name": "Greg Zuckerman",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "renaissance-technologies",
+        "title": "Renaissance Technologies: The Medallion Fund"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 4,
+    "expertise": "Financial journalism and author specializing in quantitative finance and Renaissance Technologies",
+    "topics": [
+      "Kelly criterion",
+      "Medallion Fund",
+      "hidden Markov models",
+      "quantitative trading",
+      "signal processing"
+    ]
+  },
+  {
+    "name": "Aaron Easterly",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "season-2-episode-10-the-rover-dogvacay-merger-with-rover-ceo-aaron-easterly",
+        "title": "Rover.com and their merger with Dog Vacay to consolidate the grand rivals of the dog-sitting wars"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 3,
+    "expertise": "Marketplace expertise (specifically in pet services/dog-sitting)",
+    "topics": [
+      "Dog-sitting marketplace economics",
+      "Marketplace network effects and data optimization",
+      "Merger integration strategy and hard cutover approach",
+      "Shadow market vs. commercial market sizing",
+      "Sharing economy for pet services",
+      "Startup Weekend origins and early validation"
+    ]
+  },
+  {
+    "name": "Nick Feit",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "season-2-episode-2-raising-a-seed-round-with-against-gravity-ceo-nick-fajt",
+        "title": "Against Gravity's Seed Round: Building Rec Room in Early VR"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "VR social platforms and startup fundraising in emerging markets",
+    "topics": [
+      "Convertible note financing",
+      "Product-market fit in emerging markets",
+      "Seed round fundraising strategy",
+      "User-generated content systems",
+      "VR social platform development"
+    ]
+  },
+  {
+    "name": "Tony Fadell, Matt Rogers",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "season-2-episode-3-nest",
+        "title": "Google's 2014 acquisition of Nest"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Consumer electronics and smart home technology",
+    "topics": [
+      "Dropcam cultural integration failure",
+      "Google-Nest acquisition independence terms",
+      "Nest Learning Thermostat launch",
+      "Smart home OS vision",
+      "Tony Fadell's leadership philosophy",
+      "iPod development timeline"
+    ]
+  },
+  {
+    "name": "Acquired - Season 2, Episode 4",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "season-2-episode-4-softbank-fortress-and-the-vision-fund",
+        "title": "Season 2, Episode 4: SoftBank's Vision Fund and the Fortress Acquisition"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Technology investment strategy and financial services",
+    "topics": [
+      "Alibaba investment",
+      "Financial services division",
+      "Fortress acquisition",
+      "Management fee structures",
+      "Masa Son's investment strategy",
+      "SoftBank Vision Fund"
+    ]
+  },
+  {
+    "name": "Acquired - Season 2, Episode 5",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "season-2-episode-5-the-dropbox-ipo",
+        "title": "Episode Two, Season Five: Dropbox IPO Analysis"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 5,
+    "expertise": "Technology acquisitions and IPO analysis",
+    "topics": [
+      "Data center migration",
+      "Dropbox founding story",
+      "Freemium business model",
+      "Hacker News launch",
+      "Platform pivot and retreat",
+      "Referral viral growth",
+      "Steve Jobs acquisition attempt",
+      "Y Combinator summer program"
+    ]
+  },
+  {
+    "name": "Acquired - Season 2, Episode 6",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "season-2-episode-6-spotifys-direct-listing",
+        "title": "Spotify and their direct listing"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 2,
+    "expertise": "technology acquisitions and IPOs",
+    "topics": [
+      "Facebook platform integration for distribution",
+      "direct listing mechanics and rationale",
+      "freemium conversion optimization in streaming",
+      "music streaming user experience innovation",
+      "record label negotiations for streaming rights"
+    ]
+  },
+  {
+    "name": "Bob Gaskins",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "season-2-episode-7-powerpoint",
+        "title": "Microsoft's 1987 Acquisition of Forethought Incorporated (PowerPoint)"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 4,
+    "expertise": "Creation of PowerPoint and early graphical user interface applications",
+    "topics": [
+      "Acquisition integration and independence",
+      "Early venture capital in software startups",
+      "Graphical user interface applications for business",
+      "Microsoft Office product bundling strategy",
+      "Presentation software evolution"
+    ]
+  },
+  {
+    "name": "Acquired - Season 3, Episode 1",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "season-3-episode-1-tesla",
+        "title": "Tesla: Complete History and Analysis"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Technology business analysis and history",
+    "topics": [
+      "Elon Musk's Zip2 and PayPal leadership ousting experiences",
+      "Mercedes CLS influence on Tesla Model S design",
+      "Tesla Roadster production cost overruns",
+      "Tesla's 2008 financial crisis survival strategies",
+      "Tesla's vertical integration approach vs. fabless manufacturing model"
+    ]
+  },
+  {
+    "name": "Acquired - Season 3, Episode 10",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "season-3-episode-10-tencent",
+        "title": "Tencent"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Unknown",
+    "topics": [
+      "Naspers early investment",
+      "OICQ to QQ rebranding",
+      "QQ Show virtual goods monetization",
+      "Riot Games acquisition and gaming monetization",
+      "WeChat development and social graph import"
+    ]
+  },
+  {
+    "name": "Hans Tung, Zara Zhang",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "season-3-episode-2-the-xiaomi-ipo",
+        "title": "Xiaomi"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 5,
+    "expertise": "Venture capital focused on China technology sector",
+    "topics": [
+      "China tech execution speed",
+      "Founder SPV investment",
+      "Hunger marketing",
+      "MIUI weekly updates",
+      "Xiaomi ecosystem strategy",
+      "Xiaomi triathlon model"
+    ]
+  },
+  {
+    "name": "Acquired - Season 3, Episode 3",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "season-3-episode-3-the-sonos-ipo",
+        "title": "Sonos IPO"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Unknown",
+    "topics": [
+      "Backward compatibility engineering",
+      "Mesh networking (2002 implementation)",
+      "Spotify music streaming integration",
+      "TruePlay room calibration technology",
+      "Voice assistant multi-ecosystem support"
+    ]
+  },
+  {
+    "name": "Kara Swisher",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "season-3-episode-4-recode-with-kara-swisher",
+        "title": "The Acquisition of Recode by Vox Media"
+      }
+    ],
+    "insights_count": 7,
+    "advice_count": 3,
+    "expertise": "Technology journalism and media entrepreneurship",
+    "topics": [
+      "Conference-based media businesses",
+      "Internet business models",
+      "Journalistic independence",
+      "Media entrepreneurship",
+      "Social media limitations for journalists",
+      "Technology journalism",
+      "VC funding in media"
+    ]
+  },
+  {
+    "name": "Acquired - Season 3, Episode 5",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "season-3-episode-5-alibaba",
+        "title": "Alibaba: From Translation Agency to E-commerce Giant"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Technology acquisitions and IPO history",
+    "topics": [
+      "Alibaba's advertising-based revenue model",
+      "Alipay payment system creation",
+      "Jack Ma's English learning methodology",
+      "Taobao vs eBay China market share battle",
+      "Variable Interest Entity (VIE) structure for foreign investment"
+    ]
+  },
+  {
+    "name": "Scott Belsky",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "season-3-episode-6-behance-with-scott-belsky",
+        "title": "Adobe Systems' 2012 Acquisition of Behance"
+      }
+    ],
+    "insights_count": 7,
+    "advice_count": 4,
+    "expertise": "Product development, entrepreneurship, and creative industry platforms",
+    "topics": [
+      "Bootstrapping startups through product sales",
+      "Building professional networks for creatives",
+      "Competitive response strategy and principle adherence",
+      "Founder equity dilution and valuation trade-offs",
+      "Product integration as distribution channel",
+      "Transition from box software to subscription models"
+    ]
+  },
+  {
+    "name": "Acquired - Season 4, Episode 1",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "season-4-episode-1-espn",
+        "title": "ESPN"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 2,
+    "expertise": "technology acquisitions and IPOs",
+    "topics": [
+      "24-hour sports network",
+      "Affiliate fee model",
+      "Capital Cities acquisition strategy",
+      "March Madness creation",
+      "NCAA broadcasting rights"
+    ]
+  },
+  {
+    "name": "Acquired - Season 4, Episode 2",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "season-4-episode-2-arm-softbank",
+        "title": "SoftBank's $32 billion purchase of Arm Holdings"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Unknown",
+    "topics": [
+      "ARM architecture licensing",
+      "Apple Newton",
+      "BBC Micro",
+      "Mobile processors",
+      "Reduced Instruction Set Computing (RISC)",
+      "SoftBank acquisition",
+      "System on a Chip (SoC)"
+    ]
+  },
+  {
+    "name": "Emily White",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "season-4-episode-3-instagram-revisited-with-emily-white",
+        "title": "Building Instagram's Business Model After Facebook's Acquisition"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 4,
+    "expertise": "Business model building and advertising for social media platforms",
+    "topics": [
+      "Broad targeting for brand advertising",
+      "Hand-curated ad partnership model",
+      "Hybrid ad sales team approaches",
+      "Instagram feed advertising strategy",
+      "Internal innovation whisper framework",
+      "Product identity preservation in acquisitions"
+    ]
+  },
+  {
+    "name": "Nolan Bushnell",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "season-5-episode-5-atari-with-nolan-bushnell",
+        "title": "Atari"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Video game industry entrepreneurship",
+    "topics": [
+      "Coin-operated arcade game economics",
+      "Early semiconductor cost reduction impact",
+      "Inventory turnover optimization in hardware startups",
+      "Merit-based company culture design",
+      "Video game prototyping and market testing"
+    ]
+  },
+  {
+    "name": "DonValentine",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "sequoia-capital-part-1",
+        "title": "Sequoia Capital: The Early Years (Part 1)"
+      }
+    ],
+    "insights_count": 7,
+    "advice_count": 4,
+    "expertise": "Early-stage venture capital and technology company building",
+    "topics": [
+      "Early venture capital formation in Silicon Valley (1960s-1970s)",
+      "Ecosystem building strategy for technology investors",
+      "Fairchild Semiconductor and the Traitorous Eight",
+      "Founder assessment methodology focusing on thought process",
+      "Lessons from early Apple and Atari investments",
+      "Market sizing as a venture capital investment criterion",
+      "The evolution from proto-venture capital to modern VC firms"
+    ]
+  },
+  {
+    "name": "Doug Leone",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "sequoia-capital-part-ii-with-doug-leone",
+        "title": "Season 6, Episode 2 of Acquired - Part two of the Sequoia capital story"
+      }
+    ],
+    "insights_count": 7,
+    "advice_count": 4,
+    "expertise": "Venture capital and Sequoia Capital leadership",
+    "topics": [
+      "Building firm culture",
+      "Economic downturn navigation in VC",
+      "Founder-investor relationships",
+      "Global expansion of VC firms (China/India)",
+      "Immigrant entrepreneur experience",
+      "Product market fit",
+      "Stages of company funding (seed to growth)",
+      "Venture capital partnership dynamics"
+    ]
+  },
+  {
+    "name": "David Senra",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "sessions-david-senra-founders-podcast",
+        "title": "Acquired Sessions with David Senra"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 4,
+    "expertise": "Business history and founder biographies",
+    "topics": [
+      "Business durability vs. growth optimization",
+      "Charlie Munger's decision-making and learning process",
+      "Historical entrepreneur biography analysis",
+      "Mental models from historical figures",
+      "Narrative vs. fact-based historical study",
+      "Podcasting as educational medium"
+    ]
+  },
+  {
+    "name": "Acquired - Short",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "short-the-death-of-sega",
+        "title": "The Death of Sega"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 3,
+    "expertise": "Technology company history and business strategy",
+    "topics": [
+      "32X hardware add-on disaster",
+      "Dreamcast online capabilities (VMU)",
+      "E3 1995 PlayStation $299 pricing announcement",
+      "PlayStation's disruption of arcade industry",
+      "Sega CD add-on commercial failure",
+      "Sega Genesis US market share",
+      "Sega Sammy merger with pachinko manufacturer",
+      "Sega Saturn surprise launch at E3 1995",
+      "Sonic the Hedgehog franchise limitations",
+      "Virtua Fighter arcade revenue impact"
+    ]
+  },
+  {
+    "name": "Paki McCormick",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "slack-salesforce-emergency-pod-with-packy-mccormick-of-not-boring",
+        "title": "Emergency Pod: Slack Acquisition by Salesforce"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 3,
+    "expertise": "Technology/enterprise software analysis (SaaS and collaboration tools)",
+    "topics": [
+      "Collaboration features in specialized productivity apps",
+      "Enterprise software bundling vs best-of-breed strategy",
+      "Microsoft Teams vs Slack user metrics comparison",
+      "SaaS valuation metrics and growth rates",
+      "Slack Connect and inter-organizational communication",
+      "Slack acquisition by Salesforce",
+      "Switching costs and network effects in SaaS"
+    ]
+  },
+  {
+    "name": "Ray Ma, Ying Liu",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "special-2021-china-tech-trends-with-tech-buzz-china",
+        "title": "Trends in 2021 for China Tech"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "China Tech",
+    "topics": [
+      "Baidu's pivot to autonomous driving",
+      "Community group buying for user acquisition in rural China",
+      "Consumer brands using internet company methodologies",
+      "Evolution from OEM to OBM in Chinese manufacturing",
+      "Massive EV investments by Chinese tech companies",
+      "Ultra-fast fashion supply chains (5-day design-to-ship)"
+    ]
+  },
+  {
+    "name": "Cortland Allen",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "special-acquired-x-indie-hackers",
+        "title": "Crossover Episode with IndieHackers"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Indie hacker movement, bootstrapping startups, and online communities for founders",
+    "topics": [
+      "Freedom-focused entrepreneurship (financial, creative, time)",
+      "Indie hacker movement and philosophy",
+      "Niche internet businesses reaching global markets",
+      "Profitable bootstrapping vs. VC growth mindset",
+      "Startup persistence through multiple failures"
+    ]
+  },
+  {
+    "name": "Sean Puri",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "special-acquired-x-my-first-million",
+        "title": "Crossover episode between Acquired and My First Million"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 4,
+    "expertise": "Entrepreneurship, startup building, acquisitions, and business strategy",
+    "topics": [
+      "Bebo acquisition and revival",
+      "Company sales strategy",
+      "Distressed asset purchasing",
+      "Email list valuation and quality",
+      "High school esports platforms",
+      "Legal assets in bankruptcy purchases",
+      "Product testing with focus groups",
+      "SEO preservation through static pages",
+      "Talent acquisition in tech",
+      "Video chat platforms (Blab)"
+    ]
+  },
+  {
+    "name": "BradStone",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "special-amazon-unbound-with-brad-stone",
+        "title": "Amazon Unbound book club discussion"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 4,
+    "expertise": "Technology journalism and Amazon business history",
+    "topics": [
+      "Amazon advertising business profitability",
+      "Amazon corporate culture and executive relationships",
+      "Amazon marketplace and third-party seller dynamics",
+      "Amazon's interlocking business model (Prime Video, AWS, Alexa)",
+      "Amazon's international expansion challenges (India, Mexico)",
+      "Bezos' 'campfire' events with literary/entertainment elite",
+      "Bezos' personal life and HQ2 controversy",
+      "Evolution of Amazon Prime from shipping to content"
+    ]
+  },
+  {
+    "name": "Jason Calacanis",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "special-episode-jason-calacanis",
+        "title": "Jason Calacanis: Building an Empire Across Media, Investing, and Startups"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 4,
+    "expertise": "Angel investing and startup ecosystem building",
+    "topics": [
+      "Angel investing as Sequoia scout",
+      "Blogging disruption of traditional media",
+      "Media entrepreneurship in Silicon Alley",
+      "Startup resilience after failure",
+      "Venture capital signaling and scout programs"
+    ]
+  },
+  {
+    "name": "Ho Nam",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "special-ho-nam-from-altos-ventures-a-different-approach-to-vc",
+        "title": "Ho Nam from Altos Ventures on Applying Berkshire Hathaway Principles to Early-Stage Tech Investing"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Venture capital investing in early-stage technology companies with a focus on value investing principles",
+    "topics": [
+      "Capital efficiency in startups",
+      "DPI (Distributed to Paid-In capital)",
+      "Founder mission and motivation",
+      "Hedgehog vs. fox framework (Jim Collins)",
+      "RIA (Registered Investment Advisor) registration",
+      "Roblox investment strategy",
+      "SPVs (Special Purpose Vehicles) for secondary investments",
+      "Wooa Brothers (Korean food tech) investment"
+    ]
+  },
+  {
+    "name": "Patrick O'Shaughnessy",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "special-invest-like-the-best-on-acquired",
+        "title": "Patrick O'Shaughnessy on O'Shaughnessy Asset Management and Invest Like the Best"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 4,
+    "expertise": "Quantitative investing and asset management",
+    "topics": [
+      "Canvas investment platform for advisors",
+      "Dogs of the Dow investment approach",
+      "Learning in public through podcasting",
+      "Microfiche historical data analysis",
+      "Philosophy education applied to finance",
+      "Quantitative investment strategies"
+    ]
+  },
+  {
+    "name": "Anatoly Yakovenko",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "special-solana-with-ceo-anatoly-yakovenko",
+        "title": "Solana: Building the World's Highest Performance Blockchain"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Blockchain technology and Solana protocol design",
+    "topics": [
+      "Audius as decentralized music platform",
+      "Censorship resistance optimization",
+      "Decentralized exchange (DEX) design",
+      "High-frequency trading infrastructure",
+      "Proof of History consensus mechanism",
+      "Settlement vs execution layers",
+      "TDMA-inspired transaction scheduling",
+      "Validator network incentivization"
+    ]
+  },
+  {
+    "name": "Josh Clemente",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "special-why-now-for-digital-health-with-levels-founder-josh-clemente",
+        "title": "Levels and the Dynamic Digital Health Ecosystem"
+      }
+    ],
+    "insights_count": 4,
+    "advice_count": 3,
+    "expertise": "Metabolic health and continuous glucose monitoring technology",
+    "topics": [
+      "blood glucose variability",
+      "continuous glucose monitoring",
+      "direct-to-consumer healthcare",
+      "metabolic health",
+      "prediabetes"
+    ]
+  },
+  {
+    "name": "Daniel Ek",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "spotify-ceo-daniel-ek",
+        "title": "Spotify's Evolution into Podcasting and Audio Content"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Music streaming, podcasting, audio content business models",
+    "topics": [
+      "Ad-supported vs paid audio business models",
+      "Audiobooks market potential and challenges",
+      "Content discovery and cross-platform ubiquity",
+      "Globalization of audio content (Reggaeton, Bad Bunny)",
+      "Spotify's podcasting expansion strategy"
+    ]
+  },
+  {
+    "name": "Howard Schultz",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "starbucks-with-howard-schultz",
+        "title": "Howard Schultz: Building Starbucks into a Global Brand"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 4,
+    "expertise": "Coffee industry, business leadership, entrepreneurship",
+    "topics": [
+      "Brand building through customer rituals",
+      "Community-focused retail ('third place')",
+      "Customer experience personalization",
+      "Employee stock ownership plans (ESOPs)",
+      "Italian espresso bar culture",
+      "Retail unit economics and payback periods"
+    ]
+  },
+  {
+    "name": "Ben Thompson",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "stratechery-with-ben-thompson",
+        "title": "Season 11, Episode 8"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Technology business strategy and aggregation theory",
+    "topics": [
+      "Aggregation theory",
+      "Company culture dynamics",
+      "Content consistency",
+      "Microtransaction challenges",
+      "Subscription business models"
+    ]
+  },
+  {
+    "name": "Joseph Gordon-Levitt, Brian Koppelman",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "super-pumped-with-brian-koppelman-and-joseph-gordon-levitt",
+        "title": "Super Pumped: The Making of the Uber Story"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 3,
+    "expertise": "Film/TV production and storytelling (specifically adapting real business stories to screen)",
+    "topics": [
+      "Acting techniques for real-life figures",
+      "Artist vs. businessman identity tension",
+      "Disruption and its societal consequences",
+      "Ethical storytelling about controversial figures",
+      "Silicon Valley 'growth at all costs' mentality",
+      "Super Pumped (Showtime series)",
+      "TV adaptation of business books",
+      "Travis Kalanick character portrayal"
+    ]
+  },
+  {
+    "name": "Taylor Swift",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "taylor-swift-acquireds-version",
+        "title": "The Business of Taylor Swift"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 4,
+    "expertise": "Music industry business strategy and artist entrepreneurship",
+    "topics": [
+      "Artist-label contract negotiations and development deals",
+      "Direct-to-fan marketing strategies in the pre-social media era",
+      "Genre transition from country to pop in music careers",
+      "Music copyright master rights vs. publishing rights",
+      "Music industry economics and recoupment mechanisms",
+      "The cultural impact of award show controversies"
+    ]
+  },
+  {
+    "name": "Brendan Eich",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "the-browser-with-brendan-eich-chief-architect-of-netscape-mozilla-and-ceo-of-brave",
+        "title": "Brendan Eich on JavaScript, Brave Browser, and the Future of Privacy-Focused Web"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Web browser technology, JavaScript invention, and privacy-focused internet applications",
+    "topics": [
+      "Brave browser and Basic Attention Token (BAT)",
+      "Browser privacy and tracker blocking",
+      "History of Netscape, Mozilla, and Firefox",
+      "JavaScript invention and web standards",
+      "Online advertising economics and user attention",
+      "Privacy-first web platforms"
+    ]
+  },
+  {
+    "name": "TripHawkins",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "the-electronic-arts-ipo-with-trip-hawkins",
+        "title": "The Founding of Electronic Arts with Trip Hawkins"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 3,
+    "expertise": "Founder of Electronic Arts, gaming industry pioneer, technology entrepreneur",
+    "topics": [
+      "Don Valentine and Sequoia Capital investment approach",
+      "Early Apple computer history and Steve Jobs",
+      "Electronic Arts founding and business model",
+      "Learning from entrepreneurial failure",
+      "Long-term business strategy and patience",
+      "Market research and customer understanding in tech",
+      "Software as creative art form (Hollywood model for game developers)",
+      "Video game industry evolution"
+    ]
+  },
+  {
+    "name": "Jamie Dimon",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "the-jamie-dimon-interview",
+        "title": "Jamie Dimon"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 4,
+    "expertise": "Banking and financial services leadership",
+    "topics": [
+      "Concentrated Deposits",
+      "Fortress Balance Sheet",
+      "Government Relations",
+      "Incentive Alignment",
+      "Risk Management",
+      "Stress Testing"
+    ]
+  },
+  {
+    "name": "Eric Ries",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "the-lean-startup-and-the-long-term-stock-exchange-with-eric-ries",
+        "title": "The Long-Term Stock Exchange (LTSE)"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 3,
+    "expertise": "Entrepreneurship, Lean Startup methodology, Long-term stock exchange, Public market reform",
+    "topics": [
+      "Algorithmic trading impact on markets",
+      "Dual-class share structures",
+      "Founder-led companies vs. professional management",
+      "Index fund proliferation",
+      "Lean Startup methodology",
+      "Long-Term Stock Exchange (LTSE)",
+      "Progressive dividend structures",
+      "Public market reform",
+      "Shareholder voting rights",
+      "Short-termism in public markets"
+    ]
+  },
+  {
+    "name": "Mark Zuckerberg",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "the-mark-zuckerberg-interview",
+        "title": "Acquired Live at Chase Center with Mark Zuckerberg"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 4,
+    "expertise": "Technology entrepreneurship and social connection",
+    "topics": [
+      "AI integration in wearable devices",
+      "AR holographic displays for social presence",
+      "Learning through entrepreneurial challenges",
+      "Open source technology strategy",
+      "Political responsibility in tech",
+      "Product iteration and feedback loops",
+      "Reality Labs investment strategy",
+      "Technology company organizational structure"
+    ]
+  },
+  {
+    "name": "Tobias Lutke",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "the-shopify-ipo",
+        "title": "Shopify IPO"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 3,
+    "expertise": "E-commerce platform entrepreneurship",
+    "topics": [
+      "Build a Business competition with Tim Ferriss",
+      "Developer referral program (20% lifetime revenue)",
+      "Ruby on Rails framework adoption for e-commerce",
+      "Shopify Point of Sale for offline/online inventory sync",
+      "Snowboarding gear store origin (Snowdevil.ca)"
+    ]
+  },
+  {
+    "name": "Stuart Butterfield",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "the-slack-dpo",
+        "title": "The History of Slack: From Flickr to Enterprise Communication"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Technology entrepreneurship and consumer internet products",
+    "topics": [
+      "Enterprise adoption through word-of-mouth",
+      "Flickr Yahoo acquisition",
+      "Glitch/TinySpec failure and pivot",
+      "Line Feed internal tool",
+      "Metalab UI redesign",
+      "Slack naming and acronym"
+    ]
+  },
+  {
+    "name": "Steve Ballmer",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "the-steve-ballmer-interview",
+        "title": "Summer 2025 Season Premiere: Steve Ballmer on Microsoft's History, IBM Deal, and Enterprise Strategy"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 3,
+    "expertise": "Technology business leadership and enterprise software",
+    "topics": [
+      "Developer ecosystem and platform strategy",
+      "Enterprise agreement licensing model",
+      "IBM PC and DOS licensing deal",
+      "Microsoft enterprise business development",
+      "OS/2 and Windows competition"
+    ]
+  },
+  {
+    "name": "Brian Tolkien",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "the-uber-ipo",
+        "title": "Uber IPO"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Early Uber operations, product development, and Uber Pool launch",
+    "topics": [
+      "Black car industry regulation advantages",
+      "Garrett Camp's James Bond inspiration",
+      "Taxi Magic's flawed dispatch system",
+      "Travis Kalanick's Scour lawsuit experience",
+      "Uber Pool development"
+    ]
+  },
+  {
+    "name": "Dan Primack",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "the-wework-acquisition-with-dan-primack",
+        "title": "WeWork: The Rise and Fall"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 3,
+    "expertise": "Journalist covering WeWork and venture capital",
+    "topics": [
+      "Airline operator analogy for workspace aggregation",
+      "Founder personal real estate investments conflict of interest",
+      "Founder super-voting share structure",
+      "Real estate arbitrage via long-term leases and subleasing",
+      "SoftBank Vision Fund capital deployment strategy"
+    ]
+  },
+  {
+    "name": "Santi Subotovsky",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "the-zoom-ipo-with-santi-subotovsky",
+        "title": "Season 4, Episode 8: Zoom"
+      }
+    ],
+    "insights_count": 6,
+    "advice_count": 4,
+    "expertise": "Venture capital and early-stage enterprise software investments",
+    "topics": [
+      "Education technology as beachhead market",
+      "End-user driven enterprise software adoption",
+      "Founder-centric venture capital investment",
+      "Freemium model optimization through usage limits",
+      "Happiness-driven company culture",
+      "Internal leadership development vs. external hiring",
+      "Visa immigration challenges for entrepreneurs"
+    ]
+  },
+  {
+    "name": "Dick Costolo",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "twitter-with-dick-costolo",
+        "title": "Twitter's Business Model and Missed Opportunities"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "Building and scaling Twitter's advertising business and monetization strategy",
+    "topics": [
+      "API strategy and third-party developer relations",
+      "Android vs iOS platform prioritization",
+      "Content syndication strategy",
+      "Engagement-based advertising pricing",
+      "Mobile video (Vine and Instagram video)",
+      "Native advertising / promoted tweets",
+      "Platform strategy vs. ad business model",
+      "Twitter Moments product"
+    ]
+  },
+  {
+    "name": "Dara Khosrowshahi",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "uber-ceo-dara-khosrowshahi",
+        "title": "Interview with Uber CEO Dara Khosrowshahi"
+      }
+    ],
+    "insights_count": 5,
+    "advice_count": 3,
+    "expertise": "CEO of Uber, previously CEO of Expedia (13 years), technology executive with expertise in marketplace businesses and operational turnarounds",
+    "topics": [
+      "Counter-cyclical supply-demand dynamics in transportation platforms",
+      "Expedia acquisition decision during 9/11 crisis",
+      "Marketplace-based pricing determination in ride-sharing",
+      "Supply-focused strategy lessons from Booking.com",
+      "Uber Eats as driver recruitment mechanism"
+    ]
+  },
+  {
+    "name": "Jan Koum, Brian Acton",
+    "episode_count": 1,
+    "episodes": [
+      {
+        "id": "whatsapp",
+        "title": "WhatsApp: The $22 Billion Acquisition"
+      }
+    ],
+    "insights_count": 4,
+    "advice_count": 3,
+    "expertise": "Mobile messaging platform development",
+    "topics": [
+      "Address book seeding for organic user growth",
+      "Founder-friendly venture capital partnerships",
+      "Nominal pricing as growth throttling mechanism",
+      "Phone number-based user identification in messaging apps",
+      "SMS to data network transition arbitrage"
+    ]
+  }
+]

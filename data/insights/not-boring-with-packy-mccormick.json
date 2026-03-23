@@ -1,0 +1,75 @@
+{
+  "guest_name": "Packy McCormick",
+  "expertise_area": "Business strategy and media innovation",
+  "episode_title": "The Not Boring Story: How Packy McCormick Built a Media and Investment Empire",
+  "key_insights": [
+    {
+      "insight": "Early childhood experiences with parental honesty shaped Packy's approach to owning mistakes in his professional life",
+      "quote": "By the time that I get home, I want all of your certificates, all of your trophies, anything that would suggest that you might be a winner, I want them in a box in the attic. We're calling that box the loser box because you're a loser.",
+      "importance": "high"
+    },
+    {
+      "insight": "Packy's success comes from avoiding 'serious business pants' and maintaining an authentic, whimsical voice in business writing",
+      "quote": "I don't even own serious business pants. So where does the work ethic come from? That is certainly from both of my parents.",
+      "importance": "high"
+    },
+    {
+      "insight": "Focusing on audience growth before monetization allowed Not Boring to scale to a point where subscriptions became viable",
+      "quote": "And I remember sitting with Pooja at dinner and being like, oh my god, I could actually... this newsletter could be a full-time thing. I have 2,000 subscribers. This is amazing.",
+      "importance": "high"
+    },
+    {
+      "insight": "Typical paid conversion rates for content creators are 2-3%, making 10% conversion goals unrealistic without significantly gating free content",
+      "quote": "Creators can typically convert at best two to three percent to a paid offering unless they're significantly handicapping the main content where you'd say like, sorry, every other main post is behind the paywall or something big like that.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Packy's diverse career experiences (investment banking, party bus startup, Breather) provided the foundation for his media and investment success",
+      "quote": "I mean, that's like the Chris Saka quote about he won't hire or work with anybody who hasn't had just a shitty job growing up.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Newsletter business models",
+    "Startup investing strategies",
+    "Business strategy writing",
+    "Authentic personal branding",
+    "Subscription conversion economics"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Build your audience first before monetizing your content",
+      "how_to": "Focus on growing your free audience to a critical mass (like 2,000 subscribers) before introducing paid offerings"
+    },
+    {
+      "advice": "Maintain authenticity in your personal brand",
+      "how_to": "Avoid creating personas or characters online; being yourself reduces cognitive load and builds genuine connections"
+    },
+    {
+      "advice": "Own your mistakes publicly",
+      "how_to": "When you're wrong about investments or predictions, acknowledge it openly to build credibility and learn from errors"
+    },
+    {
+      "advice": "Combine diverse interests in your work",
+      "how_to": "Blend topics like business strategy with pop culture or other passions to create unique, engaging content"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Not wearing 'serious business pants' is actually an advantage in business writing",
+      "context": "Most business writers adopt a formal tone, but Packy argues his whimsical, authentic voice is what makes Not Boring successful and scalable"
+    },
+    {
+      "claim": "Aiming for 10% paid conversion is unrealistic for most content creators",
+      "context": "Industry standard is 2-3% conversion; aiming higher usually requires significantly gating free content which hurts growth"
+    },
+    {
+      "claim": "A one-person media operation can be remarkably scalable",
+      "context": "Despite conventional wisdom that media requires large teams, Packy shows how a solo operation can scale through systems and authenticity"
+    }
+  ],
+  "episode_id": "not-boring-with-packy-mccormick",
+  "episode_url": "https://podscripts.co/podcasts/acquired/not-boring-with-packy-mccormick",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T23:08:59.641513"
+}

@@ -1,0 +1,81 @@
+{
+  "guest_name": "Sean Puri",
+  "expertise_area": "Entrepreneurship, startup building, acquisitions, and business strategy",
+  "episode_title": "Crossover episode between Acquired and My First Million",
+  "key_insights": [
+    {
+      "insight": "Buying a failed company for $1M after it sold for $850M can be valuable by focusing on specific assets rather than reviving the original product",
+      "quote": "We go buy it back for a million dollars. And so we go to this crazy ass auction I can talk about, but buy the, buy the company back for 1 million. So sold for eight 50 bought for bat, bought it back for one.",
+      "importance": "high"
+    },
+    {
+      "insight": "Sometimes the most valuable asset in a distressed acquisition isn't the obvious business but legal rights like the ability to sue previous owners",
+      "quote": "But in that same auction, we bought the sort of legal rights to sue the previous owner for, I don't know, 50,000 that actually they want to, they won the, the, the case, they won the suit for like multiple, you know, multiple millions of dollars. And so that asset turned out to be really, really valuable and have a great ROI.",
+      "importance": "high"
+    },
+    {
+      "insight": "When acquiring a failed brand, don't try to revive the original product - instead use the assets to build something new that leverages specific strengths",
+      "quote": "We're not going to make it just bring it back as another social network. Like we had seen MySpace try that. And we're like, no, that game is over. Facebook has won that game. Don't try to be like, hey, we're cool again. Ten years later, like that doesn't work.",
+      "importance": "high"
+    },
+    {
+      "insight": "Creating static frozen pages can preserve SEO value at a fraction of the cost of maintaining a dynamic site",
+      "quote": "So we created these like static frozen pages that would remain indexable. I don't know anything about it, but one of our engineers was like, nine engineers in the room were like, there's no way. And then our youngest engineer was like, well, why don't I just do this?",
+      "importance": "medium"
+    },
+    {
+      "insight": "Launching multiple product ideas to small, focused user groups for testing is more effective than big bang launches",
+      "quote": "I was like, I started creating a little sub list, you know, groups of 10,000, 50,000 people that was like, Hey, do you want to, we're going to launch three new things. I want you to try them. You're going to be our focus group. You're going to tell us if this is any good or if this is dog shit.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Successfully selling a company requires understanding the buyer's strategic priorities and positioning your company as the solution to their specific problems",
+      "quote": "I was a great framework. I was, you know, doing some yoga poses to try to make that fit where I was like, Oh, you really care about this. You're doing instead of customer discovery, buyer discovery. Exactly. So, cause I was like, I need to sell this company. It's not going to be the mega home run we think, but there is some value here.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Bebo acquisition and revival",
+    "Distressed asset purchasing",
+    "SEO preservation through static pages",
+    "Product testing with focus groups",
+    "Company sales strategy",
+    "Talent acquisition in tech",
+    "Legal assets in bankruptcy purchases",
+    "High school esports platforms",
+    "Video chat platforms (Blab)",
+    "Email list valuation and quality"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "When buying a failed company in bankruptcy, focus on specific valuable assets (like legal rights, email lists, or technology) rather than trying to revive the original business model",
+      "how_to": "Identify which assets have standalone value and can be leveraged for new products, ignoring the rest"
+    },
+    {
+      "advice": "Use static frozen pages to maintain SEO value when shutting down a dynamic website",
+      "how_to": "Create static versions of key pages that remain indexable by search engines but don't require server resources to maintain"
+    },
+    {
+      "advice": "Launch multiple product concepts to small, focused user groups as focus groups before committing to a full launch",
+      "how_to": "Create segmented email lists of 10,000-50,000 users, offer them early access to test ideas, and gather feedback on what works"
+    },
+    {
+      "advice": "Focus on understanding the buyer's strategic priorities and positioning your company as the solution to their specific problems",
+      "how_to": "Research the buyer's top 3 strategic priorities, then frame your company's value proposition around how you solve those specific problems"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Internet companies can be successfully revived after failure",
+      "context": "Most people believe internet companies don't get revived ('don't touch it with a 10-foot pole. Internet companies don't get revived. That's not really a thing.'), but Sean successfully revived Bebo by acquiring it from bankruptcy and building something new with the assets"
+    },
+    {
+      "claim": "The legal right to sue a previous owner can be more valuable than the business itself",
+      "context": "In the Bebo acquisition, the asset that turned out to be most valuable was the legal right to sue the previous owner, which resulted in a multi-million dollar settlement, while the obvious assets (email list, domain) were less valuable than expected"
+    }
+  ],
+  "episode_id": "special-acquired-x-my-first-million",
+  "episode_url": "https://podscripts.co/podcasts/acquired/special-acquired-x-my-first-million",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T01:35:34.545146"
+}

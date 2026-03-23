@@ -1,0 +1,67 @@
+{
+  "guest_name": "Dara Khosrowshahi",
+  "expertise_area": "CEO of Uber, previously CEO of Expedia (13 years), technology executive with expertise in marketplace businesses and operational turnarounds",
+  "episode_title": "Interview with Uber CEO Dara Khosrowshahi",
+  "key_insights": [
+    {
+      "insight": "Dara and Barry Diller decided to proceed with acquiring Expedia despite 9/11 because they believed in the long-term inevitability of travel recovery",
+      "quote": "Barry respected what Rich asked for. And I remember the meeting, we're having all these debates. And I think it was Barry who said it. He said, you know, if there isn't travel, there isn't life. So we looked at each other, we're like, let's go for this. Let's do it.",
+      "importance": "high"
+    },
+    {
+      "insight": "The key lesson from Booking.com's success was focusing on supply fragmentation (hotels) rather than demand, which Dara applied to Uber's strategy",
+      "quote": "Booking was an execution machine. And their focus, when we talked about focus, was hotels, hotels, hotels. And Expedia was much more, it started with air, right? And hotels was to some extent secondary. So I think one of the lessons is like, hey, go after the larger market. And if you're a marketplace business, go after fragmentation of supply, which is, if you think about hotels, there's so many more hotels in the world than there are airlines.",
+      "importance": "high"
+    },
+    {
+      "insight": "Uber Eats serves as a recruitment tool for drivers because it has lower barriers to entry (no car inspection needed initially), allowing upselling to higher-value services",
+      "quote": "Because of Eats, you don't need to get your car inspected. There's a lot of steps, additional steps, background check, et cetera, that's required for driving. Those steps don't necessarily need to be completed to deliver food. You can get people into the food ecosystem. They can start earning on the Uber platform, and then you can upsell them into additional opportunities, driving people, shopping, et cetera.",
+      "importance": "high"
+    },
+    {
+      "insight": "Uber doesn't set prices; the marketplace determines prices based on real-time supply and demand dynamics",
+      "quote": "If you ask our top economist at Uber, he would say that we actually don't control the price to the consumer. That it's actually the spot price for this kind of labor the marketplace sets based on the supply of labor coming in and the demand for transportation.",
+      "importance": "high"
+    },
+    {
+      "insight": "Uber's marketplace has counter-cyclical dynamics: during good times driver supply becomes expensive and scarce, during bad times more drivers join making supply abundant and prices lower",
+      "quote": "There is this counter-cyclicality about our marketplace, which is during really good times, it becomes harder for us to recruit drivers. So the cost of supply goes up. bookings are growing and unit volumes are strong, our supply base becomes more expensive. During softer economic times, you get more drivers coming into the platform. ETAs come down, prices come down, the price becomes cheaper. So actually our unit volumes accelerate.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Expedia acquisition decision during 9/11 crisis",
+    "Supply-focused strategy lessons from Booking.com",
+    "Uber Eats as driver recruitment mechanism",
+    "Marketplace-based pricing determination in ride-sharing",
+    "Counter-cyclical supply-demand dynamics in transportation platforms"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Don't overplan your career; stay open to opportunities and when they arise, go all in with 50% more effort than required",
+      "how_to": "When opportunity comes, invest extra effort to blow people away rather than hedging or holding back, as this creates career-defining moments"
+    },
+    {
+      "advice": "For marketplace businesses, prioritize building supply in fragmented markets rather than just focusing on demand",
+      "how_to": "Identify highly fragmented supply segments (like hotels, restaurants, or drivers) and build advantages on the supply side before worrying about demand generation"
+    },
+    {
+      "advice": "Use lower-barrier services as recruitment funnels for higher-barrier services on your platform",
+      "how_to": "Create entry points with fewer requirements (e.g., food delivery) to get users on your platform, then upsell them to higher-value services (e.g., ride-sharing) once they're engaged"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Uber doesn't control or set ride prices; prices are determined entirely by marketplace supply and demand dynamics",
+      "context": "This contradicts public perception that Uber sets prices, revealing that the company functions as a marketplace facilitator rather than a price setter"
+    },
+    {
+      "claim": "The pandemic's severe disruption ultimately benefited Uber by forcing operational discipline and focus on core business",
+      "context": "While most viewed the pandemic as purely detrimental to Uber, Dara argues it created beneficial focus that strengthened the company long-term by eliminating non-core distractions"
+    }
+  ],
+  "episode_id": "uber-ceo-dara-khosrowshahi",
+  "episode_url": "https://podscripts.co/podcasts/acquired/uber-ceo-dara-khosrowshahi",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T03:22:18.541073"
+}

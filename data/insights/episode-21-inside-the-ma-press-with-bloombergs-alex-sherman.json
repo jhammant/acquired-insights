@@ -1,0 +1,73 @@
+{
+  "guest_name": "Alex Sherman",
+  "expertise_area": "M&A reporting and financial journalism at Bloomberg",
+  "episode_title": "Episode 21: The press perspective of mergers and acquisitions",
+  "key_insights": [
+    {
+      "insight": "Bloomberg Terminal subscribers receive news 15 minutes before the public, creating a valuable built-in paywall for traders",
+      "quote": "Bloomberg terminal customers get our news 15 minutes before the rest of the world gets it. It's basically a built-in paywall.",
+      "importance": "high"
+    },
+    {
+      "insight": "Bloomberg uses 'redheading' (highlighting stories in red on the Terminal) to signal market-moving news that triggers algorithmic trading",
+      "quote": "Our biggest stories are redheaded. They're literally red on the terminal... So if we break a news story and we redhead it, there's almost always a massive jump in the stocks.",
+      "importance": "high"
+    },
+    {
+      "insight": "Bloomberg requires direct sourcing from both sides of a deal before publishing, ensuring information accuracy through relationship-based journalism",
+      "quote": "So when Bloomberg runs a story, as someone who reads it, you can be certain of the fact that this is not indirect information... we have to get both sides sourcing in order to run a story to be comfortable with the fact that it's right.",
+      "importance": "high"
+    },
+    {
+      "insight": "The 15-minute news delay advantage has eroded due to social media and TV, but remains valuable for algorithmic traders who need to be first by fractions of a second",
+      "quote": "What I will say, though, and this is very important toward the future of this business, is that that 15-minute \u2013 the 15-minute delay has eroded because of social media and, in essence, TV... Really, you just need to be first. And as long as you're 0.0001 seconds first, you've paid it off.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Bloomberg reporters often obtain information through persistent relationship-building rather than leaks, with 80% of stories coming from scheduled meetings",
+      "quote": "A lot of the information simply comes from, you know, what I would say to some degree is coincidence, which is I have been trying to get a meeting with a person for weeks or months. And finally, this person has said yes.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Bloomberg prioritizes breaking live deal news over post-acquisition analysis because its incentive is moving markets for Terminal subscribers",
+      "quote": "The main reason is that my incentive here, particularly at Bloomberg, is to move markets... at Bloomberg, it's very cut and dry, which is like, if you have the time, you know, 80% of your day should be trying to break news on live deals.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Bloomberg Terminal business model",
+    "M&A news sourcing verification",
+    "Market-moving financial journalism",
+    "News delay erosion due to social media",
+    "Redheading system for market impact",
+    "Journalist-source relationships in financial reporting"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Financial journalists should build direct relationships with sources on both sides of deals before publishing",
+      "how_to": "Spend weeks or months trying to get meetings with people, then ask the right questions when you finally connect"
+    },
+    {
+      "advice": "Traders should monitor for redheaded stories on Bloomberg Terminal as signals of imminent market-moving news",
+      "how_to": "Watch for red headlines on the Terminal as they often precede major stock movements from algorithmic trading"
+    },
+    {
+      "advice": "Media companies can justify premium subscriptions by creating proprietary data channels like Bloomberg's Terminal",
+      "how_to": "Develop a valuable proprietary information service that justifies premium pricing while keeping some content free to build audience"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "The 15-minute news delay is becoming irrelevant for most traders due to algorithmic trading operating on millisecond advantages",
+      "context": "Really, you just need to be first. And as long as you're 0.0001 seconds first, you've paid it off. After that point, when the stock jumps and everything's programmed in there, it's much less important."
+    },
+    {
+      "claim": "Bloomberg sometimes redheads competitors' stories (like FT) when they trust the competitor's judgment more than their own",
+      "context": "When the FT ran that story, their headline was redheaded. So we did redhead their headline because the people that made that decision thought that that was an important enough headline. And the FT is of a stature where we have decided at Bloomberg that they're right almost all the time."
+    }
+  ],
+  "episode_id": "episode-21-inside-the-ma-press-with-bloombergs-alex-sherman",
+  "episode_url": "https://podscripts.co/podcasts/acquired/episode-21-inside-the-ma-press-with-bloombergs-alex-sherman",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T19:29:18.785876"
+}

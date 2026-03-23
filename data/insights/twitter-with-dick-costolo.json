@@ -1,0 +1,70 @@
+{
+  "guest_name": "Dick Costolo",
+  "expertise_area": "Building and scaling Twitter's advertising business and monetization strategy",
+  "episode_title": "Twitter's Business Model and Missed Opportunities",
+  "key_insights": [
+    {
+      "insight": "Twitter pioneered the native feed-based ad format (promoted tweets) before Facebook, which became the industry standard for social media advertising.",
+      "quote": "So we'll make the ads tweets and we'll just inject them into the feed, whether it's a syndication feed or a third party feed or our own site. And that was really the birth of the native, probably much to the dismay of a bunch of your listeners, it was the birth of the feed-based ad that ended up being what's used in all these products today, Facebook and Pinterest.",
+      "importance": "high"
+    },
+    {
+      "insight": "Twitter's decision to build an ad business rather than pursue a platform strategy (like WeChat) was correct given that 95% of API usage was for building clients that took data out of Twitter rather than building into it.",
+      "quote": "Yeah, it's hard to imagine going from that to a WeChat-like experience. It was just too long a road. Yeah, it's also the most common application you could build upon Twitter's platform is a Twitter client. The vast majority of sort of apps that people could conceptualize were that. It wasn't like it was Windows, it was Twitter.",
+      "importance": "high"
+    },
+    {
+      "insight": "Twitter scaled from zero revenue to over $2 billion annual revenue run rate in approximately 5-6 years through early data deals and then building their ad platform.",
+      "quote": "Most people don't realize we went from literally $0 in revenue before I got there, not close to zero, but zero to a run rate of over $2 billion a year when I left in July 2015. So five, six years later, zero to 2 billion.",
+      "importance": "high"
+    },
+    {
+      "insight": "Twitter's key advantage over Facebook was content syndication (tweets appearing everywhere online), but this was underleveraged with products like Twitter Moments.",
+      "quote": "You can't view Facebook content anywhere but Facebook. And you can view Twitter content, billions of tweets per day, all over the web on ESPN.com and New York Times.com and in blogs and blah, blah, blah, blah, blah. And it's everywhere. You don't have to go to Twitter to see it. It's literally everywhere.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Acquiring Vine was strategic as a precursor to TikTok, but failing to quickly release an Android client allowed Instagram's short video to hurt Twitter more than expected.",
+      "quote": "We were like, we spotted a product before it launched, bought the company, launched it, goes to number one in the app store. We didn't get the Android client out quickly enough. And I think as a result, one of the things that happened was that when Instagram launched short video, seemingly in reaction to Vine, I didn't think it was going to hurt us as badly as it did.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Native advertising / promoted tweets",
+    "Engagement-based advertising pricing",
+    "Content syndication strategy",
+    "Platform strategy vs. ad business model",
+    "Mobile video (Vine and Instagram video)",
+    "Android vs iOS platform prioritization",
+    "Twitter Moments product",
+    "API strategy and third-party developer relations"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "When building an ad platform, use native ad formats that match the core user experience rather than sidebar or display ads.",
+      "how_to": "Make the ads match the core content format (e.g., promoted tweets that look like regular tweets) and inject them into the main feed where users already engage."
+    },
+    {
+      "advice": "Monetize based on engagement metrics (likes, retweets, replies) rather than impressions or clicks when your platform has strong engagement signals.",
+      "how_to": "Charge advertisers based on cost per engagement where engagement includes clicks, likes, retweets, and replies, as these are better indicators of ad effectiveness than views alone."
+    },
+    {
+      "advice": "When competing against platform incumbents like Facebook, leverage your unique distribution advantages instead of trying to copy their model.",
+      "how_to": "Identify what competitors cannot or will not do (e.g., Facebook not allowing content syndication) and build products that exploit those weaknesses (e.g., packaging Twitter moments for syndication with ads)."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Building an ad business was the right strategic choice for Twitter, contrary to the belief that Twitter should have pursued a platform strategy like WeChat.",
+      "context": "Many thought Twitter should evolve into a platform where developers build experiences, but Dick argues this was misguided because 95% of API usage was for building clients that took data out of Twitter rather than building into it, making a platform strategy infeasible."
+    },
+    {
+      "claim": "Starting with fixed-term data deals with Google and Microsoft was the correct first step before building a full ad platform, despite these deals not being scalable long-term.",
+      "context": "Most would assume companies should go straight to building an ad platform, but Dick explains they needed immediate revenue to survive while developing a more scalable advertising strategy, making the data deals a necessary bridge."
+    }
+  ],
+  "episode_id": "twitter-with-dick-costolo",
+  "episode_url": "https://podscripts.co/podcasts/acquired/twitter-with-dick-costolo",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T03:21:25.570158"
+}

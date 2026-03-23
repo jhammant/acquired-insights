@@ -1,0 +1,64 @@
+{
+  "guest_name": "Acquired",
+  "expertise_area": "",
+  "episode_title": "The company behind these sensational diabetes and weight loss drugs, Ozempic and WeGoV: Novo Nordisk",
+  "key_insights": [
+    {
+      "insight": "Novo Nordisk is uniquely owned by a non-profit foundation requiring insulin to be sold at cost in Scandinavia while exporting at market price to fund diabetes research.",
+      "quote": "The first mission is to produce insulin and sell it, A, at cost in Scandinavia in the original kind of territory mandate in order to maximize access and kind of humanitarian public health benefit. B though, export it elsewhere in Europe and around the world at market prices and use the profit from those exports to fund further diabetes research and development.",
+      "importance": "high"
+    },
+    {
+      "insight": "Novo became the dominant insulin producer in Nazi-occupied Europe during WWII, scaling production while Nordisk struggled due to lost international licensing revenue.",
+      "quote": "Novo is now, you know, the ethics of this are really complicated. Because it's Danish-owned, which is Nazi-occupied at the time. Yeah, they are now essentially the official Nazi-sanctioned insulin provider for all of Nazi-occupied Europe.",
+      "importance": "high"
+    },
+    {
+      "insight": "Producing one pound of human insulin required 8,000 pounds of pancreatic glands from 23,500 animals, making animal-sourced insulin completely unscalable for global diabetes treatment.",
+      "quote": "It takes 8,000 pounds of pancreatic glands from 23,500 animals to make a single pound of human insulin.",
+      "importance": "high"
+    },
+    {
+      "insight": "Novo's breakthrough shelf-stable liquid insulin was cheaper and more efficient than Nordisk's insulin tablets, which required boiling and had impurities.",
+      "quote": "Novo comes out with liquid insulin. You don't have to do that. Not only that, because the process for producing liquid insulin that they come up with is so much more efficient, they can sell it effectively cheaper per dose than what Nordisk is selling their solid form as.",
+      "importance": "high"
+    },
+    {
+      "insight": "The foundation ownership structure was critical to Novo Nordisk's survival through crises, as it would have ceased to exist without this governance model.",
+      "quote": "It is only because of this structure that Novo Nordisk survived and that we have GLP-1s and everything we have today.",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "GLP-1 receptor agonists (semaglutide/Ozempic/Wegovy)",
+    "Historical insulin production (animal-sourced to synthetic)",
+    "Pharmaceutical foundation ownership models",
+    "WWII impact on European pharmaceutical industry",
+    "Nordisk vs Novo corporate rivalry and innovation"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Study how mission-driven ownership structures can align long-term innovation with public health goals",
+      "how_to": "Examine foundation-owned companies like Novo Nordisk or Bosch for governance models that prioritize reinvestment over shareholder returns"
+    },
+    {
+      "advice": "Leverage constrained resources to drive innovation through internal competition",
+      "how_to": "Create internal 'skunkworks' teams or subsidiaries to challenge main business units, similar to how Novo and Nordisk competed for decades"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Novo's WWII collaboration with Nazi Germany was ethically justified because it saved diabetic lives across Europe",
+      "context": "This challenges typical condemnation of Nazi collaborations by arguing life-saving drug production under occupation served a greater good despite the regime's atrocities"
+    },
+    {
+      "claim": "The foundation ownership model that limits Scandinavian profits actually enables greater global impact through export revenue funding research",
+      "context": "Contrary to typical profit-maximization, this structure directs Scandinavia sales to humanitarian pricing while using global profits for R&D, creating sustainable innovation funding"
+    }
+  ],
+  "episode_id": "novo-nordisk-ozempic",
+  "episode_url": "https://podscripts.co/podcasts/acquired/novo-nordisk-ozempic",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T23:12:14.354057",
+  "_name_source": "metadata"
+}

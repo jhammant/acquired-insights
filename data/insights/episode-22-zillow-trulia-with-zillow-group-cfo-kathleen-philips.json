@@ -1,0 +1,66 @@
+{
+  "guest_name": "Kathleen Phillips",
+  "expertise_area": "Corporate development, M&A, and legal affairs",
+  "episode_title": "The Zillow-Trulia Acquisition Story",
+  "key_insights": [
+    {
+      "insight": "Liquid public currency following Zillow's IPO was a primary motivator for pursuing the Trulia acquisition.",
+      "quote": "Yeah, so it was more a factor of us having, you know, liquid public currency following the IPO. And that was actually one of the primary reasons that we concluded the IPO.",
+      "importance": "high"
+    },
+    {
+      "insight": "The valuation approach was straightforward based on comparable operating history showing a consistent 2/3 to 1/3 ratio between the companies.",
+      "quote": "Yeah. So, I mean, I wish I could say we're some kind of financial geniuses and we had some model that dictated this, but it really was as simple as we had side-by-side nearly 10 years of operating history, and we were always kind of two-thirds and they were one-third.",
+      "importance": "high"
+    },
+    {
+      "insight": "Retention packages for Trulia management needed to address the psychological challenge of being acquired by a fierce competitor after years of rivalry.",
+      "quote": "And we were cognizant of preserving their culture and preserving their team and keeping folks interested. And, you know, we never lost sight of the psychology of this deal, which is, you know, being acquired by your primary competitor, who you have competed with ferociously for 10 years.",
+      "importance": "high"
+    },
+    {
+      "insight": "The decision to keep Zillow and Trulia brands separate preserved significant brand equity and catered to distinct consumer preferences.",
+      "quote": "Well, we always knew that we wanted to keep both brands. You know, it's easy when you're looking at Zillow in a vacuum to kind of forget about what a strong business and strong brand truly was on its own. So there was a lot of brand equity there, very strong team doing different things than we were doing, even though, you know, our ultimate consumer missions were very well aligned.",
+      "importance": "medium"
+    },
+    {
+      "insight": "FTC scrutiny focused on whether the combination would impact pricing power for real estate advertising despite free consumer products.",
+      "quote": "And what they're looking for is any characterization of the market that can give someone additional pricing power simply by virtue of the combination is what they're concerned with. It's an interesting thought process in our transaction because the pricing power they were thinking about, of course, our products are all free to consumers, was will the price of online real estate advertising be impacted by this combination for real estate agents?",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Zillow-Trulia acquisition negotiation process",
+    "Real estate online advertising market dynamics",
+    "FTC antitrust review procedures for tech companies",
+    "Premier Agent app development strategy",
+    "ListHub and MLS data feed relationships",
+    "Post-merger brand integration decisions",
+    "Talent retention in competitor acquisitions",
+    "Real estate transaction market share analysis"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "When acquiring a competitor, address the psychological impact on the acquired team by understanding their concerns about culture preservation and motivation.",
+      "how_to": "Conduct exercises where acquiring leadership puts themselves in the shoes of the acquired company's management to identify key retention concerns."
+    },
+    {
+      "advice": "Use IPO proceeds and public stock as strategic acquisition currency to accelerate growth.",
+      "how_to": "Plan IPO timing to gain liquid public currency that can be deployed for acquisitions, as Zillow did post-2011 IPO to pursue Trulia."
+    },
+    {
+      "advice": "In acquisitions where both companies have strong brand equity, evaluate maintaining separate brands rather than forcing integration.",
+      "how_to": "Analyze brand strength, consumer preferences, and team capabilities separately before deciding on integration approach, as Zillow did with Zillow and Trulia."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Maintaining separate brands after acquiring a direct competitor can create more value than integrating them.",
+      "context": "This contradicts the common M&A assumption that integration eliminates redundancy and creates synergies; Zillow found that keeping Zillow and Trulia brands separate preserved distinct consumer bases and team strengths that would have been lost in a full integration."
+    }
+  ],
+  "episode_id": "episode-22-zillow-trulia-with-zillow-group-cfo-kathleen-philips",
+  "episode_url": "https://podscripts.co/podcasts/acquired/episode-22-zillow-trulia-with-zillow-group-cfo-kathleen-philips",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T19:30:07.567202"
+}

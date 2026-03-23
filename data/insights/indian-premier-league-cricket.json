@@ -1,0 +1,64 @@
+{
+  "guest_name": "Acquired",
+  "expertise_area": "Business history and sports entrepreneurship",
+  "episode_title": "The Indian Premier League (IPL) Story",
+  "key_insights": [
+    {
+      "insight": "IPL transformed cricket from 5-day test matches to 3-hour high-octane entertainment focused on power hitting",
+      "quote": "They took this sleepy, polite British sport with matches that lasted five days, and they completely transformed it. It is compressed down to three hours. It's a high-octane slugfest that is all about power hitting and hitting sixes, the sort of cricket equivalent of a home run.",
+      "importance": "high"
+    },
+    {
+      "insight": "IPL grew 20x in value since 2008 to exceed $16 billion, making it the fastest growing major sports league globally",
+      "quote": "It is the fastest growing major sports league in the world, growing 20x in value since 2008 to be worth more than $16 billion today.",
+      "importance": "high"
+    },
+    {
+      "insight": "IPL media rights per match surpass NFL, EPL, NBA and MLB in value",
+      "quote": "The TV broadcast rights for each match are worth more than an English Premier League soccer match. Or an NBA game. Or a Major League Baseball game.",
+      "importance": "high"
+    },
+    {
+      "insight": "Lalit Modi transformed BCCI from near-zero revenue to hundreds of millions annually through aggressive commercialization",
+      "quote": "Lalit really did make the BCCI an economic powerhouse where they really didn't have material revenue before. And now suddenly they have hundreds of millions of dollars coming in...",
+      "importance": "high"
+    },
+    {
+      "insight": "BCCI's structural control over player contracts and leagues gives IPL an unmatched advantage over other sports leagues",
+      "quote": "The BCCI is the one who controls the players contracts with how much they make, who decides what leagues they can play in or can't play in who cuts media rights deals",
+      "importance": "high"
+    }
+  ],
+  "topics": [
+    "Indian Premier League (IPL) formation",
+    "Lalit Modi's BCCI takeover",
+    "Cricket broadcasting rights auctions",
+    "Twenty20 (T20) cricket format innovation",
+    "Sports league monetization strategies"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Leverage existing underutilized distribution channels to enter new markets",
+      "how_to": "Identify your company's underutilized assets (sales force, distribution networks) and repurpose them for new market entry, as Lalit Modi did with tobacco sales force for Disney content in India"
+    },
+    {
+      "advice": "Create competitive bidding environments to maximize asset valuation",
+      "how_to": "Use sealed bid auctions with public bid openings to drive up prices through competition, as demonstrated in BCCI's kit provider auction"
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "IPL is better structured than the NFL and is the most perfect sports league that exists",
+      "context": "Contrarian because the NFL is widely considered the gold standard of sports league structure, claiming IPL surpasses it challenges conventional wisdom"
+    },
+    {
+      "claim": "IPL functions as more than sports - it's a religion and unifying cultural force in India",
+      "context": "Contrarian because sports leagues are typically viewed as pure entertainment/business ventures, not as cultural or religious institutions with deep societal impact"
+    }
+  ],
+  "episode_id": "indian-premier-league-cricket",
+  "episode_url": "https://podscripts.co/podcasts/acquired/indian-premier-league-cricket",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T22:33:50.304602",
+  "_name_source": "metadata"
+}

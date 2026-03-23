@@ -1,0 +1,73 @@
+{
+  "guest_name": "AnthonyGonzalez",
+  "expertise_area": "Financial services regulation with focus on cryptocurrency and Web3",
+  "episode_title": "Congressman Anthony Gonzalez on Crypto Regulation, NFL Career, and Public Service",
+  "key_insights": [
+    {
+      "insight": "His path to Congress was motivated by economic concerns in Northeast Ohio, particularly the decline of manufacturing like LTV Steel shutting down",
+      "quote": "And I know where they all went. And I know what happened to those jobs. And I know how the people feel about it.",
+      "importance": "high"
+    },
+    {
+      "insight": "His approach to campaigning used startup principles - treating it like building a company with customer interviews, team building, and fundraising tracking",
+      "quote": "I honestly used a lot of the principles that I learned from them in terms of how to company build around how to build a campaign and how to build an apparatus around it.",
+      "importance": "high"
+    },
+    {
+      "insight": "His decision to vote for Trump's second impeachment was based on principle over political expedience, despite knowing it would likely end his political career",
+      "quote": "I feel like I owe this to the country. I feel like I have to do this and it's going to be brutal and it's gonna be terrible for me.",
+      "importance": "high"
+    },
+    {
+      "insight": "Effective crypto regulation requires legislators who actually understand the technology through hands-on experience, not just theoretical knowledge",
+      "quote": "So in my head, I thought, okay, well, I don't think I should be investing, but I do want to play around with it. So I took a little margin, a couple hundred bucks or something, and started playing around in DeFi.",
+      "importance": "high"
+    },
+    {
+      "insight": "The legislative process for complex issues like crypto requires bipartisan and bicameral collaboration to create durable legislation",
+      "quote": "My view is the best legislation is durable. And in order for something to be durable, it needs to be bipartisan and it should be bicameral.",
+      "importance": "medium"
+    },
+    {
+      "insight": "His political views align closely with his constituents most of the time, making representation less conflicted than expected",
+      "quote": "So the way I think of it is like, how closely do your values align with your voters' values? And for me, the answer is most of the time.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "Crypto/Web3 regulation",
+    "Stablecoin legislation",
+    "Second Trump impeachment",
+    "Manufacturing decline in Northeast Ohio",
+    "Campaign finance and grassroots fundraising",
+    "NFL to business school to Congress career path"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "For political candidates: Treat campaigning like building a startup - do customer interviews to understand voter concerns before crafting your message",
+      "how_to": "Have 15-20 conversations with people in your district to understand their motivations and what they care about, then test whether your message would work."
+    },
+    {
+      "advice": "For regulators in complex tech fields: Gain hands-on experience with the technology you're regulating",
+      "how_to": "Take a small amount to experiment with (like a couple hundred bucks in DeFi) to understand how the technology actually works in practice."
+    },
+    {
+      "advice": "For elected officials facing difficult votes: Prioritize constitutional oath over political expedience when core democratic principles are at stake",
+      "how_to": "When faced with a vote that conflicts with political interests but aligns with constitutional duties, rely on your instincts rather than political calculations."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "Crypto regulation needs legislators who actually use the technology, contrary to the idea that regulators should remain detached",
+      "context": "So in my head, I thought, okay, well, I don't think I should be investing, but I do want to play around with it... It would almost be like asking somebody to, I don't know, regulate cell phone companies, but you're not allowed to use a cell phone."
+    },
+    {
+      "claim": "Representing constituents and serving the national interest often align, contrary to the common view of constant conflict",
+      "context": "So the way I think of it is like, how closely do your values align with your voters' values? And for me, the answer is most of the time. So it's not hard, right? There are occasional moments when those things are at odds."
+    }
+  ],
+  "episode_id": "from-nfl-to-startup-coo-to-congressman-regulating-crypto-with-rep-anthony-gonzalez",
+  "episode_url": "https://podscripts.co/podcasts/acquired/from-nfl-to-startup-coo-to-congressman-regulating-crypto-with-rep-anthony-gonzalez",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-21T21:53:01.142512"
+}

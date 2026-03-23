@@ -1,0 +1,76 @@
+{
+  "guest_name": "Hans Tung, Zara Zhang",
+  "expertise_area": "Venture capital focused on China technology sector",
+  "episode_title": "Xiaomi",
+  "key_insights": [
+    {
+      "insight": "China's tech execution speed is vastly faster than the US, compressing years of progress into months.",
+      "quote": "I always feel like one year in the US is like five years in China.",
+      "importance": "high"
+    },
+    {
+      "insight": "Xiaomi's success relies on a triathlon model: excelling at software skin, integrated hardware, and internet services.",
+      "quote": "you got to be able to do the skin and make that extremely valuable so people want it more so than the Android software originally. Number two, you got to be able to have a hardware that when it's quote-unquote integrated with the software, it can offer superior experience than a decoupled solution that was out there.",
+      "importance": "high"
+    },
+    {
+      "insight": "Xiaomi updates its MIUI software every week, a pace unmatched elsewhere.",
+      "quote": "They update the MIUI every single week. No one has ever done that anywhere else in the world.",
+      "importance": "high"
+    },
+    {
+      "insight": "Xiaomi leverages an ecosystem model by taking minority stakes in complementary companies, lending its brand, and sharing gross profit.",
+      "quote": "He's willing to become an investor in their companies. Minority, never control. Minority for the most part. And then be able to lend the Xiaomi brand to them and share gross profit on top of that.",
+      "importance": "medium"
+    },
+    {
+      "insight": "Early Xiaomi employees invested personal capital via a special purpose vehicle, aligning incentives and creating wealth.",
+      "quote": "They all put money into a SPV. SPV show up on the cap table as an investor. And they get preferred shares.",
+      "importance": "medium"
+    }
+  ],
+  "topics": [
+    "China tech execution speed",
+    "Xiaomi triathlon model",
+    "MIUI weekly updates",
+    "Xiaomi ecosystem strategy",
+    "Hunger marketing",
+    "Founder SPV investment"
+  ],
+  "actionable_advice": [
+    {
+      "advice": "Implement a rapid weekly update cycle for software products to keep users engaged.",
+      "how_to": "Set up a dedicated team to release small, frequent improvements based on user feedback."
+    },
+    {
+      "advice": "Create an internal user feedback forum where customers can upvote feature requests and require product teams to act on top-voted items.",
+      "how_to": "Build a Reddit-style forum integrated with product roadmap meetings."
+    },
+    {
+      "advice": "Adopt an ecosystem strategy by taking minority stakes in complementary product companies, sharing your brand, and splitting gross profit.",
+      "how_to": "Identify startups that align with your brand values, invest as a minority shareholder, provide brand licensing, and agree on profit sharing."
+    },
+    {
+      "advice": "Use scarcity-driven 'hunger marketing' to generate demand when capital is constrained.",
+      "how_to": "Release limited product batches at fixed times and communicate the schedule clearly to create urgency."
+    },
+    {
+      "advice": "Encourage founders and early employees to invest personal capital via a special purpose vehicle to align incentives.",
+      "how_to": "Set up an SPV that allows employees to purchase preferred shares, simplifying cap table management."
+    }
+  ],
+  "contrarian_claims": [
+    {
+      "claim": "In China tech, success comes from capitalizing on clear trends rather than pursuing disruptive, unknown ideas.",
+      "context": "Contrasts with Silicon Valley's emphasis on disruptive innovations that no one sees coming; in China, executing on proven trends like social, e-commerce, and mobile is prioritized."
+    },
+    {
+      "claim": "China's tech growth is driven by meritocracy and execution, not government subsidies.",
+      "context": "Despite perceptions of state support, Xiaomi's rise came from pure execution without subsidies, grants, or government help."
+    }
+  ],
+  "episode_id": "season-3-episode-2-the-xiaomi-ipo",
+  "episode_url": "https://podscripts.co/podcasts/acquired/season-3-episode-2-the-xiaomi-ipo",
+  "_extracted_by": "nvidia/nemotron-3-super-120b-a12b:free",
+  "_extracted_at": "2026-03-22T00:28:38.711767"
+}
